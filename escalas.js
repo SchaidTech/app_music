@@ -4,6 +4,7 @@ const Escala = (() => {
   const OPEN = [40, 45, 50, 55, 59, 64], STR_NAME = ['E', 'A', 'D', 'G', 'B', 'E'];
   const INLAY1 = [3, 5, 7, 9, 15, 17, 19, 21], INLAY2 = [12, 24];
   let ativa = null;
+  const stopAll = () => { if (ativa) ativa(); };
   const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
   function notasDo(b){
@@ -104,5 +105,53 @@ const Escala = (() => {
     desenha();
     return wrap;
   }
-  return { build, stopAll: () => { if (ativa) ativa(); } };
+  /* Laboratório: o leitor escolhe a tônica e marca os intervalos para montar a própria escala no braço. */
+  const NOMES_S = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'], NOMES_B = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
+  const GRAUS_L = ['T', '2m', '2M', '3m', '3M', '4J', '4A', '5J', '6m', '6M', '7m', '7M'];
+  const PRESETS = [['Pentatônica maior', [0, 2, 4, 7, 9]], ['Pentatônica menor', [0, 3, 5, 7, 10]], ['Blues', [0, 3, 5, 6, 7, 10]], ['Escala maior', [0, 2, 4, 5, 7, 9, 11]], ['Menor natural', [0, 2, 3, 5, 7, 8, 10]],
+    ['Menor harmônica', [0, 2, 3, 5, 7, 8, 11]], ['Menor melódica', [0, 2, 3, 5, 7, 9, 11]], ['Bebop dominante', [0, 2, 4, 5, 7, 9, 10, 11]], ['Diminuta', [0, 2, 3, 5, 6, 8, 9, 11]],
+    ['Dom-Dim', [0, 1, 3, 4, 6, 7, 9, 10]], ['Tons inteiros', [0, 2, 4, 6, 8, 10]], ['Menor cigana', [0, 2, 3, 6, 7, 8, 11]], ['Hirajoshi', [0, 2, 3, 7, 8]]];
+  function lab(b){
+    const wrap = document.createElement('div'); wrap.className = 'escala es-lab';
+    let tonica = b.root != null ? b.root : 9, sel = new Set(b.sel || [0, 3, 5, 7, 10]), corda = 'todas', ver = 'names';
+    const painel = document.createElement('div'); painel.className = 'es-labp'; wrap.appendChild(painel);
+    const saida = document.createElement('div'); wrap.appendChild(saida);
+    function bloco(){
+      const nomes = [1, 3, 5, 8, 10].includes(tonica) ? NOMES_B : NOMES_S;
+      const names = {}, degs = {}, pcs = [];
+      sel.forEach(i => { const pc = (tonica + i) % 12; pcs.push(pc); names[pc] = nomes[pc]; degs[pc] = GRAUS_L[i]; });
+      const out = { type: 'scale', root: tonica, pcs, names, degs, range: [0, 17], label: ver };
+      if (corda !== 'todas') { out.strings = [+corda]; out.range = [1, 17]; }
+      return out;
+    }
+    function desenha(){
+      stopAll();
+      painel.innerHTML = '';
+      const linha = (rot, el) => { const r = document.createElement('div'); r.className = 'es-labr'; const l = document.createElement('span'); l.className = 'es-labl'; l.textContent = rot; r.appendChild(l); r.appendChild(el); painel.appendChild(r); };
+      const selT = document.createElement('select'); selT.className = 'es-sel';
+      NOMES_S.forEach((n, i) => { const o = document.createElement('option'); o.value = i; o.textContent = (n === NOMES_B[i] ? n : n + ' / ' + NOMES_B[i]); if (i === tonica) o.selected = true; selT.appendChild(o); });
+      selT.addEventListener('change', () => { tonica = +selT.value; desenha(); });
+      linha('Tônica', selT);
+      const selC = document.createElement('select'); selC.className = 'es-sel';
+      [['todas', 'Todas as cordas'], ['5', '1ª corda'], ['4', '2ª corda'], ['3', '3ª corda'], ['2', '4ª corda'], ['1', '5ª corda'], ['0', '6ª corda']].forEach(([v, t]) => { const o = document.createElement('option'); o.value = v; o.textContent = t; if (v === corda) o.selected = true; selC.appendChild(o); });
+      selC.addEventListener('change', () => { corda = selC.value; desenha(); });
+      linha('Cordas', selC);
+      const gr = document.createElement('div'); gr.className = 'es-chips';
+      GRAUS_L.forEach((g, i) => { const bt = document.createElement('button'); bt.className = 'chip'; bt.textContent = g; bt.setAttribute('aria-pressed', String(sel.has(i)));
+        if (i === 0){ bt.disabled = true; bt.setAttribute('aria-pressed', 'true'); sel.add(0); }
+        bt.addEventListener('click', () => { if (sel.has(i)) sel.delete(i); else sel.add(i); desenha(); }); gr.appendChild(bt); });
+      linha('Intervalos', gr);
+      const pr = document.createElement('div'); pr.className = 'es-chips';
+      PRESETS.forEach(([n, v]) => { const bt = document.createElement('button'); bt.className = 'chip'; bt.textContent = n; const igual = v.length === sel.size && v.every(x => sel.has(x)); bt.setAttribute('aria-pressed', String(igual)); bt.addEventListener('click', () => { sel = new Set(v); desenha(); }); pr.appendChild(bt); });
+      linha('Escalas prontas', pr);
+      const resumo = document.createElement('div'); resumo.className = 'es-resumo';
+      const bl = bloco(); const ordem = [...sel].sort((x, y) => x - y);
+      resumo.innerHTML = '<b>' + ordem.length + ' notas:</b> ' + ordem.map(i => bl.names[(tonica + i) % 12]).join(' – ') + '<br><span>Intervalos: ' + ordem.map(i => GRAUS_L[i]).join(', ') + '</span>';
+      painel.appendChild(resumo);
+      saida.innerHTML = ''; saida.appendChild(build(bl));
+    }
+    desenha();
+    return wrap;
+  }
+  return { build, lab, stopAll: () => { if (ativa) ativa(); } };
 })();

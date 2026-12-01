@@ -100,3 +100,15 @@
 
 .es-n.on rect,.es-n.pulse rect{transform:scale(1.25);filter:drop-shadow(0 0 5px #2faa5a);transform-box:fill-box;transform-origin:center}
 .es-n rect{transition:transform .15s,filter .15s}
+
+/* laboratório de escalas */
+.es-lab .es-labp{background:var(--panel);border:1px solid var(--panel-edge);border-radius:14px;padding:12px;margin-bottom:10px}
+.es-labr{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}.es-labl{flex:0 0 92px;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-dim,#9a968c);padding-top:8px}
+.es-chips{display:flex;flex-wrap:wrap;gap:6px;flex:1}.es-sel{background:#17171b;color:var(--ink);border:1px solid var(--panel-edge);border-radius:10px;padding:8px 10px;font:inherit}
+.es-resumo{font-size:.92rem;line-height:1.5;margin-top:4px}.es-resumo span{color:var(--ink-dim,#9a968c);font-size:.84rem}
+
+.bpmlog{background:var(--panel);border:1px dashed var(--panel-edge);border-radius:16px;padding:12px 14px;margin:10px 0 18px}
+.bpmlog-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;font-size:.86rem;margin-bottom:10px}.bpmlog-head b{color:var(--orange);font-weight:600}.bpmlog-head span{color:var(--ink-dim);font-size:.78rem}
+.bpmlog-row{display:flex;gap:8px;flex-wrap:wrap}.bpmlog-row input{width:84px;background:#0e0e11;border:1px solid var(--panel-edge);border-radius:10px;color:#f3efe6;padding:0 10px;min-height:40px;font-size:1rem}
+.bpmlog-row button{min-height:40px;border-radius:10px;border:0;background:var(--orange);color:#1a1004;padding:0 14px;font-weight:600;cursor:pointer;font-family:var(--body)}.bpmlog-row button.ghost{background:transparent;border:1px solid var(--panel-edge);color:var(--ink-dim);font-weight:500}
+.bpmlog-list{margin-top:10px;font-size:.8rem;color:var(--ink-dim)}.bpmlog-best{color:#f3efe6;margin-bottom:6px}.bpmlog-chips{display:flex;flex-wrap:wrap;gap:6px}.bpmlog-chips .chip{border:1px solid var(--panel-edge);border-radius:999px;padding:3px 10px;background:#0e0e11}.bpmlog-chips .chip.top{border-color:var(--orange);color:var(--orange)}

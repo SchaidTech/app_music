@@ -106,13 +106,26 @@
       for (let k = 0; k <= 5; k++) h += `<line x1="${gx(0)}" y1="${gy(k)}" x2="${gx(5)}" y2="${gy(k)}" stroke="${k === 0 ? '#cfc8b8' : '#55555e'}" stroke-width="${k === 0 ? 4 : 1.6}" opacity=".85"/>`;
       for (let i = 0; i < 6; i++) h += `<line x1="${gx(i)}" y1="${gy(0)}" x2="${gx(i)}" y2="${gy(5)}" stroke="#9a9aa4" stroke-width="${1 + i * .25}" opacity=".7"/>`;
       [[1, 3], [2, 2], [4, 1]].forEach(([i, k]) => { const x = gx(i), y = gy(k) - 17; h += `<circle cx="${x}" cy="${y}" r="15" fill="${a}" opacity=".75" filter="url(#${id}g)"/><circle cx="${x}" cy="${y}" r="11" fill="${a}"/>`; });
+    } else if (v.art === 'ligadura'){
+      // duas cordas com ligaduras: hammer-on (H, sobe) e pull-off (P, desce)
+      [236, 276, 316, 356].forEach((y, k) => { h += `<line x1="0" y1="${y}" x2="300" y2="${y}" stroke="#8c8c96" stroke-width="${1.4 - k * .15}" opacity=".5"/>`; });
+      const nota = (x, y, cheia) => `<circle cx="${x}" cy="${y}" r="13" fill="${cheia ? a : '#16161b'}" stroke="${a}" stroke-width="3"/>`;
+      h += `<path d="M82 276Q128 226 174 276" fill="none" stroke="${a}" stroke-width="3.2" stroke-linecap="round"/>` + nota(82, 276, true) + nota(174, 276, false);
+      h += `<text x="128" y="244" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="700" font-size="20" fill="#f3efe6">H</text>`;
+      h += `<path d="M126 356Q172 306 218 356" fill="none" stroke="#cfc8b8" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 7"/>` + nota(126, 356, false) + nota(218, 356, true);
+      h += `<text x="172" y="324" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="700" font-size="20" fill="#f3efe6">P</text>`;
+    } else if (v.art === 'palheta'){
+      // cordas horizontais, palheta em destaque e os símbolos de palhetada (⊓ para baixo, V para cima)
+      for (let k = 0; k < 6; k++) h += `<line x1="0" y1="${228 + k * 24}" x2="300" y2="${228 + k * 24}" stroke="#8c8c96" stroke-width="${1 + (5 - k) * .35}" opacity=".55"/>`;
+      h += `<g transform="rotate(-16 150 280)"><path d="M104 232Q104 214 126 214L174 214Q196 214 196 232Q196 288 150 338Q104 288 104 232Z" fill="${a}" opacity=".7" filter="url(#${id}g)"/><path d="M104 232Q104 214 126 214L174 214Q196 214 196 232Q196 288 150 338Q104 288 104 232Z" fill="${a}"/><path d="M118 236Q118 228 128 228L172 228Q182 228 182 236Q182 276 150 312Q118 276 118 236Z" fill="none" stroke="#1a0b08" stroke-width="2" opacity=".35"/></g>`;
+      [[40, 0], [84, 1], [128, 0], [172, 1], [216, 0], [260, 1]].forEach(([x, up]) => { const y = 372, col = up ? '#cfc8b8' : a; h += up ? `<path d="M${x - 8} ${y}L${x} ${y + 12}L${x + 8} ${y}" fill="none" stroke="${col}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M${x - 8} ${y + 12}V${y}H${x + 8}V${y + 12}" fill="none" stroke="${col}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`; });
     } else {
     [380, 335, 292, 254, 220, 190].forEach(y => { h += `<line x1="${X(0, y)}" y1="${y}" x2="${X(5, y)}" y2="${y}" stroke="#55555e" stroke-width="2" opacity=".7"/>`; });
     for (let i = 0; i < 6; i++) h += `<line x1="${X(i, 400)}" y1="400" x2="${X(i, 170)}" y2="170" stroke="#9a9aa4" stroke-width="${1 + i * .4}" opacity=".6"/>`;
     [[1, 292], [3, 254], [4, 335], [2, 220]].forEach(([i, y]) => { const x = X(i, y); h += `<circle cx="${x}" cy="${y - 20}" r="13" fill="${a}" opacity=".8" filter="url(#${id}g)"/><circle cx="${x}" cy="${y - 20}" r="9" fill="${a}"/>`; });
     }
     h += `<rect x="0" y="0" width="300" height="190" fill="url(#${id}b)" opacity=".92"/><text x="24" y="66" font-family="Oswald,sans-serif" font-weight="600" font-size="30" letter-spacing="1.5" fill="#eee7d8">${esc(v.l1 || c.title)}</text>`;
-    if (v.l2) h += `<text x="22" y="124" font-family="Oswald,sans-serif" font-weight="700" font-size="58" letter-spacing="1" fill="${a}">${esc(v.l2)}</text>`;
+    if (v.l2) h += `<text x="22" y="124" font-family="Oswald,sans-serif" font-weight="700" font-size="${Math.min(58, Math.floor(256 / (String(v.l2).length * .56)))}" letter-spacing="1" fill="${a}"${String(v.l2).length > 8 ? ' textLength="256" lengthAdjust="spacingAndGlyphs"' : ''}>${esc(v.l2)}</text>`;
     h += `<rect x="24" y="142" width="46" height="4" rx="2" fill="${a}"/>`;
     if (v.tag) h += `<text x="24" y="170" font-family="Inter,sans-serif" font-weight="600" font-size="13" letter-spacing="2" fill="#9a968c">${esc(String(v.tag).toUpperCase())}</text>`;
     return h + '</svg>';
@@ -227,12 +240,16 @@
         body.appendChild(Intervalos.triadeTreino(b));
       } else if (b.type === 'intquiz'){
         body.appendChild(Intervalos.tabelaTreino(b));
+      } else if (b.type === 'scalelab'){
+        body.appendChild(Escala.lab(b));
       } else if (b.type === 'scale'){
         body.appendChild(Escala.build(b));
       } else if (b.type === 'fretmap'){
         body.appendChild(buildFretmap(b));
       } else if (b.type === 'exercise'){
         body.appendChild(buildExercise(b));
+      } else if (b.type === 'bpmlog'){
+        body.appendChild(buildBpmLog(b, course));
       }
     });
 
@@ -252,6 +269,48 @@
     });
   }
 
+
+
+  // ---------- registro de andamento (bpm) por exercício ----------
+  const BPM_KEY = 'appMusica.bpmlog.v1';
+  function bpmLoad(){ try{ return JSON.parse(localStorage.getItem(BPM_KEY)) || {}; }catch(e){ return {}; } }
+  function bpmSave(o){ try{ localStorage.setItem(BPM_KEY, JSON.stringify(o)); }catch(e){} }
+  function buildBpmLog(b, course){
+    const key = course.id + '|' + b.id;
+    const box = document.createElement('div'); box.className = 'bpmlog';
+    const head = document.createElement('div'); head.className = 'bpmlog-head';
+    const ttl = document.createElement('b'); ttl.textContent = b.title || 'Registro de andamento';
+    const rec = document.createElement('span'); rec.textContent = b.start ? 'Comece em ' + b.start + ' bpm' : '';
+    head.appendChild(ttl); head.appendChild(rec); box.appendChild(head);
+    const row = document.createElement('div'); row.className = 'bpmlog-row';
+    const inp = document.createElement('input'); inp.type = 'number'; inp.min = '20'; inp.max = '300'; inp.step = '1';
+    inp.inputMode = 'numeric'; inp.placeholder = 'bpm'; inp.setAttribute('aria-label', 'Andamento em bpm');
+    if (b.start) inp.value = b.start;
+    const add = document.createElement('button'); add.type = 'button'; add.textContent = 'Registrar hoje';
+    const del = document.createElement('button'); del.type = 'button'; del.className = 'ghost'; del.textContent = 'Desfazer último';
+    row.appendChild(inp); row.appendChild(add); row.appendChild(del); box.appendChild(row);
+    const list = document.createElement('div'); list.className = 'bpmlog-list'; box.appendChild(list);
+    function fmt(d){ const p = d.split('-'); return p[2] + '/' + p[1]; }
+    function draw(){
+      const all = bpmLoad(), arr = all[key] || [];
+      list.textContent = '';
+      if (!arr.length){ const e = document.createElement('span'); e.className = 'bpmlog-empty'; e.textContent = 'Nenhum registro ainda. Anote o andamento mais alto em que você ainda toca limpo e relaxado.'; list.appendChild(e); return; }
+      const best = Math.max.apply(null, arr.map(x => x.bpm));
+      const bst = document.createElement('div'); bst.className = 'bpmlog-best'; bst.textContent = 'Seu limite atual: ' + best + ' bpm'; list.appendChild(bst);
+      const chips = document.createElement('div'); chips.className = 'bpmlog-chips';
+      arr.slice(-8).forEach(x => { const c = document.createElement('span'); c.className = 'chip' + (x.bpm === best ? ' top' : ''); c.textContent = fmt(x.d) + ' · ' + x.bpm; chips.appendChild(c); });
+      list.appendChild(chips);
+    }
+    add.addEventListener('click', () => {
+      const v = Math.round(Number(inp.value)); if (!(v >= 20 && v <= 300)) { inp.focus(); return; }
+      const all = bpmLoad(); const arr = all[key] || [];
+      const t = new Date(), d = t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0');
+      arr.push({ d: d, bpm: v }); all[key] = arr.slice(-60); bpmSave(all); draw();
+    });
+    del.addEventListener('click', () => { const all = bpmLoad(); const arr = all[key] || []; arr.pop(); all[key] = arr; bpmSave(all); draw(); });
+    draw();
+    return box;
+  }
 
   // ---------- acordes com som ----------
   function chordCard(it, small, modo){

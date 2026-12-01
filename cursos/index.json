@@ -33,5 +33,29 @@
    "accent": "#6ea8ff",
    "art": "escala"
   }
+ },
+ {
+  "id": "palhetada-alternada",
+  "title": "Dominando a Palhetada Alternada",
+  "path": "cursos/palhetada-alternada/course.json",
+  "cover": {
+   "l1": "PALHETADA",
+   "l2": "ALTERNADA",
+   "tag": "Técnica · 100 exercícios",
+   "accent": "#e8503a",
+   "art": "palheta"
+  }
+ },
+ {
+  "id": "dominando-ligaduras",
+  "title": "Dominando a Técnica de Ligaduras",
+  "path": "cursos/dominando-ligaduras/course.json",
+  "cover": {
+   "l1": "TÉCNICA DE",
+   "l2": "LIGADURAS",
+   "tag": "Hammer-on e pull-off",
+   "accent": "#a78bfa",
+   "art": "ligadura"
+  }
  }
 ]

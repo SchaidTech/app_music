@@ -1,0 +1,883 @@
+{
+ "id": "dominando-ligaduras",
+ "title": "Dominando a Técnica de Ligaduras",
+ "modules": [
+  {
+   "id": "m1",
+   "title": "1. ESTUDOS BÁSICOS",
+   "topics": [
+    {
+     "id": "t1-1",
+     "title": "Ligaduras: hammer-on e pull-off",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "A <b>ligadura</b> é a técnica de tocar duas ou mais notas com um único golpe de palheta, usando só a mão da escala para fazer as demais notas soarem. Existem dois movimentos básicos:"
+      },
+      {
+       "type": "cards",
+       "items": [
+        {
+         "big": "H",
+         "title": "Hammer-on (ligadura ascendente)"
+        },
+        {
+         "big": "P",
+         "title": "Pull-off (ligadura descendente)"
+        }
+       ]
+      },
+      {
+       "type": "ul",
+       "items": [
+        "<b>Hammer-on:</b> com a primeira nota soando, um dedo “martela” a corda numa casa mais aguda, e a nova nota soa sem nova palhetada.",
+        "<b>Pull-off:</b> o dedo é puxado (levemente para o lado) soltando a corda e deixando soar a nota mais grave que já estava posicionada, também sem palhetar."
+       ]
+      },
+      {
+       "type": "p",
+       "html": "Nas tablaturas do curso, o arco que liga duas notas indica a ligadura, e as letras <b>H</b> e <b>P</b> aparecem sob a nota alcançada. Os símbolos ⊓ e V mostram o sentido da palhetada nas notas que são de fato palhetadas."
+      },
+      {
+       "type": "note",
+       "html": "Só as notas com símbolo de palhetada recebem a palheta. As outras soam apenas pela ação da mão da escala."
+      }
+     ]
+    },
+    {
+     "id": "t1-2",
+     "title": "Como estudar os estudos básicos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Neste primeiro capítulo você trabalha os <b>fundamentos</b> da técnica com estudos básicos, que também melhoram a coordenação motora da mão da escala: primeiro com dois dedos de cada vez e depois com os quatro dedos no mesmo exercício."
+      },
+      {
+       "type": "ul",
+       "items": [
+        "Preste atenção ao <b>sentido das palhetadas</b> indicado em cada tablatura.",
+        "Faça <b>movimentos curtos</b> com as duas mãos e evite qualquer tensão muscular desnecessária.",
+        "Comece em andamentos bem lentos, entre 50 e 60 bpm, com metrônomo ou bateria eletrônica, dividindo o tempo em partes iguais conforme as figuras de cada exercício."
+       ]
+      },
+      {
+       "type": "note",
+       "html": "Só avance depois de executar cada exercício com <b>clareza nas notas</b>, <b>precisão no tempo</b> e <b>musculatura relaxada</b>. A velocidade não é o foco: ela vem como consequência do estudo focado na precisão. Por isso, neste capítulo, não há registro de andamento: os exercícios devem ser praticados devagar."
+      }
+     ]
+    },
+    {
+     "id": "t1-3",
+     "title": "Padrões de 2 dedos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Cada exercício trabalha pares de dedos, subindo (hammer-on) ou descendo (pull-off) pelas cordas. Compasso de 3 por 4, em colcheias."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 01 – Ligadura ascendente (hammer-on), digitações 1-2, 2-3 e 3-4",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 1.6{h} {sd} :8 2.6 :8 1.5{h} {sd} :8 2.5 :8 1.4{h} {sd} :8 2.4 |\n:8 1.3{h} {sd} :8 2.3 :8 1.2{h} {sd} :8 2.2 :8 1.1{h} {sd} :8 2.1 |\n:8 2.1{h} {su} :8 3.1 :8 2.2{h} {su} :8 3.2 :8 2.3{h} {su} :8 3.3 |\n:8 2.4{h} {su} :8 3.4 :8 2.5{h} {su} :8 3.5 :8 2.6{h} {su} :8 3.6"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 02 – Ligadura descendente (pull-off), digitações 2-1, 3-2 e 4-3",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 2.6{h} {sd} :8 1.6 :8 2.5{h} {sd} :8 1.5 :8 2.4{h} {sd} :8 1.4 |\n:8 2.3{h} {sd} :8 1.3 :8 2.2{h} {sd} :8 1.2 :8 2.1{h} {sd} :8 1.1 |\n:8 3.1{h} {su} :8 2.1 :8 3.2{h} {su} :8 2.2 :8 3.3{h} {su} :8 2.3 |\n:8 3.4{h} {su} :8 2.4 :8 3.5{h} {su} :8 2.5 :8 3.6{h} {su} :8 2.6"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 03 – Digitações 1-3 e 2-4",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 1.6{h} {sd} :8 3.6 :8 1.5{h} {sd} :8 3.5 :8 1.4{h} {sd} :8 3.4 |\n:8 1.3{h} {sd} :8 3.3 :8 1.2{h} {sd} :8 3.2 :8 1.1{h} {sd} :8 3.1 |\n:8 2.1{h} {su} :8 4.1 :8 2.2{h} {su} :8 4.2 :8 2.3{h} {su} :8 4.3 |\n:8 2.4{h} {su} :8 4.4 :8 2.5{h} {su} :8 4.5 :8 2.6{h} {su} :8 4.6"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 04 – Digitações 3-1 e 4-2",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 3.6{h} {sd} :8 1.6 :8 3.5{h} {sd} :8 1.5 :8 3.4{h} {sd} :8 1.4 |\n:8 3.3{h} {sd} :8 1.3 :8 3.2{h} {sd} :8 1.2 :8 3.1{h} {sd} :8 1.1 |\n:8 4.1{h} {su} :8 2.1 :8 4.2{h} {su} :8 2.2 :8 4.3{h} {su} :8 2.3 |\n:8 4.4{h} {su} :8 2.4 :8 4.5{h} {su} :8 2.5 :8 4.6{h} {su} :8 2.6"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 05 – Digitação 1-4",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 1.6{h} {sd} :8 4.6 :8 1.5{h} {sd} :8 4.5 :8 1.4{h} {sd} :8 4.4 |\n:8 1.3{h} {sd} :8 4.3 :8 1.2{h} {sd} :8 4.2 :8 1.1{h} {sd} :8 4.1 |\n:8 2.1{h} {su} :8 5.1 :8 2.2{h} {su} :8 5.2 :8 2.3{h} {su} :8 5.3 |\n:8 2.4{h} {su} :8 5.4 :8 2.5{h} {su} :8 5.5 :8 2.6{h} {su} :8 5.6"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 06 – Digitação 4-1",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 4.6{h} {sd} :8 1.6 :8 4.5{h} {sd} :8 1.5 :8 4.4{h} {sd} :8 1.4 |\n:8 4.3{h} {sd} :8 1.3 :8 4.2{h} {sd} :8 1.2 :8 4.1{h} {sd} :8 1.1 |\n:8 5.1{h} {su} :8 2.1 :8 5.2{h} {su} :8 2.2 :8 5.3{h} {su} :8 2.3 |\n:8 5.4{h} {su} :8 2.4 :8 5.5{h} {su} :8 2.5 :8 5.6{h} {su} :8 2.6"
+      }
+     ]
+    },
+    {
+     "id": "t1-4",
+     "title": "Padrões com os 4 dedos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora os quatro dedos aparecem no mesmo exercício. As notas passam a ser tocadas em semicolcheias, em compasso de 4 por 4."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 07 – Digitações 2-1, 3-1 e 4-1",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 2.1{h} {sd} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 3.1{h} :16 1.1{h} :16 3.1{h} :16 1.1{h} :16 3.1{h} :16 1.1{h} :16 3.1{h} :16 1.1{h} |\n:16 4.1{h} :16 1.1{h} :16 4.1{h} :16 1.1{h} :16 4.1{h} :16 1.1{h} :16 4.1{h} :16 1.1{h} :16 3.1{h} :16 1.1{h} :16 3.1{h} :16 1.1{h} :16 3.1{h} :16 1.1{h} :16 3.1{h} :16 1.1"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 08 – Digitações 2-1, 3-2, 4-3 e 4-2",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 2.1{h} {sd} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 2.1{h} :16 1.1 :16 3.1{h} {sd} :16 2.1{h} :16 3.1{h} :16 2.1{h} :16 3.1{h} :16 2.1{h} :16 3.1{h} :16 2.1 |\n:16 4.1{h} {sd} :16 3.1{h} :16 4.1{h} :16 3.1{h} :16 4.1{h} :16 3.1{h} :16 4.1{h} :16 3.1 :16 4.1{h} {sd} :16 2.1{h} :16 4.1{h} :16 2.1{h} :16 4.1{h} :16 2.1{h} :16 4.1{h} :16 2.1"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 09 – Digitações 1-2, 2-3, 3-4 e 2-4",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 1.6{h} {sd} :16 2.6{h} :16 1.6{h} :16 2.6 :16 2.6{h} {su} :16 3.6{h} :16 2.6{h} :16 3.6 :16 3.6{h} {sd} :16 4.6{h} :16 3.6{h} :16 4.6 :16 2.6{h} {su} :16 4.6{h} :16 2.6{h} :16 4.6 |\n:16 1.5{h} {sd} :16 2.5{h} :16 1.5{h} :16 2.5 :16 2.5{h} {su} :16 3.5{h} :16 2.5{h} :16 3.5 :16 3.5{h} {sd} :16 4.5{h} :16 3.5{h} :16 4.5 :16 2.5{h} {su} :16 4.5{h} :16 2.5{h} :16 4.5 |\n:16 1.4{h} {sd} :16 2.4{h} :16 1.4{h} :16 2.4 :16 2.4{h} {su} :16 3.4{h} :16 2.4{h} :16 3.4 :16 3.4{h} {sd} :16 4.4{h} :16 3.4{h} :16 4.4 :16 2.4{h} {su} :16 4.4{h} :16 2.4{h} :16 4.4 |\n:16 1.3{h} {sd} :16 2.3{h} :16 1.3{h} :16 2.3 :16 2.3{h} {su} :16 3.3{h} :16 2.3{h} :16 3.3 :16 3.3{h} {sd} :16 4.3{h} :16 3.3{h} :16 4.3 :16 2.3{h} {su} :16 4.3{h} :16 2.3{h} :16 4.3 |\n:16 1.2{h} {sd} :16 2.2{h} :16 1.2{h} :16 2.2 :16 2.2{h} {su} :16 3.2{h} :16 2.2{h} :16 3.2 :16 3.2{h} {sd} :16 4.2{h} :16 3.2{h} :16 4.2 :16 2.2{h} {su} :16 4.2{h} :16 2.2{h} :16 4.2 |\n:16 1.1{h} {sd} :16 2.1{h} :16 1.1{h} :16 2.1 :16 2.1{h} {su} :16 3.1{h} :16 2.1{h} :16 3.1 :16 3.1{h} {sd} :16 4.1{h} :16 3.1{h} :16 4.1 :16 2.1{h} {su} :16 4.1{h} :16 2.1{h} :16 4.1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "2. PADRÕES DE PENTATÔNICA",
+   "topics": [
+    {
+     "id": "t2-1",
+     "title": "Os cinco formatos da pentatônica",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Nesta segunda etapa usamos diversos padrões da escala <b>pentatônica</b>, tocados por muitos guitarristas, principalmente no Rock e no Heavy Metal. Por isso os próximos exemplos são bem interessantes do ponto de vista musical e podem ser incorporados ao seu fraseado."
+      },
+      {
+       "type": "p",
+       "html": "Veja os <b>5 formatos</b> da escala, cada um começando em um grau diferente, na tonalidade de Dó maior / Lá menor. A tônica (Dó) aparece em laranja."
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        2,
+        4,
+        7,
+        9
+       ],
+       "names": {
+        "0": "C",
+        "2": "D",
+        "4": "E",
+        "7": "G",
+        "9": "A"
+       },
+       "degs": {
+        "0": "T",
+        "2": "2M",
+        "4": "3M",
+        "7": "5J",
+        "9": "6M"
+       },
+       "title": "Formato 1",
+       "pos": [
+        [
+         0,
+         8
+        ],
+        [
+         0,
+         10
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         10
+        ]
+       ],
+       "range": [
+        6,
+        11
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        2,
+        4,
+        7,
+        9
+       ],
+       "names": {
+        "0": "C",
+        "2": "D",
+        "4": "E",
+        "7": "G",
+        "9": "A"
+       },
+       "degs": {
+        "0": "T",
+        "2": "2M",
+        "4": "3M",
+        "7": "5J",
+        "9": "6M"
+       },
+       "title": "Formato 2",
+       "pos": [
+        [
+         0,
+         10
+        ],
+        [
+         0,
+         12
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         2,
+         12
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         5,
+         10
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        8,
+        14
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        2,
+        4,
+        7,
+        9
+       ],
+       "names": {
+        "0": "C",
+        "2": "D",
+        "4": "E",
+        "7": "G",
+        "9": "A"
+       },
+       "degs": {
+        "0": "T",
+        "2": "2M",
+        "4": "3M",
+        "7": "5J",
+        "9": "6M"
+       },
+       "title": "Formato 3",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         0,
+         15
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         1,
+         15
+        ],
+        [
+         2,
+         12
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         15
+        ]
+       ],
+       "range": [
+        11,
+        16
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        2,
+        4,
+        7,
+        9
+       ],
+       "names": {
+        "0": "C",
+        "2": "D",
+        "4": "E",
+        "7": "G",
+        "9": "A"
+       },
+       "degs": {
+        "0": "T",
+        "2": "2M",
+        "4": "3M",
+        "7": "5J",
+        "9": "6M"
+       },
+       "title": "Formato 4",
+       "pos": [
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         5,
+         5
+        ]
+       ],
+       "range": [
+        1,
+        6
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        2,
+        4,
+        7,
+        9
+       ],
+       "names": {
+        "0": "C",
+        "2": "D",
+        "4": "E",
+        "7": "G",
+        "9": "A"
+       },
+       "degs": {
+        "0": "T",
+        "2": "2M",
+        "4": "3M",
+        "7": "5J",
+        "9": "6M"
+       },
+       "title": "Formato 5",
+       "pos": [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         8
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         5,
+         8
+        ]
+       ],
+       "range": [
+        4,
+        9
+       ],
+       "label": "names"
+      }
+     ]
+    },
+    {
+     "id": "t2-2",
+     "title": "Seqüências em 2 cordas (movimento horizontal)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Padrões em duas cordas que se repetem e vão subindo pela escala ao longo do braço."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 10 – Pentatônica de Sol maior / Mi menor (G/Em)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 12.1{h} {sd} :16 15.1{h} :16 12.1 :16 15.2 {su} :16 12.1{h} {sd} :16 15.1{h} :16 12.1 :16 15.2 {su} |\n:16 10.1{h} {sd} :16 12.1{h} :16 10.1 :16 12.2 {su} :16 10.1{h} {sd} :16 12.1{h} :16 10.1 :16 12.2 {su} |\n:16 7.1{h} {sd} :16 10.1{h} :16 7.1 :16 10.2 {su} :16 7.1{h} {sd} :16 10.1{h} :16 7.1 :16 10.2 {su} |\n:16 5.1{h} {sd} :16 7.1{h} :16 5.1 :16 8.2 {su} :16 5.1{h} {sd} :16 7.1{h} :16 5.1 :16 8.2 {su} |\n:16 3.1{h} {sd} :16 5.1{h} :16 3.1 :16 5.2 {su} :16 3.1{h} {sd} :16 5.1{h} :16 3.1 :16 5.2 {su} |\n:16 0.1{h} {sd} :16 3.1{h} :16 0.1 :16 3.2 {su} :16 0.1{h} {sd} :16 3.1{h} :16 0.1 :16 3.2 {su} |\n:16 0.2{h} {sd} :16 3.2{h} :16 0.2 :16 2.3 {su} :16 0.2{h} {sd} :16 3.2{h} :16 0.2 :16 2.3 {su} |\n:16 3.2{h} {sd} :16 5.2{h} :16 3.2 :16 4.3 {su} :16 3.2{h} {sd} :16 5.2{h} :16 3.2 :16 4.3 {su} |\n:16 5.2{h} {sd} :16 8.2{h} :16 5.2 :16 7.3 {su} :16 5.2{h} {sd} :16 8.2{h} :16 5.2 :16 7.3 {su} |\n:16 8.2{h} {sd} :16 10.2{h} :16 8.2 :16 9.3 {su} :16 8.2{h} {sd} :16 10.2{h} :16 8.2 :16 9.3 {su} |\n:16 10.2{h} {sd} :16 12.2{h} :16 10.2 :16 12.3 {su} :16 10.2{h} {sd} :16 12.2{h} :16 10.2 :16 12.3 {su} |\n:16 12.2{h} {sd} :16 15.2{h} :16 12.2 :16 14.3 {su} :16 12.2{h} {sd} :16 15.2{h} :16 12.2 :16 14.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex10",
+       "title": "Seu andamento no Ex. 10",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 11 – Pentatônica de Sol maior / Mi menor (G/Em)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 12.1{h} {tu 3 sd} :8 15.1{h} {tu 3} :8 12.1{h} {tu 3} :8 15.1{h} {tu 3} :8 12.1 {tu 3} :8 15.2 {tu 3 su} :8 12.1{h} {tu 3 sd} :8 15.1{h} {tu 3} :8 12.1{h} {tu 3} :8 15.1{h} {tu 3} :8 12.1 {tu 3} :8 15.2 {tu 3 su} |\n:8 10.1{h} {tu 3 sd} :8 12.1{h} {tu 3} :8 10.1{h} {tu 3} :8 12.1{h} {tu 3} :8 10.1 {tu 3} :8 12.2 {tu 3 su} :8 10.1{h} {tu 3 sd} :8 12.1{h} {tu 3} :8 10.1{h} {tu 3} :8 12.1{h} {tu 3} :8 10.1 {tu 3} :8 12.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex11",
+       "title": "Seu andamento no Ex. 11",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 12 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.1{h} {tu 3 sd} :8 3.1{h} {tu 3} :8 5.1{h} {tu 3} :8 3.1 {tu 3} :8 5.2{h} {tu 3 su} :8 3.2 {tu 3} :8 5.1{h} {tu 3 sd} :8 3.1{h} {tu 3} :8 5.1{h} {tu 3} :8 3.1 {tu 3} :8 5.2{h} {tu 3 su} :8 3.2 {tu 3} |\n:8 8.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 8.1{h} {tu 3} :8 5.1 {tu 3} :8 8.2{h} {tu 3 su} :8 5.2 {tu 3} :8 8.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 8.1{h} {tu 3} :8 5.1 {tu 3} :8 8.2{h} {tu 3 su} :8 5.2 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex12",
+       "title": "Seu andamento no Ex. 12",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 13 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 8.2{h} {sd} :16 5.2 :16 7.3 {su} :16 8.2{h} {sd} :16 5.2 :16 7.3 {su} :16 8.2{h} {sd} :16 5.2{h} :16 8.2{h} :16 5.2 :16 7.3 {su} :16 8.2{h} {sd} :16 5.2 :16 7.3 {su} :16 8.2{h} {sd} :16 5.2 |\n:16 10.2{h} {sd} :16 8.2 :16 9.3 {su} :16 10.2{h} {sd} :16 8.2 :16 9.3 {su} :16 10.2{h} {sd} :16 8.2{h} :16 10.2{h} :16 8.2 :16 9.3 {su} :16 10.2{h} {sd} :16 8.2 :16 9.3 {su} :16 10.2{h} {sd} :16 8.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex13",
+       "title": "Seu andamento no Ex. 13",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t2-3",
+     "title": "Pentatônica em 6 notas por tempo",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 14 – Pentatônica de Dó maior / Lá menor (C/Am) em 6 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 3.2{h} {tu 6 sd} :16 5.2 {tu 6} :16 3.1{h} {tu 6 sd} :16 5.1 {tu 6} :16 3.1 {tu 6 su} :16 5.2 {tu 6 su} :16 5.2{h} {tu 6 sd} :16 8.2 {tu 6} :16 5.1{h} {tu 6 sd} :16 8.1 {tu 6} :16 5.1 {tu 6 su} :16 8.2 {tu 6 su} :16 8.2{h} {tu 6 sd} :16 10.2 {tu 6} :16 8.1{h} {tu 6 sd} :16 10.1 {tu 6} :16 8.1 {tu 6 su} :16 10.2 {tu 6 su} :16 10.2{h} {tu 6 sd} :16 13.2 {tu 6} :16 10.1{h} {tu 6 sd} :16 12.1 {tu 6} :16 10.1 {tu 6 su} :16 13.2 {tu 6 sd} |\n:16 13.2{h} {tu 6 sd} :16 15.2 {tu 6} :16 12.1{h} {tu 6 sd} :16 15.1 {tu 6} :16 12.1 {tu 6 su} :16 15.2 {tu 6 su} :16 15.2{h} {tu 6 sd} :16 17.2 {tu 6} :16 15.1{h} {tu 6 sd} :16 17.1 {tu 6} :16 15.1 {tu 6 su} :16 17.2 {tu 6 su} :16 17.2{h} {tu 6 sd} :16 20.2 {tu 6} :16 17.1{h} {tu 6 sd} :16 20.1 {tu 6} :16 17.1 {tu 6 su} :16 20.2 {tu 6 su} :4 17.1{v} {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex14",
+       "title": "Seu andamento no Ex. 14",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t2-4",
+     "title": "Pentatônica com slides",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Os slides ligam notas de uma casa para outra deslizando o dedo, sem palhetar a nota de chegada. Alguns deles atravessam o compasso."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 15 – Pentatônica de Sol maior / Mi menor (G/Em) utilizando slides",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 3.2{h} {sd} :16 5.2 :16 3.1 {su} :16 5.2 {sd} :16 5.1{h} {su} :16 3.1 :16 5.2{h} {sd} :16 3.2{sl} :16 5.2{h} :16 8.2 :16 5.1 {su} :16 8.2 {sd} :16 7.1{h} {su} :16 5.1 :16 8.2{h} {sd} :16 5.2{sl} |\n:16 8.2{h} :16 10.2 :16 7.1 {su} :16 10.2 {sd} :16 10.1{h} {su} :16 7.1 :16 10.2{h} {sd} :16 8.2{sl} :16 10.2{h} :16 12.2 :16 10.1 {su} :16 12.2 {sd} :16 12.1{h} {su} :16 10.1 :16 12.2{h} {sd} :16 10.2{sl} |\n:16 12.2{h} :16 15.2 :16 12.1 {su} :16 15.2 {sd} :16 15.1{h} {su} :16 12.1 :16 15.2{h} {sd} :16 12.2{sl} :16 10.2{h} :16 12.2 :16 10.1 {su} :16 12.2 {sd} :16 12.1{h} {su} :16 10.1 :16 12.2{h} {sd} :16 10.2{sl} |\n:16 8.2{h} :16 10.2 :16 7.1 {su} :16 10.2 {sd} :16 10.1{h} {su} :16 7.1 :16 10.2{h} {sd} :16 8.2{sl} :16 5.2{h} :16 8.2 :16 5.1 {su} :16 8.2 {sd} :16 7.1{h} {su} :16 5.1 :16 8.2{h} {sd} :16 5.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex15",
+       "title": "Seu andamento no Ex. 15",
+       "start": 50
+      },
+      {
+       "type": "note",
+       "html": "Aplique os padrões acima nas outras cordas e em outros formatos, fazendo as adaptações necessárias para obedecer à escala em questão. Pratique-os também em outras tonalidades e tente usá-los nos seus improvisos."
+      }
+     ]
+    },
+    {
+     "id": "t2-5",
+     "title": "Pentatônica nas 6 cordas (movimento vertical)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Todos os padrões a seguir usam o <b>Formato 5</b> da respectiva pentatônica. Pratique-os também nos outros 4 formatos e depois transponha-os para outras tonalidades."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 16 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 8.1{h} {tu 5 sd} :16 5.1{h} {tu 5} :16 8.1{h} {tu 5} :16 5.1 {tu 5} :16 8.2{h} {tu 5 su} :16 5.2{h} {tu 5} :16 8.2{h} {tu 5} :16 5.2 {tu 5} :16 7.3{h} {tu 5 su} :16 5.3{h} {tu 5} :16 7.3{h} {tu 5} :16 5.3 {tu 5} :16 7.4{h} {tu 5 su} :16 5.4{h} {tu 5} :16 7.4{h} {tu 5} :16 5.4 {tu 5} :16 7.5{h} {tu 5 su} :16 5.5{h} {tu 5} :16 7.5{h} {tu 5} :16 5.5 {tu 5} |\n:16 8.6{h} {tu 5 su} :16 5.6{h} {tu 5} :16 8.6{h} {tu 5} :16 5.6 {tu 5} :16 7.5{h} {tu 5 sd} :16 5.5{h} {tu 5} :16 7.5{h} {tu 5} :16 5.5 {tu 5} :16 7.4{h} {tu 5 sd} :16 5.4{h} {tu 5} :16 7.4{h} {tu 5} :16 5.4 {tu 5} :16 7.3{h} {tu 5 sd} :16 5.3{h} {tu 5} :16 7.3{h} {tu 5} :16 5.3 {tu 5} :16 8.2{h} {tu 5 sd} :16 5.2{h} {tu 5} :16 8.2{h} {tu 5} :16 5.2 {tu 5}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex16",
+       "title": "Seu andamento no Ex. 16",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 17 – Pentatônica de Lá maior / Fá sustenido menor (A/F#m)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 2.6{h} {tu 5 sd} :16 5.6{h} {tu 5} :16 2.6{h} {tu 5} :16 5.6 {tu 5} :16 2.5{h} {tu 5 sd} :16 4.5{h} {tu 5} :16 2.5{h} {tu 5} :16 4.5 {tu 5} :16 2.4{h} {tu 5 sd} :16 4.4{h} {tu 5} :16 2.4{h} {tu 5} :16 4.4 {tu 5} :16 2.3{h} {tu 5 sd} :16 4.3{h} {tu 5} :16 2.3{h} {tu 5} :16 4.3 {tu 5} :16 2.2{h} {tu 5 sd} :16 5.2{h} {tu 5} :16 2.2{h} {tu 5} :16 5.2 {tu 5} |\n:16 2.1{h} {tu 5 sd} :16 5.1{h} {tu 5} :16 2.1{h} {tu 5} :16 5.1 {tu 5} :16 2.2{h} {tu 5 su} :16 5.2{h} {tu 5} :16 2.2{h} {tu 5} :16 5.2 {tu 5} :16 2.3{h} {tu 5 su} :16 4.3{h} {tu 5} :16 2.3{h} {tu 5} :16 4.3 {tu 5} :16 2.4{h} {tu 5 su} :16 4.4{h} {tu 5} :16 2.4{h} {tu 5} :16 4.4 {tu 5} :16 2.5{h} {tu 5 su} :16 4.5{h} {tu 5} :16 2.5{h} {tu 5} :16 4.5 {tu 5}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex17",
+       "title": "Seu andamento no Ex. 17",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 18 – Pentatônica de Mi maior / Dó sustenido menor (E/C#m)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 9.1{h} {sd} :16 12.1{h} :16 9.1 :16 12.2 {su} :16 9.2{h} {sd} :16 12.2{h} :16 9.2 :16 11.3 {su} :16 9.3{h} {sd} :16 11.3{h} :16 9.3 :16 11.4 {su} :16 9.4{h} {sd} :16 11.4{h} :16 9.4 :16 11.5 {su} |\n:16 9.5{h} {sd} :16 11.5{h} :16 9.5 :16 12.6 {su} :16 9.4{h} {sd} :16 11.4{h} :16 9.4 :16 11.5 {su} :16 9.3{h} {sd} :16 11.3{h} :16 9.3 :16 11.4 {su} :16 9.2{h} {sd} :16 12.2{h} :16 9.2 :16 11.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex18",
+       "title": "Seu andamento no Ex. 18",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 19 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.1{h} {tu 3 sd} :8 8.1{h} {tu 3} :8 5.1{h} {tu 3} :8 8.1{h} {tu 3} :8 5.1 {tu 3} :8 8.2 {tu 3 su} :8 5.2{h} {tu 3 sd} :8 8.2{h} {tu 3} :8 5.2{h} {tu 3} :8 8.2{h} {tu 3} :8 5.2 {tu 3} :8 7.3 {tu 3 su} |\n:8 5.3{h} {tu 3 sd} :8 7.3{h} {tu 3} :8 5.3{h} {tu 3} :8 7.3{h} {tu 3} :8 5.3 {tu 3} :8 7.4 {tu 3 su} :8 5.4{h} {tu 3 sd} :8 7.4{h} {tu 3} :8 5.4{h} {tu 3} :8 7.4{h} {tu 3} :8 5.4 {tu 3} :8 7.5 {tu 3 su} |\n:8 5.5{h} {tu 3 sd} :8 7.5{h} {tu 3} :8 5.5{h} {tu 3} :8 7.5{h} {tu 3} :8 5.5 {tu 3} :8 8.6 {tu 3 su} :8 5.4{h} {tu 3 sd} :8 7.4{h} {tu 3} :8 5.4{h} {tu 3} :8 7.4{h} {tu 3} :8 5.4 {tu 3} :8 7.5 {tu 3 su} |\n:8 5.3{h} {tu 3 sd} :8 7.3{h} {tu 3} :8 5.3{h} {tu 3} :8 7.3{h} {tu 3} :8 5.3 {tu 3} :8 7.4 {tu 3 su} :8 5.2{h} {tu 3 sd} :8 8.2{h} {tu 3} :8 5.2{h} {tu 3} :8 8.2{h} {tu 3} :8 5.2 {tu 3} :8 7.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex19",
+       "title": "Seu andamento no Ex. 19",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 20 – Pentatônica de Lá maior / Fá sustenido menor (A/F#m)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 2.6{h} {tu 3 sd} :8 5.6 {tu 3} :8 2.5{h} {tu 3 sd} :8 4.5 {tu 3} :8 2.4{h} {tu 3 sd} :8 4.4 {tu 3} :8 2.5{h} {tu 3 su} :8 4.5 {tu 3} :8 2.4{h} {tu 3 sd} :8 4.4 {tu 3} :8 2.3{h} {tu 3 sd} :8 4.3 {tu 3} |\n:8 2.4{h} {tu 3 su} :8 4.4 {tu 3} :8 2.3{h} {tu 3 sd} :8 4.3 {tu 3} :8 2.2{h} {tu 3 sd} :8 5.2 {tu 3} :8 2.3{h} {tu 3 su} :8 4.3 {tu 3} :8 2.2{h} {tu 3 sd} :8 5.2 {tu 3} :8 2.1{h} {tu 3 sd} :8 5.1 {tu 3} |\n:8 5.1{h} {tu 3 su} :8 2.1 {tu 3} :8 5.2{h} {tu 3 su} :8 2.2 {tu 3} :8 4.3{h} {tu 3 su} :8 2.3 {tu 3} :8 5.2{h} {tu 3 sd} :8 2.2 {tu 3} :8 4.3{h} {tu 3 su} :8 2.3 {tu 3} :8 4.4{h} {tu 3 su} :8 2.4 {tu 3} |\n:8 4.3{h} {tu 3 sd} :8 2.3 {tu 3} :8 4.4{h} {tu 3 su} :8 2.4 {tu 3} :8 4.5{h} {tu 3 su} :8 2.5 {tu 3} :8 4.4{h} {tu 3 sd} :8 2.4 {tu 3} :8 4.5{h} {tu 3 su} :8 2.5 {tu 3} :8 5.6{h} {tu 3 su} :8 2.6 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex20",
+       "title": "Seu andamento no Ex. 20",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t2-6",
+     "title": "Pentatônica nas 6 cordas: outras tonalidades",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 21 – Pentatônica de Ré maior / Si menor (D/Bm)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 7.6{h} {tu 3 sd} :8 10.6 {tu 3} :8 7.5 {tu 3 su} :8 10.6 {tu 3 su} :8 7.5{h} {tu 3 sd} :8 9.5{h} {tu 3} :8 7.5{h} {tu 3} :8 9.5 {tu 3} :8 7.4 {tu 3 su} :8 9.5 {tu 3 su} :8 7.4{h} {tu 3 sd} :8 9.4{h} {tu 3} |\n:8 7.4{h} {tu 3} :8 9.4 {tu 3} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 7.3{h} {tu 3 sd} :8 9.3{h} {tu 3} :8 7.3{h} {tu 3} :8 9.3 {tu 3} :8 7.2 {tu 3 su} :8 9.3 {tu 3 su} :8 7.2{h} {tu 3 sd} :8 10.2{h} {tu 3} |\n:8 7.2{h} {tu 3} :8 10.2 {tu 3} :8 7.1 {tu 3 su} :8 10.2 {tu 3 su} :8 7.1{h} {tu 3 sd} :8 10.1{h} {tu 3} :2 7.1{v}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex21",
+       "title": "Seu andamento no Ex. 21",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 22 – Pentatônica de Ré maior / Si menor (D/Bm)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.1{h} {tu 3 sd} :8 7.1 {tu 3} :8 10.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 10.2{h} {tu 3 su} :8 7.2{h} {tu 3} :8 10.2{h} {tu 3} :8 7.2 {tu 3} :8 9.3 {tu 3 su} :8 7.2 {tu 3 sd} :8 9.3{h} {tu 3 su} :8 7.3{h} {tu 3} |\n:8 9.3{h} {tu 3} :8 7.3 {tu 3} :8 9.4 {tu 3 su} :8 7.3 {tu 3 sd} :8 9.4{h} {tu 3 su} :8 7.4{h} {tu 3} :8 9.4{h} {tu 3} :8 7.4 {tu 3} :8 9.5 {tu 3 su} :8 7.4 {tu 3 sd} :8 9.5{h} {tu 3 su} :8 7.5{h} {tu 3} |\n:8 9.5{h} {tu 3} :8 7.5 {tu 3} :8 10.6 {tu 3 su} :8 7.5 {tu 3 sd} :8 10.6{h} {tu 3 su} :8 7.6{h} {tu 3} :2 10.6{v}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex22",
+       "title": "Seu andamento no Ex. 22",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 23 – Pentatônica de Si bemol maior / Sol menor (Bb/Gm)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.5 {tu 3 sd} :8 6.6{h} {tu 3 su} :8 3.6 {tu 3} :8 5.5{h} {tu 3 sd} :8 3.5 {tu 3} :8 6.6 {tu 3 su} :8 3.4 {tu 3 sd} :8 5.5{h} {tu 3 su} :8 3.5 {tu 3} :8 5.4{h} {tu 3 sd} :8 3.4 {tu 3} :8 5.5 {tu 3 su} |\n:8 3.3 {tu 3 sd} :8 5.4{h} {tu 3 su} :8 3.4 {tu 3} :8 5.3{h} {tu 3 sd} :8 3.3 {tu 3} :8 5.4 {tu 3 su} :8 3.2 {tu 3 sd} :8 5.3{h} {tu 3 su} :8 3.3 {tu 3} :8 6.2{h} {tu 3 sd} :8 3.2 {tu 3} :8 5.3 {tu 3 su} |\n:8 3.1 {tu 3 sd} :8 6.2{h} {tu 3 su} :8 3.2 {tu 3} :8 6.1{h} {tu 3 sd} :8 3.1 {tu 3} :8 6.2 {tu 3 su} :2 6.2{v} {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex23",
+       "title": "Seu andamento no Ex. 23",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 24 – Pentatônica de Si bemol maior / Sol menor (Bb/Gm)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 6.2 {tu 3 sd} :8 3.1{h} {tu 3 su} :8 6.1 {tu 3} :8 3.2{h} {tu 3 sd} :8 6.2 {tu 3} :8 3.1 {tu 3 su} :8 5.3 {tu 3 sd} :8 3.2{h} {tu 3 su} :8 6.2 {tu 3} :8 3.3{h} {tu 3 sd} :8 5.3 {tu 3} :8 3.2 {tu 3 su} |\n:8 5.4 {tu 3 sd} :8 3.3{h} {tu 3 su} :8 5.3 {tu 3} :8 3.4{h} {tu 3 sd} :8 5.4 {tu 3} :8 3.3 {tu 3 su} :8 5.5 {tu 3 sd} :8 3.4{h} {tu 3 su} :8 5.4 {tu 3} :8 3.5{h} {tu 3 sd} :8 5.5 {tu 3} :8 3.4 {tu 3 su} |\n:8 6.6 {tu 3 sd} :8 3.5{h} {tu 3 su} :8 5.5 {tu 3} :8 3.6{h} {tu 3 sd} :8 6.6 {tu 3} :8 3.5 {tu 3 su} :2 6.6{v} {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex24",
+       "title": "Seu andamento no Ex. 24",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 25 – Pentatônica de Fá maior / Ré menor (F/Dm)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.6{h} {tu 3 sd} :8 13.6 {tu 3} :8 10.5{h} {tu 3 sd} :8 12.5{h} {tu 3} :8 10.5 {tu 3} :8 13.6 {tu 3 su} :8 10.5{h} {tu 3 sd} :8 12.5 {tu 3} :8 10.4{h} {tu 3 sd} :8 12.4{h} {tu 3} :8 10.4 {tu 3} :8 12.5 {tu 3 su} |\n:8 10.4{h} {tu 3 sd} :8 12.4 {tu 3} :8 10.3{h} {tu 3 sd} :8 12.3{h} {tu 3} :8 10.3 {tu 3} :8 12.4 {tu 3 su} :8 10.3{h} {tu 3 sd} :8 12.3 {tu 3} :8 10.2{h} {tu 3 sd} :8 13.2{h} {tu 3} :8 10.2 {tu 3} :8 12.3 {tu 3 su} |\n:8 10.2{h} {tu 3 sd} :8 13.2 {tu 3} :8 10.1{h} {tu 3 sd} :8 13.1{h} {tu 3} :8 10.1 {tu 3} :8 13.2 {tu 3 su} :2 10.1{v} {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex25",
+       "title": "Seu andamento no Ex. 25",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 26 – Pentatônica de Fá maior / Ré menor (F/Dm)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 13.1{h} {tu 3 sd} :8 10.1 {tu 3} :8 13.2{h} {tu 3 su} :8 10.2{h} {tu 3} :8 13.2 {tu 3} :8 10.1 {tu 3 sd} :8 13.2{h} {tu 3 su} :8 10.2 {tu 3} :8 12.3{h} {tu 3 su} :8 10.3{h} {tu 3} :8 12.3 {tu 3} :8 10.2 {tu 3 sd} |\n:8 12.3{h} {tu 3 su} :8 10.3 {tu 3} :8 12.4{h} {tu 3 su} :8 10.4{h} {tu 3} :8 12.4 {tu 3} :8 10.3 {tu 3 sd} :8 12.4{h} {tu 3 su} :8 10.4 {tu 3} :8 12.5{h} {tu 3 su} :8 10.5{h} {tu 3} :8 12.5 {tu 3} :8 10.4 {tu 3 sd} |\n:8 12.5{h} {tu 3 su} :8 10.5 {tu 3} :8 13.6{h} {tu 3 su} :8 10.6{h} {tu 3} :8 13.6 {tu 3} :8 10.5 {tu 3 sd} :2 13.6{v} {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex26",
+       "title": "Seu andamento no Ex. 26",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t2-7",
+     "title": "Padrões adaptados de lições de Paul Gilbert",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Os exemplos 27 a 30 são padrões adaptados de lições do guitarrista Paul Gilbert. O sentido das palhetadas foi modificado para economizar movimentos da mão da palheta."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 27 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.6{h} {sd} :16 8.6 :16 5.5 {su} :16 8.6{h} {su} :16 5.6 :16 7.5{h} {sd} :16 5.5 :16 8.6 {su} :16 5.5{h} {sd} :16 7.5 :16 5.4 {su} :16 7.5{h} {su} :16 5.5 :16 7.4{h} {sd} :16 5.4 :16 7.5 {su} |\n:16 5.4{h} {sd} :16 7.4 :16 5.3 {su} :16 7.4{h} {sd} :16 5.4 :16 7.3{h} {su} :16 5.3 :16 7.4 {sd} :16 5.3{h} {su} :16 7.3 :16 5.2 {sd} :16 7.3{h} {su} :16 5.3 :16 8.2{h} {sd} :16 5.2 :16 7.3 {su} |\n:16 5.2{h} {sd} :16 8.2 :16 5.1 {su} :16 8.2{h} {sd} :16 5.2 :16 8.1{h} {su} :16 5.1 :16 8.2{sl} {sd} :2 10.2{v}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex27",
+       "title": "Seu andamento no Ex. 27",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 28 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 8.1{h} {su} :16 5.1 :16 8.2 {su} :16 5.1{h} {sd} :16 8.1 :16 5.2{h} {su} :16 8.2 :16 5.1 {sd} :16 8.2{h} {su} :16 5.2 :16 7.3 {su} :16 5.2{h} {sd} :16 8.2 :16 5.3{h} {su} :16 7.3 :16 5.2 {sd} |\n:16 7.3{h} {su} :16 5.3 :16 7.4 {sd} :16 5.3{h} {su} :16 7.3 :16 5.4{h} {sd} :16 7.4 :16 5.3 {su} :16 7.4{h} {sd} :16 5.4 :16 7.5 {su} :16 5.4{h} {sd} :16 7.4 :16 5.5{h} {su} :16 7.5 :16 5.4 {sd} |\n:16 7.5{h} {su} :16 5.5 :16 8.6 {sd} :16 5.5{h} {su} :16 7.5 :16 5.6{h} {sd} :16 8.6 :16 5.5{sl} {su} :2 3.5{v}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex28",
+       "title": "Seu andamento no Ex. 28",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 29 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.5{h} {sd} :16 5.5 :16 8.6 {su} :16 5.5{h} {sd} :16 7.5 :16 5.4 {su} :16 7.5{h} {su} :16 5.5 :16 7.4{h} {sd} :16 5.4 :16 7.5 {su} :16 5.4{h} {sd} :16 7.4 :16 5.3 {su} :16 7.4{h} {su} :16 5.4 |\n:16 7.3{h} {sd} :16 5.3 :16 7.4 {su} :16 5.3{h} {sd} :16 7.3 :16 5.2 {su} :16 7.3{h} {sd} :16 5.3 :16 8.2{h} {su} :16 5.2 :16 7.3 {sd} :16 5.2{h} {su} :16 8.2 :16 5.1 {sd} :16 8.2{h} {su} :16 5.2 |\n:1 8.1{v} {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex29",
+       "title": "Seu andamento no Ex. 29",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 30 – Pentatônica de Dó maior / Lá menor (C/Am)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.2{h} {su} :16 8.2 :16 5.1 {sd} :16 8.2{h} {su} :16 5.2 :16 7.3 {su} :16 5.2{h} {sd} :16 8.2 :16 5.3{h} {su} :16 7.3 :16 5.2 {sd} :16 7.3{h} {su} :16 5.3 :16 7.4 {su} :16 5.3{h} {sd} :16 7.3 |\n:16 5.4{h} {su} :16 7.4 :16 5.3 {sd} :16 7.4{h} {su} :16 5.4 :16 7.5 {sd} :16 5.4{h} {su} :16 7.4 :16 5.5{h} {sd} :16 7.5 :16 5.4 {su} :16 7.5{h} {sd} :16 5.5 :16 8.6 {su} :16 5.5{h} {sd} :16 7.5 |\n:1 5.6{v} {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex30",
+       "title": "Seu andamento no Ex. 30",
+       "start": 50
+      },
+      {
+       "type": "note",
+       "html": "Depois de praticar estes padrões nos 5 formatos da pentatônica e em outras tonalidades, pesquise outros tipos de pentatônica, como a pentatônica m6, a maior 7 e a m7(b5), e aplique os mesmos padrões."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
