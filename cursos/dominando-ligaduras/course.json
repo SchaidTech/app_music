@@ -878,6 +878,2359 @@
      ]
     }
    ]
+  },
+  {
+   "id": "m3",
+   "title": "3. PADRÕES DE ESCALA EM 1, 2 E 3 CORDAS",
+   "topics": [
+    {
+     "id": "t3-1",
+     "title": "Escalas em 1, 2 e 3 cordas",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Neste capítulo você trabalha com exercícios na <b>escala diatônica</b> em 1, 2 e 3 cordas, explorando diversas digitações e o <b>movimento horizontal</b> pelo braço da guitarra."
+      },
+      {
+       "type": "p",
+       "html": "Além da coordenação motora da mão da escala, os exercícios melhoram o preparo físico e o domínio das figuras rítmicas, servindo de preparação para várias situações que você vai encontrar ao tocar frases e padrões de escala."
+      },
+      {
+       "type": "note",
+       "html": "Daqui em diante cada exercício tem o registro de andamento. Comece devagar e só suba o andamento quando as notas estiverem claras e as mãos relaxadas."
+      }
+     ]
+    },
+    {
+     "id": "t3-2",
+     "title": "Seqüências de 3 e 6 notas em 1 corda (31 a 35)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Compasso de 2 por 4, com 3 notas por tempo (tercinas de colcheias) no primeiro grupo de exercícios."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 31 – Digitações 4-3-1 / 4-2-1, na escala de Fá sustenido menor (F#m)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.1{h} {tu 3 sd} :8 4.1{h} {tu 3} :8 2.1{h} {tu 3} :8 5.1{h} {tu 3} :8 4.1{h} {tu 3} :8 2.1 {tu 3} |\n:8 7.1{h} {tu 3 su} :8 5.1{h} {tu 3} :8 4.1{h} {tu 3} :8 7.1{h} {tu 3} :8 5.1{h} {tu 3} :8 4.1 {tu 3} |\n:8 9.1{h} {tu 3 sd} :8 7.1{h} {tu 3} :8 5.1{h} {tu 3} :8 9.1{h} {tu 3} :8 7.1{h} {tu 3} :8 5.1 {tu 3} |\n:8 10.1{h} {tu 3 su} :8 9.1{h} {tu 3} :8 7.1{h} {tu 3} :8 10.1{h} {tu 3} :8 9.1{h} {tu 3} :8 7.1 {tu 3} |\n:8 12.1{h} {tu 3 sd} :8 10.1{h} {tu 3} :8 9.1{h} {tu 3} :8 12.1{h} {tu 3} :8 10.1{h} {tu 3} :8 9.1 {tu 3} |\n:8 14.1{h} {tu 3 su} :8 12.1{h} {tu 3} :8 10.1{h} {tu 3} :8 14.1{h} {tu 3} :8 12.1{h} {tu 3} :8 10.1 {tu 3} |\n:8 16.1{h} {tu 3 sd} :8 14.1{h} {tu 3} :8 12.1{h} {tu 3} :8 16.1{h} {tu 3} :8 14.1{h} {tu 3} :8 12.1 {tu 3} |\n:8 17.1{h} {tu 3 su} :8 16.1{h} {tu 3} :8 14.1{h} {tu 3} :8 17.1{h} {tu 3} :8 16.1{h} {tu 3} :8 14.1 {tu 3}",
+       "hint": "Depois de tocar, aplique o movimento horizontal: repita o padrão em todas as regiões e digitações do braço."
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex31",
+       "title": "Seu andamento no Ex. 31",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 32 – Digitação 4-1-3",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.1{h} {tu 3 sd} :8 2.1{h} {tu 3} :8 4.1{h} {tu 3} :8 5.1{h} {tu 3} :8 2.1{h} {tu 3} :8 4.1 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex32",
+       "title": "Seu andamento no Ex. 32",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 33 – Juntando os padrões",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.1{h} {tu 6 sd} :16 2.1{h} {tu 6} :16 4.1{h} {tu 6} :16 5.1{h} {tu 6} :16 4.1{h} {tu 6} :16 2.1{h} {tu 6} :16 5.1{h} {tu 6} :16 2.1{h} {tu 6} :16 4.1{h} {tu 6} :16 5.1{h} {tu 6} :16 4.1{h} {tu 6} :16 2.1 {tu 6}",
+       "hint": "Dois padrões de 3 notas emendados em um tempo de 6 notas."
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex33",
+       "title": "Seu andamento no Ex. 33",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 34 – Padrão de 3 notas por tempo",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 2.1{h} {tu 3 sd} :8 4.1{h} {tu 3} :8 5.1{h} {tu 3} :8 2.1{h} {tu 3} :8 4.1{h} {tu 3} :8 5.1 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex34",
+       "title": "Seu andamento no Ex. 34",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 35 – Padrão de 3 notas por tempo",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 2.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 4.1{h} {tu 3} :8 2.1{h} {tu 3} :8 5.1{h} {tu 3} :8 4.1 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex35",
+       "title": "Seu andamento no Ex. 35",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t3-3",
+     "title": "Seqüências de 3 e 6 notas em 1 corda (36 a 39)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 36 – Juntando os padrões",
+       "tempo": 45,
+       "tex": "\\tempo 45\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 2.1{h} {tu 6 sd} :16 5.1{h} {tu 6} :16 4.1{h} {tu 6} :16 2.1{h} {tu 6} :16 4.1{h} {tu 6} :16 5.1{h} {tu 6} :16 2.1{h} {tu 6} :16 5.1{h} {tu 6} :16 4.1{h} {tu 6} :16 2.1{h} {tu 6} :16 4.1{h} {tu 6} :16 5.1 {tu 6}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex36",
+       "title": "Seu andamento no Ex. 36",
+       "start": 45
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 37 – Padrão de 3 notas por tempo",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 4.1{h} {tu 3 sd} :8 2.1{h} {tu 3} :8 5.1{h} {tu 3} :8 4.1{h} {tu 3} :8 2.1{h} {tu 3} :8 5.1 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex37",
+       "title": "Seu andamento no Ex. 37",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 38 – Padrão de 3 notas por tempo",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 4.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 2.1{h} {tu 3} :8 4.1{h} {tu 3} :8 5.1{h} {tu 3} :8 2.1 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex38",
+       "title": "Seu andamento no Ex. 38",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 39 – Juntando os padrões",
+       "tempo": 45,
+       "tex": "\\tempo 45\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 4.1{h} {tu 6 sd} :16 2.1{h} {tu 6} :16 5.1{h} {tu 6} :16 4.1{h} {tu 6} :16 5.1{h} {tu 6} :16 2.1{h} {tu 6} :16 4.1{h} {tu 6} :16 2.1{h} {tu 6} :16 5.1{h} {tu 6} :16 4.1{h} {tu 6} :16 5.1{h} {tu 6} :16 2.1 {tu 6}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex39",
+       "title": "Seu andamento no Ex. 39",
+       "start": 45
+      }
+     ]
+    },
+    {
+     "id": "t3-4",
+     "title": "Seqüências de 4 notas em 1 corda (40 a 44)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Novamente, aplique o movimento horizontal nos próximos exemplos."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 40 – Digitações 1-3-4-3 / 1-2-4-2, na escala de Dó menor (Cm)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 1.2{h} {sd} :16 3.2{h} :16 4.2{h} :16 3.2{h} :16 1.2{h} :16 3.2{h} :16 4.2{h} :16 3.2 |\n:16 3.2{h} {su} :16 4.2{h} :16 6.2{h} :16 4.2{h} :16 3.2{h} :16 4.2{h} :16 6.2{h} :16 4.2 |\n:16 4.2{h} {sd} :16 6.2{h} :16 8.2{h} :16 6.2{h} :16 4.2{h} :16 6.2{h} :16 8.2{h} :16 6.2 |\n:16 6.2{h} {su} :16 8.2{h} :16 9.2{h} :16 8.2{h} :16 6.2{h} :16 8.2{h} :16 9.2{h} :16 8.2 |\n:16 8.2{h} {sd} :16 9.2{h} :16 11.2{h} :16 9.2{h} :16 8.2{h} :16 9.2{h} :16 11.2{h} :16 9.2 |\n:16 9.2{h} {su} :16 11.2{h} :16 13.2{h} :16 11.2{h} :16 9.2{h} :16 11.2{h} :16 13.2{h} :16 11.2 |\n:16 11.2{h} {sd} :16 13.2{h} :16 15.2{h} :16 13.2{h} :16 11.2{h} :16 13.2{h} :16 15.2{h} :16 13.2 |\n:16 13.2{h} {su} :16 15.2{h} :16 16.2{h} :16 15.2{h} :16 13.2{h} :16 15.2{h} :16 16.2{h} :16 15.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex40",
+       "title": "Seu andamento no Ex. 40",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 41 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 1.2{h} {sd} :16 3.2{h} :16 1.2{h} :16 4.2{h} :16 1.2{h} :16 3.2{h} :16 1.2{h} :16 4.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex41",
+       "title": "Seu andamento no Ex. 41",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 42 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 1.2{h} {sd} :16 4.2{h} :16 1.2{h} :16 3.2{h} :16 1.2{h} :16 4.2{h} :16 1.2{h} :16 3.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex42",
+       "title": "Seu andamento no Ex. 42",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 43 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 1.2{h} {sd} :16 4.2{h} :16 3.2{h} :16 4.2{h} :16 1.2{h} :16 4.2{h} :16 3.2{h} :16 4.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex43",
+       "title": "Seu andamento no Ex. 43",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 44 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 3.2{h} {sd} :16 4.2{h} :16 3.2{h} :16 1.2{h} :16 3.2{h} :16 4.2{h} :16 3.2{h} :16 1.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex44",
+       "title": "Seu andamento no Ex. 44",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t3-5",
+     "title": "Seqüências de 4 notas em 1 corda (45 a 49)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 45 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 3.2{h} {sd} :16 1.2{h} :16 3.2{h} :16 4.2{h} :16 3.2{h} :16 1.2{h} :16 3.2{h} :16 4.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex45",
+       "title": "Seu andamento no Ex. 45",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 46 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 4.2{h} {sd} :16 3.2{h} :16 1.2{h} :16 3.2{h} :16 4.2{h} :16 3.2{h} :16 1.2{h} :16 3.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex46",
+       "title": "Seu andamento no Ex. 46",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 47 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 4.2{h} {sd} :16 3.2{h} :16 4.2{h} :16 1.2{h} :16 4.2{h} :16 3.2{h} :16 4.2{h} :16 1.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex47",
+       "title": "Seu andamento no Ex. 47",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 48 – Padrão de 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 4.2{h} {sd} :16 1.2{h} :16 3.2{h} :16 1.2{h} :16 4.2{h} :16 1.2{h} :16 3.2{h} :16 4.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex48",
+       "title": "Seu andamento no Ex. 48",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 49 – Seqüência em Lá maior / Fá sustenido menor (A/F#m), digitações 4-1-3-1 / 4-1-2-1",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 10.1{h} {sd} :16 7.1{h} :16 9.1{h} :16 7.1{h} :16 10.1{h} :16 7.1{h} :16 9.1{h} :16 7.1{h} :16 10.1{h} :16 7.1{h} :16 9.1{h} :16 7.1{h} :16 10.1{h} :16 7.1{h} :16 9.1{h} :16 7.1 |\n:16 7.1{h} {su} :16 4.1{h} :16 5.1{h} :16 4.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1 |\n:16 9.1{h} {sd} :16 5.1{h} :16 7.1{h} :16 5.1{h} :16 9.1{h} :16 5.1{h} :16 7.1{h} :16 5.1{h} :16 9.1{h} :16 5.1{h} :16 7.1{h} :16 5.1{h} :16 9.1{h} :16 5.1{h} :16 7.1{h} :16 5.1 |\n:16 5.1{h} {su} :16 2.1{h} :16 4.1{h} :16 2.1{h} :16 5.1{h} :16 2.1{h} :16 4.1{h} :16 2.1{h} :16 5.1{h} :16 2.1{h} :16 4.1{h} :16 2.1{h} :16 5.1{h} :16 2.1{h} :16 4.1{h} :16 2.1 |\n:16 7.1{h} {sd} :16 4.1{h} :16 5.1{h} :16 4.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1 |\n:16 4.1{h} {su} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 4.1{h} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 4.1{h} :16 1.1{h} :16 2.1{h} :16 1.1{h} :16 4.1{h} :16 1.1{h} :16 2.1{h} :16 1.1 |\n:16 5.1{h} {sd} :16 2.1{h} :16 4.1{h} :16 2.1{h} :16 5.1{h} :16 2.1{h} :16 4.1{h} :16 2.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1{h} :16 7.1{h} :16 4.1{h} :16 5.1{h} :16 4.1{h} |\n:16 9.1{h} :16 5.1{h} :16 7.1{h} :16 5.1{h} :16 9.1{h} :16 5.1{h} :16 7.1{h} :16 5.1{h} :16 9.1{h} :16 6.1{h} :16 7.1{h} :16 6.1{h} :16 9.1{h} :16 6.1{h} :16 7.1{h} :16 6.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex49",
+       "title": "Seu andamento no Ex. 49",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t3-6",
+     "title": "Seqüências de 5 notas em 1 corda",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Com 5 notas por tempo, o primeiro movimento de cada grupo muda de sentido a cada tempo."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 50 – Digitações 1-3-4-3-1 / 1-2-4-2-1 e 4-3-1-3-4 / 4-2-1-2-4, na escala de Dó maior / Lá menor (C/Am)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 2.3{h} {tu 5 sd} :16 4.3{h} {tu 5} :16 5.3{h} {tu 5} :16 4.3{h} {tu 5} :16 2.3 {tu 5} :16 7.3{h} {tu 5 su} :16 5.3{h} {tu 5} :16 4.3{h} {tu 5} :16 5.3{h} {tu 5} :16 7.3 {tu 5} |\n:16 5.3{h} {tu 5 sd} :16 7.3{h} {tu 5} :16 9.3{h} {tu 5} :16 7.3{h} {tu 5} :16 5.3 {tu 5} :16 10.3{h} {tu 5 su} :16 9.3{h} {tu 5} :16 7.3{h} {tu 5} :16 9.3{h} {tu 5} :16 10.3 {tu 5} |\n:16 9.3{h} {tu 5 sd} :16 10.3{h} {tu 5} :16 12.3{h} {tu 5} :16 10.3{h} {tu 5} :16 9.3 {tu 5} :16 14.3{h} {tu 5 su} :16 12.3{h} {tu 5} :16 10.3{h} {tu 5} :16 12.3{h} {tu 5} :16 14.3 {tu 5} |\n:16 12.3{h} {tu 5 sd} :16 14.3{h} {tu 5} :16 16.3{h} {tu 5} :16 14.3{h} {tu 5} :16 12.3 {tu 5} :16 17.3{h} {tu 5 su} :16 16.3{h} {tu 5} :16 14.3{h} {tu 5} :16 16.3{h} {tu 5} :16 17.3 {tu 5}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex50",
+       "title": "Seu andamento no Ex. 50",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t3-7",
+     "title": "Seqüências de 7 notas em 1 corda",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Procure aplicar estas seqüências também em outras regiões do braço, sempre respeitando a escala em questão."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 51 – Digitação 1-2-4-2-1-2-4",
+       "tempo": 45,
+       "tex": "\\tempo 45\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 2.4{h} {tu 7 sd} :16 3.4{h} {tu 7} :16 5.4{h} {tu 7} :16 3.4{h} {tu 7} :16 2.4{h} {tu 7} :16 3.4{h} {tu 7} :16 5.4 {tu 7} :16 2.4{h} {tu 7 su} :16 3.4{h} {tu 7} :16 5.4{h} {tu 7} :16 3.4{h} {tu 7} :16 2.4{h} {tu 7} :16 3.4{h} {tu 7} :16 5.4 {tu 7}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex51",
+       "title": "Seu andamento no Ex. 51",
+       "start": 45
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 52 – Digitação 4-3-1-3-4-3-1",
+       "tempo": 45,
+       "tex": "\\tempo 45\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 10.4{h} {tu 7 sd} :16 9.4{h} {tu 7} :16 7.4{h} {tu 7} :16 9.4{h} {tu 7} :16 10.4{h} {tu 7} :16 9.4{h} {tu 7} :16 7.4 {tu 7} :16 10.4{h} {tu 7 su} :16 9.4{h} {tu 7} :16 7.4{h} {tu 7} :16 9.4{h} {tu 7} :16 10.4{h} {tu 7} :16 9.4{h} {tu 7} :16 7.4 {tu 7}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex52",
+       "title": "Seu andamento no Ex. 52",
+       "start": 45
+      }
+     ]
+    },
+    {
+     "id": "t3-8",
+     "title": "Padrões de escala diatônica em 2 e 3 cordas (53 a 56)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora a escala passa a ser tocada em duas e três cordas, com padrões curtos que se repetem."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 53 – Padrão em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 3.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 6.1{h} {tu 3} :8 5.1{h} {tu 3} :8 3.1 {tu 3} :8 6.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex53",
+       "title": "Seu andamento no Ex. 53",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 54 – Padrão em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 3.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 3.1 {tu 3} :8 6.2{h} {tu 3 su} :8 4.2{h} {tu 3} :8 6.2 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex54",
+       "title": "Seu andamento no Ex. 54",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 55 – Padrão em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 3.1 {tu 3 sd} :8 6.2{h} {tu 3 su} :8 4.2{h} {tu 3} :8 3.2{h} {tu 3} :8 4.2{h} {tu 3} :8 6.2 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex55",
+       "title": "Seu andamento no Ex. 55",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 56 – Padrão em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 6.1{h} {sd} :16 5.1{h} :16 3.1 :16 6.2{h} {su} :16 4.2{h} :16 6.2 :16 3.1{h} {sd} :16 5.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex56",
+       "title": "Seu andamento no Ex. 56",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t3-9",
+     "title": "Padrões de escala diatônica em 2 e 3 cordas (57 a 61)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 57 – Padrão em 2 cordas",
+       "tempo": 55,
+       "tex": "\\tempo 55\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.1{h} {sd} :16 3.1 :16 6.2{h} {su} :16 4.2{h} :16 3.2{h} :16 4.2{h} :16 6.2 :16 3.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex57",
+       "title": "Seu andamento no Ex. 57",
+       "start": 55
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 58 – Padrão em 2 cordas",
+       "tempo": 55,
+       "tex": "\\tempo 55\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 3.1 {sd} :16 6.2{h} {su} :16 4.2{h} :16 3.2 :16 5.3 {su} :16 3.2{h} {sd} :16 4.2{h} :16 6.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex58",
+       "title": "Seu andamento no Ex. 58",
+       "start": 55
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 59 – Padrão em 2 cordas",
+       "tempo": 55,
+       "tex": "\\tempo 55\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 6.1{h} {tu 6 sd} :16 5.1{h} {tu 6} :16 3.1 {tu 6} :16 6.2{h} {tu 6 su} :16 4.2{h} {tu 6} :16 3.2 {tu 6} :16 5.3 {tu 6 su} :16 3.2{h} {tu 6 sd} :16 4.2{h} {tu 6} :16 6.2 {tu 6} :16 3.1{h} {tu 6 sd} :16 5.1 {tu 6}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex59",
+       "title": "Seu andamento no Ex. 59",
+       "start": 55
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 60 – Padrão em 2 cordas",
+       "tempo": 55,
+       "tex": "\\tempo 55\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.1{h} {tu 6 sd} :16 3.1 {tu 6} :16 6.2{h} {tu 6 su} :16 4.2{h} {tu 6} :16 3.2 {tu 6} :16 5.3{h} {tu 6 su} :16 3.3{h} {tu 6} :16 5.3 {tu 6} :16 3.2{h} {tu 6 sd} :16 4.2{h} {tu 6} :16 6.2 {tu 6} :16 3.1 {tu 6 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex60",
+       "title": "Seu andamento no Ex. 60",
+       "start": 55
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 61 – Padrão em 2 cordas",
+       "tempo": 55,
+       "tex": "\\tempo 55\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 3.1 {tu 6 sd} :16 6.2{h} {tu 6 su} :16 4.2{h} {tu 6} :16 3.2 {tu 6} :16 5.3{h} {tu 6 su} :16 3.3{h} {tu 6} :16 2.3{h} {tu 6} :16 3.3{h} {tu 6} :16 5.3 {tu 6} :16 3.2{h} {tu 6 sd} :16 4.2{h} {tu 6} :16 6.2 {tu 6}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex61",
+       "title": "Seu andamento no Ex. 61",
+       "start": 55
+      }
+     ]
+    },
+    {
+     "id": "t3-10",
+     "title": "Desenhos melódicos em 2 cordas",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Desenhos melódicos são padrões que sobem e descem pela escala em formas mais variadas. Siga aplicando o movimento horizontal também nos próximos exemplos."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 62 – Desenho melódico na escala de Lá maior / Fá sustenido menor (A/F#m)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.1{h} {tu 3 sd} :8 4.1{h} {tu 3} :8 2.1{h} {tu 3} :8 4.1{h} {tu 3} :8 2.1 {tu 3} :8 5.2 {tu 3 su} :8 2.1 {tu 3 sd} :8 5.2{h} {tu 3 su} :8 3.2{h} {tu 3} :8 5.2{h} {tu 3} :8 3.2{h} {tu 3} :8 2.2 {tu 3} |\n:8 7.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 4.1{h} {tu 3} :8 5.1{h} {tu 3} :8 4.1 {tu 3} :8 7.2 {tu 3 su} :8 4.1 {tu 3 sd} :8 7.2{h} {tu 3 su} :8 5.2{h} {tu 3} :8 7.2{h} {tu 3} :8 5.2{h} {tu 3} :8 3.2 {tu 3} |\n:8 9.1{h} {tu 3 sd} :8 7.1{h} {tu 3} :8 5.1{h} {tu 3} :8 7.1{h} {tu 3} :8 5.1 {tu 3} :8 9.2 {tu 3 su} :8 5.1 {tu 3 sd} :8 9.2{h} {tu 3 su} :8 7.2{h} {tu 3} :8 9.2{h} {tu 3} :8 7.2{h} {tu 3} :8 5.2 {tu 3} |\n:8 10.1{h} {tu 3 sd} :8 9.1{h} {tu 3} :8 7.1{h} {tu 3} :8 9.1{h} {tu 3} :8 7.1 {tu 3} :8 10.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 10.2{h} {tu 3 su} :8 9.2{h} {tu 3} :8 10.2{h} {tu 3} :8 9.2{h} {tu 3} :8 7.2 {tu 3} |\n:8 12.1{h} {tu 3 sd} :8 10.1{h} {tu 3} :8 9.1{h} {tu 3} :8 10.1{h} {tu 3} :8 9.1 {tu 3} :8 12.2 {tu 3 su} :8 9.1 {tu 3 sd} :8 12.2{h} {tu 3 su} :8 10.2{h} {tu 3} :8 12.2{h} {tu 3} :8 10.2{h} {tu 3} :8 9.2 {tu 3} |\n:8 14.1{h} {tu 3 sd} :8 12.1{h} {tu 3} :8 10.1{h} {tu 3} :8 12.1{h} {tu 3} :8 10.1 {tu 3} :8 14.2 {tu 3 su} :8 10.1 {tu 3 sd} :8 14.2{h} {tu 3 su} :8 12.2{h} {tu 3} :8 14.2{h} {tu 3} :8 12.2{h} {tu 3} :8 10.2 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex62",
+       "title": "Seu andamento no Ex. 62",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 63 – Desenho melódico em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 2.2{h} {tu 3 su} :8 3.2{h} {tu 3} :8 5.2{h} {tu 3} :8 3.2{h} {tu 3} :8 5.2 {tu 3} :8 2.1 {tu 3 sd} :8 5.2 {tu 3 su} :8 2.1{h} {tu 3 sd} :8 4.1{h} {tu 3} :8 2.1{h} {tu 3} :8 4.1{h} {tu 3} :8 5.1 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex63",
+       "title": "Seu andamento no Ex. 63",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 64 – Desenho melódico em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.1{h} {tu 3 sd} :8 4.1{h} {tu 3} :8 2.1{h} {tu 3} :8 4.1{h} {tu 3} :8 2.1 {tu 3} :8 5.2 {tu 3 su} :8 2.1 {tu 3 sd} :8 5.2{h} {tu 3 su} :8 3.2{h} {tu 3} :8 5.2{h} {tu 3} :8 3.2{h} {tu 3} :8 2.2{h} {tu 3} |\n:8 3.2{h} {tu 3} :8 2.2{h} {tu 3} :8 3.2{h} {tu 3} :8 5.2{h} {tu 3} :8 3.2{h} {tu 3} :8 5.2 {tu 3} :8 2.1 {tu 3 sd} :8 5.2 {tu 3 su} :8 2.1{h} {tu 3 sd} :8 4.1{h} {tu 3} :8 2.1{h} {tu 3} :8 4.1 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex64",
+       "title": "Seu andamento no Ex. 64",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 65 – Desenho melódico em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 5.1{h} {sd} :16 4.1{h} :16 2.1 :16 5.2 {su} :16 4.1{h} {sd} :16 2.1 :16 5.2{h} {su} :16 3.2 :16 2.1 {sd} :16 5.2{h} {su} :16 3.2{h} :16 2.2"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex65",
+       "title": "Seu andamento no Ex. 65",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 66 – Desenho melódico em 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 2.2{h} {su} :16 3.2{h} :16 5.2 :16 2.1 {sd} :16 3.2{h} {su} :16 5.2 :16 2.1{h} {sd} :16 4.1 :16 5.2 {su} :16 2.1{h} {sd} :16 4.1{h} :16 5.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex66",
+       "title": "Seu andamento no Ex. 66",
+       "start": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "4. PADRÕES DE ESCALA NAS 6 CORDAS",
+   "topics": [
+    {
+     "id": "t4-1",
+     "title": "Os sete formatos da escala de Fá maior",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora você aplica os padrões de escala diatônica do capítulo anterior em <b>todas as cordas</b> da guitarra, no que chamamos de <b>movimento vertical</b>."
+      },
+      {
+       "type": "p",
+       "html": "Veja os sete formatos da escala de <b>Fá maior</b> em 3 notas por corda, cada um começando em um grau da escala. A tônica (a nota Fá) aparece em laranja."
+      },
+      {
+       "type": "scale",
+       "root": 5,
+       "pcs": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+       ],
+       "names": {
+        "5": "F",
+        "7": "G",
+        "9": "A",
+        "10": "Bb",
+        "0": "C",
+        "2": "D",
+        "4": "E"
+       },
+       "degs": {
+        "5": "T",
+        "7": "2M",
+        "9": "3M",
+        "10": "4J",
+        "0": "5J",
+        "2": "6M",
+        "4": "7M"
+       },
+       "title": "Formato 1",
+       "pos": [
+        [
+         0,
+         1
+        ],
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         2
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "range": [
+        0,
+        7
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 5,
+       "pcs": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+       ],
+       "names": {
+        "5": "F",
+        "7": "G",
+        "9": "A",
+        "10": "Bb",
+        "0": "C",
+        "2": "D",
+        "4": "E"
+       },
+       "degs": {
+        "5": "T",
+        "7": "2M",
+        "9": "3M",
+        "10": "4J",
+        "0": "5J",
+        "2": "6M",
+        "4": "7M"
+       },
+       "title": "Formato 2",
+       "pos": [
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         1,
+         3
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         5
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         8
+        ]
+       ],
+       "range": [
+        2,
+        9
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 5,
+       "pcs": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+       ],
+       "names": {
+        "5": "F",
+        "7": "G",
+        "9": "A",
+        "10": "Bb",
+        "0": "C",
+        "2": "D",
+        "4": "E"
+       },
+       "degs": {
+        "5": "T",
+        "7": "2M",
+        "9": "3M",
+        "10": "4J",
+        "0": "5J",
+        "2": "6M",
+        "4": "7M"
+       },
+       "title": "Formato 3",
+       "pos": [
+        [
+         0,
+         5
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         0,
+         8
+        ],
+        [
+         1,
+         5
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         8
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         6
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         10
+        ]
+       ],
+       "range": [
+        4,
+        11
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 5,
+       "pcs": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+       ],
+       "names": {
+        "5": "F",
+        "7": "G",
+        "9": "A",
+        "10": "Bb",
+        "0": "C",
+        "2": "D",
+        "4": "E"
+       },
+       "degs": {
+        "5": "T",
+        "7": "2M",
+        "9": "3M",
+        "10": "4J",
+        "0": "5J",
+        "2": "6M",
+        "4": "7M"
+       },
+       "title": "Formato 4",
+       "pos": [
+        [
+         0,
+         6
+        ],
+        [
+         0,
+         8
+        ],
+        [
+         0,
+         10
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         8
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         2,
+         7
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         3,
+         10
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         10
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        5,
+        13
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 5,
+       "pcs": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+       ],
+       "names": {
+        "5": "F",
+        "7": "G",
+        "9": "A",
+        "10": "Bb",
+        "0": "C",
+        "2": "D",
+        "4": "E"
+       },
+       "degs": {
+        "5": "T",
+        "7": "2M",
+        "9": "3M",
+        "10": "4J",
+        "0": "5J",
+        "2": "6M",
+        "4": "7M"
+       },
+       "title": "Formato 5",
+       "pos": [
+        [
+         0,
+         8
+        ],
+        [
+         0,
+         10
+        ],
+        [
+         0,
+         12
+        ],
+        [
+         1,
+         8
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         2,
+         12
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         10
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         5,
+         10
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         13
+        ]
+       ],
+       "range": [
+        7,
+        14
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 5,
+       "pcs": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+       ],
+       "names": {
+        "5": "F",
+        "7": "G",
+        "9": "A",
+        "10": "Bb",
+        "0": "C",
+        "2": "D",
+        "4": "E"
+       },
+       "degs": {
+        "5": "T",
+        "7": "2M",
+        "9": "3M",
+        "10": "4J",
+        "0": "5J",
+        "2": "6M",
+        "4": "7M"
+       },
+       "title": "Formato 6",
+       "pos": [
+        [
+         0,
+         10
+        ],
+        [
+         0,
+         12
+        ],
+        [
+         0,
+         13
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         1,
+         13
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         2,
+         12
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         10
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         13
+        ],
+        [
+         5,
+         15
+        ]
+       ],
+       "range": [
+        9,
+        16
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 5,
+       "pcs": [
+        0,
+        2,
+        4,
+        5,
+        7,
+        9,
+        10
+       ],
+       "names": {
+        "5": "F",
+        "7": "G",
+        "9": "A",
+        "10": "Bb",
+        "0": "C",
+        "2": "D",
+        "4": "E"
+       },
+       "degs": {
+        "5": "T",
+        "7": "2M",
+        "9": "3M",
+        "10": "4J",
+        "0": "5J",
+        "2": "6M",
+        "4": "7M"
+       },
+       "title": "Formato 7",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         0,
+         13
+        ],
+        [
+         0,
+         15
+        ],
+        [
+         1,
+         12
+        ],
+        [
+         1,
+         13
+        ],
+        [
+         1,
+         15
+        ],
+        [
+         2,
+         12
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         2,
+         15
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         3,
+         14
+        ],
+        [
+         3,
+         15
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         4,
+         15
+        ],
+        [
+         4,
+         17
+        ],
+        [
+         5,
+         13
+        ],
+        [
+         5,
+         15
+        ],
+        [
+         5,
+         17
+        ]
+       ],
+       "range": [
+        11,
+        18
+       ],
+       "label": "names"
+      }
+     ]
+    },
+    {
+     "id": "t4-2",
+     "title": "Seqüências de 3 notas por tempo (Formato 1)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "O padrão sobe por todas as cordas e depois desce. Compasso de 4 por 4, com 3 notas por tempo."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 67 – Digitações 1-2-4 / 1-3-4, aplicadas ao Formato 1",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 1.6{h} {tu 3 sd} :8 3.6{h} {tu 3} :8 5.6 {tu 3} :8 1.5{h} {tu 3 sd} :8 3.5{h} {tu 3} :8 5.5 {tu 3} :8 2.4{h} {tu 3 sd} :8 3.4{h} {tu 3} :8 5.4 {tu 3} :8 2.3{h} {tu 3 sd} :8 3.3{h} {tu 3} :8 5.3 {tu 3} |\n:8 3.2{h} {tu 3 sd} :8 5.2{h} {tu 3} :8 6.2 {tu 3} :8 3.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 6.1 {tu 3} :8 3.1{h} {tu 3 su} :8 5.1{h} {tu 3} :8 6.1 {tu 3} :8 3.2{h} {tu 3 su} :8 5.2{h} {tu 3} :8 6.2 {tu 3} |\n:8 2.3{h} {tu 3 su} :8 3.3{h} {tu 3} :8 5.3 {tu 3} :8 2.4{h} {tu 3 su} :8 3.4{h} {tu 3} :8 5.4 {tu 3} :8 1.5{h} {tu 3 su} :8 3.5{h} {tu 3} :8 5.5 {tu 3} :8 1.6{h} {tu 3 su} :8 3.6{h} {tu 3} :8 5.6 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex67",
+       "title": "Seu andamento no Ex. 67",
+       "start": 60
+      },
+      {
+       "type": "h3",
+       "text": "Aplique também estas digitações"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Digitação A",
+        "Digitação B"
+       ],
+       "rows": [
+        [
+         "1-4-2",
+         "1-4-3"
+        ],
+        [
+         "2-1-4",
+         "3-1-4"
+        ],
+        [
+         "2-4-1",
+         "3-4-1"
+        ],
+        [
+         "4-1-2",
+         "4-1-3"
+        ],
+        [
+         "4-2-1",
+         "4-3-1"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4-3",
+     "title": "Seqüências de 4 notas por tempo (Formato 2)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 68 – Digitações 1-2-4-2 / 1-3-4-3, aplicadas ao Formato 2",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.1{h} {su} :16 6.1{h} :16 8.1{h} :16 6.1 :16 5.2{h} {su} :16 6.2{h} :16 8.2{h} :16 6.2 :16 3.3{h} {su} :16 5.3{h} :16 7.3{h} :16 5.3 :16 3.4{h} {su} :16 5.4{h} :16 7.4{h} :16 5.4 |\n:16 3.5{h} {su} :16 5.5{h} :16 7.5{h} :16 5.5 :16 3.6{h} {su} :16 5.6{h} :16 6.6{h} :16 5.6 :16 3.6{h} {sd} :16 5.6{h} :16 6.6{h} :16 5.6 :16 3.5{h} {sd} :16 5.5{h} :16 7.5{h} :16 5.5 |\n:16 3.4{h} {sd} :16 5.4{h} :16 7.4{h} :16 5.4 :16 3.3{h} {sd} :16 5.3{h} :16 7.3{h} :16 5.3 :16 5.2{h} {sd} :16 6.2{h} :16 8.2{h} :16 6.2 :16 5.1{h} {sd} :16 6.1{h} :16 8.1{h} :16 6.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex68",
+       "title": "Seu andamento no Ex. 68",
+       "start": 60
+      },
+      {
+       "type": "h3",
+       "text": "Aplique também estas digitações"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Digitação A",
+        "Digitação B"
+       ],
+       "rows": [
+        [
+         "1-4-2-4",
+         "1-4-3-4"
+        ],
+        [
+         "4-2-1-2",
+         "4-3-1-3"
+        ],
+        [
+         "4-1-2-1",
+         "4-1-3-1"
+        ],
+        [
+         "1-2-1-4",
+         "1-3-1-4"
+        ],
+        [
+         "1-4-1-2",
+         "1-4-1-3"
+        ],
+        [
+         "2-4-2-1",
+         "3-4-3-1"
+        ],
+        [
+         "2-1-2-4",
+         "3-1-3-4"
+        ],
+        [
+         "4-2-4-1",
+         "4-3-4-1"
+        ],
+        [
+         "4-1-4-2",
+         "4-1-4-3"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4-4",
+     "title": "Seqüências de 5 notas por tempo (Formato 3)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 69 – Digitações 1-2-4-2-1 / 1-3-4-3-1 e 4-2-1-2-4 / 4-3-1-3-4, aplicadas ao Formato 3",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.6{h} {tu 5 sd} :16 6.6{h} {tu 5} :16 8.6{h} {tu 5} :16 6.6{h} {tu 5} :16 5.6 {tu 5} :16 8.5{h} {tu 5 sd} :16 7.5{h} {tu 5} :16 5.5{h} {tu 5} :16 7.5{h} {tu 5} :16 8.5 {tu 5} |\n:16 5.4{h} {tu 5 sd} :16 7.4{h} {tu 5} :16 8.4{h} {tu 5} :16 7.4{h} {tu 5} :16 5.4 {tu 5} :16 9.3{h} {tu 5 sd} :16 7.3{h} {tu 5} :16 5.3{h} {tu 5} :16 7.3{h} {tu 5} :16 9.3 {tu 5} |\n:16 6.2{h} {tu 5 sd} :16 8.2{h} {tu 5} :16 10.2{h} {tu 5} :16 8.2{h} {tu 5} :16 6.2 {tu 5} :16 10.1{h} {tu 5 sd} :16 8.1{h} {tu 5} :16 6.1{h} {tu 5} :16 8.1{h} {tu 5} :16 10.1 {tu 5} |\n:16 6.1{h} {tu 5 su} :16 8.1{h} {tu 5} :16 10.1{h} {tu 5} :16 8.1{h} {tu 5} :16 6.1 {tu 5} :16 10.2{h} {tu 5 su} :16 8.2{h} {tu 5} :16 6.2{h} {tu 5} :16 8.2{h} {tu 5} :16 10.2 {tu 5} |\n:16 5.3{h} {tu 5 su} :16 7.3{h} {tu 5} :16 9.3{h} {tu 5} :16 7.3{h} {tu 5} :16 5.3 {tu 5} :16 8.4{h} {tu 5 su} :16 7.4{h} {tu 5} :16 5.4{h} {tu 5} :16 7.4{h} {tu 5} :16 8.4 {tu 5} |\n:16 5.5{h} {tu 5 su} :16 7.5{h} {tu 5} :16 8.5{h} {tu 5} :16 7.5{h} {tu 5} :16 5.5 {tu 5} :16 8.6{h} {tu 5 su} :16 6.6{h} {tu 5} :16 5.6{h} {tu 5} :16 6.6{h} {tu 5} :16 8.6 {tu 5}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex69",
+       "title": "Seu andamento no Ex. 69",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t4-5",
+     "title": "Seqüências de 6 notas por tempo (Formato 4)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 70 – Digitações 4-1-2-4-2-1 / 4-1-3-4-3-1, aplicadas ao Formato 4",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 12.1{h} {tu 6 su} :16 8.1{h} {tu 6} :16 10.1{h} {tu 6} :16 12.1{h} {tu 6} :16 10.1{h} {tu 6} :16 8.1 {tu 6} :16 11.2{h} {tu 6 su} :16 8.2{h} {tu 6} :16 10.2{h} {tu 6} :16 11.2{h} {tu 6} :16 10.2{h} {tu 6} :16 8.2 {tu 6} |\n:16 10.3{h} {tu 6 su} :16 7.3{h} {tu 6} :16 9.3{h} {tu 6} :16 10.3{h} {tu 6} :16 9.3{h} {tu 6} :16 7.3 {tu 6} :16 10.4{h} {tu 6 su} :16 7.4{h} {tu 6} :16 8.4{h} {tu 6} :16 10.4{h} {tu 6} :16 8.4{h} {tu 6} :16 7.4 {tu 6} |\n:16 10.5{h} {tu 6 su} :16 7.5{h} {tu 6} :16 8.5{h} {tu 6} :16 10.5{h} {tu 6} :16 8.5{h} {tu 6} :16 7.5 {tu 6} :16 10.6{h} {tu 6 su} :16 6.6{h} {tu 6} :16 8.6{h} {tu 6} :16 10.6{h} {tu 6} :16 8.6{h} {tu 6} :16 6.6 {tu 6} |\n:16 10.6{h} {tu 6 sd} :16 6.6{h} {tu 6} :16 8.6{h} {tu 6} :16 10.6{h} {tu 6} :16 8.6{h} {tu 6} :16 6.6 {tu 6} :16 10.5{h} {tu 6 sd} :16 7.5{h} {tu 6} :16 8.5{h} {tu 6} :16 10.5{h} {tu 6} :16 8.5{h} {tu 6} :16 7.5 {tu 6} |\n:16 10.4{h} {tu 6 sd} :16 7.4{h} {tu 6} :16 8.4{h} {tu 6} :16 10.4{h} {tu 6} :16 8.4{h} {tu 6} :16 7.4 {tu 6} :16 10.3{h} {tu 6 sd} :16 7.3{h} {tu 6} :16 9.3{h} {tu 6} :16 10.3{h} {tu 6} :16 9.3{h} {tu 6} :16 7.3 {tu 6} |\n:16 11.2{h} {tu 6 sd} :16 8.2{h} {tu 6} :16 10.2{h} {tu 6} :16 11.2{h} {tu 6} :16 10.2{h} {tu 6} :16 8.2 {tu 6} :16 12.1{h} {tu 6 sd} :16 8.1{h} {tu 6} :16 10.1{h} {tu 6} :16 12.1{h} {tu 6} :16 10.1{h} {tu 6} :16 8.1 {tu 6}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex70",
+       "title": "Seu andamento no Ex. 70",
+       "start": 50
+      },
+      {
+       "type": "h3",
+       "text": "Aplique também estas digitações"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Digitação A",
+        "Digitação B"
+       ],
+       "rows": [
+        [
+         "4-2-1-4-2-1",
+         "4-3-1-4-3-1"
+        ],
+        [
+         "1-4-2-1-2-4",
+         "1-4-3-1-3-4"
+        ],
+        [
+         "1-2-4-1-2-4",
+         "1-3-4-1-3-4"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4-6",
+     "title": "Seqüências de 7 notas por tempo (Formato 5)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 71 – Digitações 1-2-4-2-1-2-4 / 1-3-4-3-1-3-4, aplicadas ao Formato 5",
+       "tempo": 45,
+       "tex": "\\tempo 45\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 8.6{h} {tu 7 sd} :16 10.6{h} {tu 7} :16 12.6{h} {tu 7} :16 10.6{h} {tu 7} :16 8.6{h} {tu 7} :16 10.6{h} {tu 7} :16 12.6 {tu 7} :16 8.5{h} {tu 7 sd} :16 10.5{h} {tu 7} :16 12.5{h} {tu 7} :16 10.5{h} {tu 7} :16 8.5{h} {tu 7} :16 10.5{h} {tu 7} :16 12.5 {tu 7} |\n:16 8.4{h} {tu 7 sd} :16 10.4{h} {tu 7} :16 12.4{h} {tu 7} :16 10.4{h} {tu 7} :16 8.4{h} {tu 7} :16 10.4{h} {tu 7} :16 12.4 {tu 7} :16 9.3{h} {tu 7 sd} :16 10.3{h} {tu 7} :16 12.3{h} {tu 7} :16 10.3{h} {tu 7} :16 9.3{h} {tu 7} :16 10.3{h} {tu 7} :16 12.3 {tu 7} |\n:16 10.2{h} {tu 7 sd} :16 11.2{h} {tu 7} :16 13.2{h} {tu 7} :16 11.2{h} {tu 7} :16 10.2{h} {tu 7} :16 11.2{h} {tu 7} :16 13.2 {tu 7} :16 10.1{h} {tu 7 sd} :16 12.1{h} {tu 7} :16 13.1{h} {tu 7} :16 12.1{h} {tu 7} :16 10.1{h} {tu 7} :16 12.1{h} {tu 7} :16 13.1 {tu 7} |\n:16 10.1{h} {tu 7 su} :16 12.1{h} {tu 7} :16 13.1{h} {tu 7} :16 12.1{h} {tu 7} :16 10.1{h} {tu 7} :16 12.1{h} {tu 7} :16 13.1 {tu 7} :16 10.2{h} {tu 7 su} :16 11.2{h} {tu 7} :16 13.2{h} {tu 7} :16 11.2{h} {tu 7} :16 10.2{h} {tu 7} :16 11.2{h} {tu 7} :16 13.2 {tu 7} |\n:16 9.3{h} {tu 7 su} :16 10.3{h} {tu 7} :16 12.3{h} {tu 7} :16 10.3{h} {tu 7} :16 9.3{h} {tu 7} :16 10.3{h} {tu 7} :16 12.3 {tu 7} :16 8.4{h} {tu 7 su} :16 10.4{h} {tu 7} :16 12.4{h} {tu 7} :16 10.4{h} {tu 7} :16 8.4{h} {tu 7} :16 10.4{h} {tu 7} :16 12.4 {tu 7} |\n:16 8.5{h} {tu 7 su} :16 10.5{h} {tu 7} :16 12.5{h} {tu 7} :16 10.5{h} {tu 7} :16 8.5{h} {tu 7} :16 10.5{h} {tu 7} :16 12.5 {tu 7} :16 8.6{h} {tu 7 su} :16 10.6{h} {tu 7} :16 12.6{h} {tu 7} :16 10.6{h} {tu 7} :16 8.6{h} {tu 7} :16 10.6{h} {tu 7} :16 12.6 {tu 7}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex71",
+       "title": "Seu andamento no Ex. 71",
+       "start": 45
+      },
+      {
+       "type": "h3",
+       "text": "Aplique também esta digitação"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Digitação A",
+        "Digitação B"
+       ],
+       "rows": [
+        [
+         "4-2-1-2-4-2-1",
+         "4-3-1-3-4-3-1"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4-7",
+     "title": "Desenhos melódicos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para fechar o capítulo, dois desenhos melódicos em formatos diferentes da escala."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 72 – Desenho melódico no Formato 7 da escala de Sol maior",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 2.6{h} {tu 3 sd} :8 3.6{h} {tu 3} :8 5.6{h} {tu 3} :8 3.6{h} {tu 3} :8 5.6 {tu 3} :8 2.5 {tu 3 su} :8 5.6 {tu 3 su} :8 2.5{h} {tu 3 sd} :8 3.5{h} {tu 3} :8 2.5{h} {tu 3} :8 3.5{h} {tu 3} :8 5.5{h} {tu 3} |\n:8 3.5{h} {tu 3} :8 5.5 {tu 3} :8 2.4 {tu 3 su} :8 5.5 {tu 3 su} :8 2.4{h} {tu 3 sd} :8 4.4{h} {tu 3} :8 2.4{h} {tu 3} :8 4.4{h} {tu 3} :8 5.4{h} {tu 3} :8 4.4{h} {tu 3} :8 5.4 {tu 3} :8 2.3 {tu 3 su} |\n:8 5.4 {tu 3 su} :8 2.3{h} {tu 3 sd} :8 4.3{h} {tu 3} :8 2.3{h} {tu 3} :8 4.3{h} {tu 3} :8 5.3{h} {tu 3} :8 4.3{h} {tu 3} :8 5.3 {tu 3} :8 3.2 {tu 3 su} :8 5.3 {tu 3 su} :8 3.2{h} {tu 3 sd} :8 5.2{h} {tu 3} |\n:8 3.2{h} {tu 3} :8 5.2{h} {tu 3} :8 7.2{h} {tu 3} :8 5.2{h} {tu 3} :8 7.2 {tu 3} :8 3.1 {tu 3 su} :8 7.2 {tu 3 su} :8 3.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 3.1{h} {tu 3} :8 5.1{h} {tu 3} :8 7.1 {tu 3} |\n:8 7.1{h} {tu 3 sd} :8 5.1{h} {tu 3} :8 3.1{h} {tu 3} :8 5.1{h} {tu 3} :8 3.1 {tu 3} :8 7.2 {tu 3 su} :8 3.1 {tu 3 sd} :8 7.2{h} {tu 3 su} :8 5.2{h} {tu 3} :8 7.2{h} {tu 3} :8 5.2{h} {tu 3} :8 3.2{h} {tu 3} |\n:8 5.2{h} {tu 3} :8 3.2 {tu 3} :8 5.3 {tu 3 su} :8 3.2 {tu 3 sd} :8 5.3{h} {tu 3 su} :8 4.3{h} {tu 3} :8 5.3{h} {tu 3} :8 4.3{h} {tu 3} :8 2.3{h} {tu 3} :8 4.3{h} {tu 3} :8 2.3 {tu 3} :8 5.4 {tu 3 sd} |\n:8 2.3 {tu 3 su} :8 5.4{h} {tu 3 su} :8 4.4{h} {tu 3} :8 5.4{h} {tu 3} :8 4.4{h} {tu 3} :8 2.4{h} {tu 3} :8 4.4{h} {tu 3} :8 2.4 {tu 3} :8 5.5 {tu 3 su} :8 2.4 {tu 3 sd} :8 5.5{h} {tu 3 su} :8 3.5{h} {tu 3} |\n:8 5.5{h} {tu 3} :8 3.5{h} {tu 3} :8 2.5{h} {tu 3} :8 3.5{h} {tu 3} :8 2.5 {tu 3} :8 5.6 {tu 3 su} :8 2.5 {tu 3 sd} :8 5.6{h} {tu 3 su} :8 3.6{h} {tu 3} :8 5.6{h} {tu 3} :8 3.6{h} {tu 3} :8 2.6 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex72",
+       "title": "Seu andamento no Ex. 72",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 73 – Desenho melódico no Formato 6 da escala de Dó maior",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.6{h} {su} :16 7.6{h} :16 8.6 :16 5.5 {sd} :16 7.6{h} {su} :16 8.6 :16 5.5{h} {sd} :16 7.5 :16 8.6 {su} :16 5.5{h} {sd} :16 7.5{h} :16 8.5 :16 5.5{h} {su} :16 7.5{h} :16 8.5 :16 5.4 {sd} |\n:16 7.5{h} {su} :16 8.5 :16 5.4{h} {sd} :16 7.4 :16 8.5 {su} :16 5.4{h} {sd} :16 7.4{h} :16 9.4 :16 5.4{h} {su} :16 7.4{h} :16 9.4 :16 5.3 {sd} :16 7.4{h} {su} :16 9.4 :16 5.3{h} {sd} :16 7.3 |\n:16 9.4 {su} :16 5.3{h} {sd} :16 7.3{h} :16 9.3 :16 5.3{h} {su} :16 7.3{h} :16 9.3 :16 6.2 {sd} :16 7.3{h} {su} :16 9.3 :16 6.2{h} {sd} :16 8.2 :16 9.3 {su} :16 6.2{h} {sd} :16 8.2{h} :16 10.2 |\n:16 6.2{h} {su} :16 8.2{h} :16 10.2 :16 7.1 {sd} :16 8.2{h} {su} :16 10.2 :16 7.1{h} {sd} :16 8.1 :16 10.2 {su} :16 7.1{h} {sd} :16 8.1{h} :16 10.1 :4 8.1{v} {su} |\n:16 10.1{h} {sd} :16 8.1{h} :16 7.1 :16 10.2 {su} :16 8.1{h} {sd} :16 7.1 :16 10.2{h} {su} :16 8.2 :16 7.1 {sd} :16 10.2{h} {su} :16 8.2{h} :16 6.2 :16 10.2{h} {sd} :16 8.2{h} :16 6.2 :16 9.3 {su} |\n:16 8.2{h} {sd} :16 6.2 :16 9.3{h} {su} :16 7.3 :16 6.2 {sd} :16 9.3{h} {su} :16 7.3{h} :16 5.3 :16 9.3{h} {sd} :16 7.3{h} :16 5.3 :16 9.4 {su} :16 7.3{h} {sd} :16 5.3 :16 9.4{h} {su} :16 7.4 |\n:16 5.3 {sd} :16 9.4{h} {su} :16 7.4{h} :16 5.4 :16 9.4{h} {sd} :16 7.4{h} :16 5.4 :16 8.5 {su} :16 7.4{h} {sd} :16 5.4 :16 8.5{h} {su} :16 7.5 :16 5.4 {sd} :16 8.5{h} {su} :16 7.5{h} :16 5.5 |\n:16 8.5{h} {sd} :16 7.5{h} :16 5.5 :16 8.6 {su} :16 7.5{h} {sd} :16 5.5 :16 8.6{h} {su} :16 7.6 :16 5.5 {sd} :16 8.6{h} {su} :16 7.6{h} :16 5.6 :4 7.6{v} {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex73",
+       "title": "Seu andamento no Ex. 73",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "title": "5. PADRÕES DE ESCALA COM SALTOS DE CORDAS",
+   "topics": [
+    {
+     "id": "t5-1",
+     "title": "Saltos de cordas (string skipping)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Também conhecida como <i>string skipping</i>, esta técnica permite fazer melodias com saltos intervalares maiores, abrindo um novo leque de possibilidades para criar solos e improvisos."
+      },
+      {
+       "type": "p",
+       "html": "O desafio é obter <b>clareza nas notas</b>, sem deixar soar as cordas que não estão sendo usadas: elas devem ser abafadas pela mão da palheta. Este capítulo traz padrões com saltos de cordas aplicados às escalas diatônica e pentatônica."
+      },
+      {
+       "type": "note",
+       "html": "Os exemplos diatônicos estão na escala de Sol maior, explorando vários formatos e digitações com figuras rítmicas diferentes. Aplique os padrões também nos outros seis formatos da escala."
+      }
+     ]
+    },
+    {
+     "id": "t5-2",
+     "title": "Escala diatônica: 2 e 3 notas por tempo",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 74 – Padrão em 2 notas por tempo",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6{h} {sd} :8 5.6{h} :8 7.6 :8 4.4{h} {sd} :8 5.4{h} :8 7.4 :8 3.2{h} {sd} :8 5.2{h} |\n:8 7.2{h} :8 5.2{h} :8 3.2 :8 7.4{h} {su} :8 5.4{h} :8 4.4 :8 5.6{h} {su} :8 3.6 |\n:8 3.5{h} {sd} :8 5.5{h} :8 7.5 :8 4.3{h} {sd} :8 5.3{h} :8 7.3 :8 3.1{h} {sd} :8 5.1{h} |\n:8 7.1{h} :8 5.1{h} :8 3.1 :8 7.3{h} {su} :8 5.3{h} :8 4.3 :8 7.5{h} {su} :8 5.5"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex74",
+       "title": "Seu andamento no Ex. 74",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 75 – Padrão em 3 notas por tempo",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 5.6{h} {tu 3 sd} :8 7.6{h} {tu 3} :8 8.6 {tu 3} :8 5.4{h} {tu 3 sd} :8 7.4{h} {tu 3} :8 9.4 {tu 3} :8 5.2{h} {tu 3 sd} :8 7.2{h} {tu 3} :8 8.2 {tu 3} |\n:8 8.2{h} {tu 3 su} :8 7.2{h} {tu 3} :8 5.2 {tu 3} :8 9.4{h} {tu 3 su} :8 7.4{h} {tu 3} :8 5.4 {tu 3} :8 8.6{h} {tu 3 su} :8 7.6{h} {tu 3} :8 5.6 {tu 3} |\n:8 5.5{h} {tu 3 sd} :8 7.5{h} {tu 3} :8 9.5 {tu 3} :8 5.3{h} {tu 3 sd} :8 7.3{h} {tu 3} :8 9.3 {tu 3} :8 5.1{h} {tu 3 sd} :8 7.1{h} {tu 3} :8 8.1 {tu 3} |\n:8 8.1{h} {tu 3 su} :8 7.1{h} {tu 3} :8 5.1 {tu 3} :8 9.3{h} {tu 3 su} :8 7.3{h} {tu 3} :8 5.3 {tu 3} :8 9.5{h} {tu 3 su} :8 7.5{h} {tu 3} :8 5.5 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex75",
+       "title": "Seu andamento no Ex. 75",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t5-3",
+     "title": "Escala diatônica: 4 notas por tempo (76 e 77)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Padrões ascendentes e descendentes, em compasso de 4 por 4."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 76 – Padrão ascendente em 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.6{h} {su} :16 8.6{h} :16 10.6 :16 7.4{h} {sd} :16 9.4{h} :16 10.4{h} :16 9.4{h} :16 7.4 :16 10.6{h} {su} :16 8.6{h} :16 7.6{h} :16 8.6{h} :16 10.6 :16 7.4{h} {sd} :16 9.4{h} :16 10.4 |\n:16 7.5{h} {su} :16 9.5{h} :16 10.5 :16 7.3{h} {sd} :16 9.3{h} :16 11.3{h} :16 9.3{h} :16 7.3 :16 10.5{h} {su} :16 9.5{h} :16 7.5{h} :16 9.5{h} :16 10.5 :16 7.3{h} {sd} :16 9.3{h} :16 11.3 |\n:16 7.4{h} {su} :16 9.4{h} :16 10.4 :16 7.2{h} {sd} :16 8.2{h} :16 10.2{h} :16 8.2{h} :16 7.2 :16 10.4{h} {su} :16 9.4{h} :16 7.4{h} :16 9.4{h} :16 10.4 :16 7.2{h} {sd} :16 8.2{h} :16 10.2 |\n:16 7.3{h} {su} :16 9.3{h} :16 11.3 :16 7.1{h} {sd} :16 8.1{h} :16 10.1{h} :16 8.1{h} :16 7.1 :16 11.3{h} {su} :16 9.3{h} :16 7.3{h} :16 9.3{h} :16 11.3 :16 7.1{h} {sd} :16 8.1{h} :16 10.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex76",
+       "title": "Seu andamento no Ex. 76",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 77 – Padrão descendente em 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 12.1{h} {sd} :16 10.1{h} :16 8.1 :16 12.3{h} {su} :16 11.3{h} :16 9.3{h} :16 11.3{h} :16 12.3 :16 8.1{h} {sd} :16 10.1{h} :16 12.1{h} :16 10.1{h} :16 8.1 :16 12.3{h} {su} :16 11.3{h} :16 9.3 |\n:16 12.2{h} {sd} :16 10.2{h} :16 8.2 :16 12.4{h} {su} :16 10.4{h} :16 9.4{h} :16 10.4{h} :16 12.4 :16 8.2{h} {sd} :16 10.2{h} :16 12.2{h} :16 10.2{h} :16 8.2 :16 12.4{h} {su} :16 10.4{h} :16 9.4 |\n:16 12.3{h} {sd} :16 11.3{h} :16 9.3 :16 12.5{h} {su} :16 10.5{h} :16 9.5{h} :16 10.5{h} :16 12.5 :16 9.3{h} {sd} :16 11.3{h} :16 12.3{h} :16 11.3{h} :16 9.3 :16 12.5{h} {su} :16 10.5{h} :16 9.5 |\n:16 12.4{h} {sd} :16 10.4{h} :16 9.4 :16 12.6{h} {su} :16 10.6{h} :16 8.6{h} :16 10.6{h} :16 12.6 :16 9.4{h} {sd} :16 10.4{h} :16 12.4{h} :16 10.4{h} :16 9.4 :16 12.6{h} {su} :16 10.6{h} :16 8.6"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex77",
+       "title": "Seu andamento no Ex. 77",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t5-4",
+     "title": "Escala diatônica: 4 e 5 notas por tempo (78 a 80)",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 78 – Padrão ascendente em 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 10.6{h} {su} :16 12.6{h} :16 14.6 :16 10.4{h} {sd} :16 14.4{h} :16 10.4{h} :16 12.4{h} :16 14.4 :16 10.5{h} {su} :16 12.5{h} :16 14.5 :16 11.3{h} {sd} :16 14.3{h} :16 11.3{h} :16 12.3{h} :16 14.3 |\n:16 10.4{h} {su} :16 12.4{h} :16 14.4 :16 10.2{h} {sd} :16 13.2{h} :16 10.2{h} :16 12.2{h} :16 13.2 :16 11.3{h} {su} :16 12.3{h} :16 14.3 :16 10.1{h} {sd} :16 14.1{h} :16 10.1{h} :16 12.1{h} :16 14.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex78",
+       "title": "Seu andamento no Ex. 78",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 79 – Padrão descendente em 4 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 15.1{h} {sd} :16 14.1{h} :16 12.1 :16 16.3{h} {su} :16 12.3{h} :16 16.3{h} :16 14.3{h} :16 12.3 :16 15.2{h} {sd} :16 13.2{h} :16 12.2 :16 16.4{h} {su} :16 12.4{h} :16 16.4{h} :16 14.4{h} :16 12.4 |\n:16 16.3{h} {sd} :16 14.3{h} :16 12.3 :16 15.5{h} {su} :16 12.5{h} :16 15.5{h} :16 14.5{h} :16 12.5 :16 16.4{h} {sd} :16 14.4{h} :16 12.4 :16 15.6{h} {su} :16 12.6{h} :16 15.6{h} :16 14.6{h} :16 12.6"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex79",
+       "title": "Seu andamento no Ex. 79",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 80 – Padrão em 5 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 2.1{h} {tu 5 sd} :16 3.1{h} {tu 5} :16 5.1{h} {tu 5} :16 3.1{h} {tu 5} :16 2.1 {tu 5} :16 5.3{h} {tu 5 su} :16 4.3{h} {tu 5} :16 2.3{h} {tu 5} :16 4.3{h} {tu 5} :16 5.3 {tu 5} :16 2.1{h} {tu 5 sd} :16 3.1{h} {tu 5} :16 5.1{h} {tu 5} :16 3.1{h} {tu 5} :16 2.1 {tu 5} :16 5.4{h} {tu 5 su} :16 4.4{h} {tu 5} :16 2.4{h} {tu 5} :16 4.4{h} {tu 5} :16 5.4 {tu 5} |\n:16 2.1{h} {tu 5 sd} :16 3.1{h} {tu 5} :16 5.1{h} {tu 5} :16 3.1{h} {tu 5} :16 2.1 {tu 5} :16 5.5{h} {tu 5 su} :16 3.5{h} {tu 5} :16 2.5{h} {tu 5} :16 3.5{h} {tu 5} :16 5.5 {tu 5} :16 2.1{h} {tu 5 sd} :16 3.1{h} {tu 5} :16 5.1{h} {tu 5} :16 3.1{h} {tu 5} :16 2.1 {tu 5} :16 5.6{h} {tu 5 su} :16 3.6{h} {tu 5} :16 2.6{h} {tu 5} :16 3.6{h} {tu 5} :16 5.6 {tu 5}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex80",
+       "title": "Seu andamento no Ex. 80",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t5-5",
+     "title": "Escala pentatônica",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Os dois exemplos a seguir exploram o <b>Formato 5</b> da escala pentatônica de Ré maior / Si menor. Aplique-os também nos outros formatos."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 81 – Padrão em 6 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 10.6{h} {tu 6 su} :16 7.6{h} {tu 6} :16 10.6 {tu 6} :16 7.4{h} {tu 6 sd} :16 9.4{h} {tu 6} :16 7.4 {tu 6} :16 10.6{h} {tu 6 su} :16 7.6{h} {tu 6} :16 10.6 {tu 6} :16 7.3{h} {tu 6 sd} :16 9.3{h} {tu 6} :16 7.3 {tu 6} :16 10.6{h} {tu 6 su} :16 7.6{h} {tu 6} :16 10.6 {tu 6} :16 7.2{h} {tu 6 sd} :16 10.2{h} {tu 6} :16 7.2 {tu 6} :16 10.6{h} {tu 6 su} :16 7.6{h} {tu 6} :16 10.6 {tu 6} :16 7.3{h} {tu 6 sd} :16 9.3{h} {tu 6} :16 7.3 {tu 6}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex81",
+       "title": "Seu andamento no Ex. 81",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 82 – Padrão em 6 notas por tempo",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.1{h} {tu 6 sd} :16 10.1{h} {tu 6} :16 7.1 {tu 6} :16 9.3{h} {tu 6 su} :16 7.3{h} {tu 6} :16 9.3 {tu 6} :16 7.1{h} {tu 6 sd} :16 10.1{h} {tu 6} :16 7.1 {tu 6} :16 9.4{h} {tu 6 su} :16 7.4{h} {tu 6} :16 9.4 {tu 6} :16 7.1{h} {tu 6 sd} :16 10.1{h} {tu 6} :16 7.1 {tu 6} :16 9.5{h} {tu 6 su} :16 7.5{h} {tu 6} :16 9.5 {tu 6} :16 7.1{h} {tu 6 sd} :16 10.1{h} {tu 6} :16 7.1 {tu 6} :16 9.4{h} {tu 6 su} :16 7.4{h} {tu 6} :16 9.4 {tu 6}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex82",
+       "title": "Seu andamento no Ex. 82",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "title": "6. ARPEJOS COM SALTOS DE CORDAS",
+   "topics": [
+    {
+     "id": "t6-1",
+     "title": "Arpejos de tríades: formatos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Este capítulo mostra diversas formas de arpejar <b>tríades</b> e <b>tétrades</b> usando a técnica de ligaduras aliada aos saltos de cordas. Os exemplos são apenas uma amostra da infinidade de possibilidades desta abordagem: crie suas próprias seqüências e use-as em composições e improvisos."
+      },
+      {
+       "type": "p",
+       "html": "Veja os formatos de arpejo de quatro tipos de tríades, todos com a tônica Dó (em laranja):"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        4,
+        7
+       ],
+       "names": {
+        "0": "C",
+        "4": "E",
+        "7": "G"
+       },
+       "degs": {
+        "0": "T",
+        "4": "3M",
+        "7": "5J"
+       },
+       "title": "Arpejo do acorde C",
+       "pos": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        0,
+        13
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        3,
+        7
+       ],
+       "names": {
+        "0": "C",
+        "3": "Eb",
+        "7": "G"
+       },
+       "degs": {
+        "0": "T",
+        "3": "3m",
+        "7": "5J"
+       },
+       "title": "Arpejo do acorde Cm",
+       "pos": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         4
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         11
+        ]
+       ],
+       "range": [
+        0,
+        13
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        3,
+        6
+       ],
+       "names": {
+        "0": "C",
+        "3": "Eb",
+        "6": "Gb"
+       },
+       "degs": {
+        "0": "T",
+        "3": "3m",
+        "6": "5d"
+       },
+       "title": "Arpejo do acorde Cm(b5)",
+       "pos": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         2,
+         4
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         8
+        ],
+        [
+         3,
+         11
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         4
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         11
+        ]
+       ],
+       "range": [
+        0,
+        12
+       ],
+       "label": "names"
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        4,
+        8
+       ],
+       "names": {
+        "0": "C",
+        "4": "E",
+        "8": "G#"
+       },
+       "degs": {
+        "0": "T",
+        "4": "3M",
+        "8": "5A"
+       },
+       "title": "Arpejo do acorde C(#5)",
+       "pos": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        0,
+        14
+       ],
+       "label": "names"
+      }
+     ]
+    },
+    {
+     "id": "t6-2",
+     "title": "Arpejos do campo harmônico de Sol (2 cordas)",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Os arpejos usam apenas duas cordas, com ligaduras entre as notas de cada acorde. Compasso de 2 por 4, em tercinas."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 83 – Arpejos do campo harmônico de G utilizando somente 2 cordas",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 4.3{h} {tu 3 sd} :8 7.3 {tu 3} :8 3.1{h} {tu 3 sd} :8 7.1 {tu 3} :8 3.1 {tu 3 su} :8 7.3 {tu 3 su} |\n:8 5.3{h} {tu 3 sd} :8 9.3 {tu 3} :8 5.1{h} {tu 3 sd} :8 8.1 {tu 3} :8 5.1 {tu 3 su} :8 9.3 {tu 3 su} |\n:8 7.3{h} {tu 3 sd} :8 11.3 {tu 3} :8 7.1{h} {tu 3 sd} :8 10.1 {tu 3} :8 7.1 {tu 3 su} :8 11.3 {tu 3 su} |\n:8 9.3{h} {tu 3 sd} :8 12.3 {tu 3} :8 8.1{h} {tu 3 sd} :8 12.1 {tu 3} :8 8.1 {tu 3 su} :8 12.3 {tu 3 sd} |\n:8 11.3{h} {tu 3 sd} :8 14.3 {tu 3} :8 10.1{h} {tu 3 sd} :8 14.1 {tu 3} :8 10.1 {tu 3 su} :8 14.3 {tu 3 su} |\n:8 12.3{h} {tu 3 sd} :8 16.3 {tu 3} :8 12.1{h} {tu 3 sd} :8 15.1 {tu 3} :8 12.1 {tu 3 su} :8 16.3 {tu 3 su} |\n:8 14.3{h} {tu 3 sd} :8 17.3 {tu 3} :8 14.1{h} {tu 3 sd} :8 17.1 {tu 3} :8 14.1 {tu 3 su} :8 17.3 {tu 3 su} |\n:8 16.3{h} {tu 3 sd} :8 19.3 {tu 3} :8 15.1{h} {tu 3 sd} :8 19.1 {tu 3} :8 15.1 {tu 3 su} :8 19.3 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex83",
+       "title": "Seu andamento no Ex. 83",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t6-3",
+     "title": "Arpejos do campo harmônico de Dó",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora os arpejos de cada grau do campo harmônico de Dó maior, subindo e descendo."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 84 – Arpejos do campo harmônico de C, seqüência ascendente",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 3.5 {su} :16 2.4{h} {sd} :16 5.4 :16 1.2{h} {sd} :16 5.2 :16 1.2 {su} :16 5.4 {su} :16 2.4 {sd} |\n:16 5.5 {su} :16 3.4{h} {sd} :16 7.4 :16 3.2{h} {sd} :16 6.2 :16 3.2 {su} :16 7.4 {su} :16 3.4 {sd} |\n:16 7.5 {su} :16 5.4{h} {sd} :16 9.4 :16 5.2{h} {sd} :16 8.2 :16 5.2 {su} :16 9.4 {su} :16 5.4 {sd} |\n:16 8.5 {su} :16 7.4{h} {sd} :16 10.4 :16 6.2{h} {sd} :16 10.2 :16 6.2 {su} :16 10.4 {su} :16 7.4 {sd} |\n:16 5.4 {su} :16 4.3{h} {sd} :16 7.3 :16 3.1{h} {sd} :16 7.1 :16 3.1 {su} :16 7.3 {su} :16 4.3 {sd} |\n:16 7.4 {su} :16 5.3{h} {sd} :16 9.3 :16 5.1{h} {sd} :16 8.1 :16 5.1 {su} :16 9.3 {su} :16 5.3 {sd} |\n:16 9.4 {su} :16 7.3{h} {sd} :16 10.3 :16 7.1{h} {sd} :16 10.1 :16 7.1 {su} :16 10.3 {su} :16 7.3 {sd} |\n:16 10.4 {su} :16 9.3{h} {sd} :16 12.3 :16 8.1{h} {sd} :16 12.1 :16 8.1 {su} :16 12.3 {su} :16 9.3 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex84",
+       "title": "Seu andamento no Ex. 84",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 85 – Arpejos do campo harmônico de C, seqüência descendente",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 12.1 {su} :16 8.1 {sd} :16 12.3 {su} :16 9.3 {sd} :16 10.4 {su} :16 9.3{h} {sd} :16 12.3 :16 8.1 {su} |\n:16 10.1 {su} :16 7.1 {sd} :16 10.3 {su} :16 7.3 {sd} :16 9.4 {su} :16 7.3{h} {sd} :16 10.3 :16 7.1 {su} |\n:16 8.1 {su} :16 5.1 {sd} :16 9.3 {su} :16 5.3 {sd} :16 7.4 {su} :16 5.3{h} {sd} :16 9.3 :16 5.1 {su} |\n:16 7.1 {su} :16 3.1 {sd} :16 7.3 {su} :16 4.3 {sd} :16 5.4 {su} :16 4.3{h} {sd} :16 7.3 :16 3.1 {su} |\n:16 10.2 {su} :16 6.2 {sd} :16 10.4 {su} :16 7.4 {sd} :16 8.5 {su} :16 7.4{h} {sd} :16 10.4 :16 6.2 {su} |\n:16 8.2 {su} :16 5.2 {sd} :16 9.4 {su} :16 5.4 {sd} :16 7.5 {su} :16 5.4{h} {sd} :16 9.4 :16 5.2 {su} |\n:16 6.2 {su} :16 3.2 {sd} :16 7.4 {su} :16 3.4 {sd} :16 5.5 {su} :16 3.4{h} {sd} :16 7.4 :16 3.2 {su} |\n:16 5.2 {su} :16 1.2 {sd} :16 5.4 {su} :16 2.4 {sd} :16 3.5 {su} :16 2.4{h} {sd} :16 5.4 :16 1.2 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex85",
+       "title": "Seu andamento no Ex. 85",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t6-4",
+     "title": "Desenhos melódicos com arpejos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Que tal aplicar alguns desenhos melódicos nos arpejos do exemplo anterior? Os próximos 4 exemplos trazem desenhos melódicos aplicados no arpejo de C. Execute-os em todos os arpejos do campo harmônico e depois transponha-os para outras tonalidades."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 86 – Desenho melódico no arpejo de C",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 8.1{h} {sd} :16 12.1{h} :16 8.1 :16 12.3 {su} :16 8.1 {sd} :16 12.3{h} {su} :16 9.3{h} :16 12.3{h} :16 9.3 :16 10.4 {su} :16 9.3{h} {sd} :16 12.3 :16 8.1{h} {sd} :16 12.1{h} :16 8.1 :16 12.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex86",
+       "title": "Seu andamento no Ex. 86",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 87 – Desenho melódico no arpejo de C",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 12.1{h} {sd} :16 8.1 :16 12.3{h} {su} :16 9.3 :16 10.4 {su} :16 9.3{h} {sd} :16 12.3 :16 8.1 {su} :16 12.3{h} {su} :16 9.3 :16 12.1{h} {sd} :16 8.1 :16 12.3 {su} :16 8.1 {sd} :16 12.3{h} {su} :16 9.3"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex87",
+       "title": "Seu andamento no Ex. 87",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 88 – Desenho melódico no arpejo de C",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.4 {tu 3 su} :8 9.3{h} {tu 3 sd} :8 12.3{h} {tu 3} :8 9.3{h} {tu 3} :8 12.3 {tu 3} :8 8.1{h} {tu 3 sd} :8 12.1{h} {tu 3} :8 8.1{h} {tu 3} :8 12.1{h} {tu 3} :8 8.1 {tu 3} :8 12.3{h} {tu 3 su} :8 9.3 {tu 3}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex88",
+       "title": "Seu andamento no Ex. 88",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 89 – Desenho melódico no arpejo de C",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 12.1{h} {tu 3 sd} :8 8.1 {tu 3} :8 12.3 {tu 3 su} :8 8.1 {tu 3 sd} :8 12.3{h} {tu 3 su} :8 9.3{h} {tu 3} :8 12.3{h} {tu 3} :8 9.3 {tu 3} :8 10.4 {tu 3 su} :8 9.3{h} {tu 3 sd} :8 12.3 {tu 3} :8 8.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex89",
+       "title": "Seu andamento no Ex. 89",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t6-5",
+     "title": "Arpejos tétrades",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora com quatro notas por acorde. Compasso de 5 por 4, em colcheias."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 90 – Digitações dos principais tipos de tétrades com saltos de cordas (Cmaj7, C7, Cm7, Cm7(b5) e C°)",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 3.5{h} {sd} :8 7.5 :8 4.3{h} {sd} :8 5.3 :8 3.1{h} {sd} :8 7.1{h} :8 3.1 :8 5.3{h} {su} :8 4.3 :8 7.5 {su} |\n:8 3.5{h} {sd} :8 7.5 :8 3.3{h} {sd} :8 5.3 :8 3.1{h} {sd} :8 6.1{h} :8 3.1 :8 5.3{h} {su} :8 3.3 :8 7.5 {su} |\n:8 3.5{h} {sd} :8 6.5 :8 3.3{h} {sd} :8 5.3 :8 3.1{h} {sd} :8 6.1{h} :8 3.1 :8 5.3{h} {su} :8 3.3 :8 6.5 {sd} |\n:8 3.5{h} {sd} :8 6.5 :8 3.3{h} {sd} :8 5.3 :8 2.1{h} {sd} :8 6.1{h} :8 2.1 :8 6.3{h} {su} :8 3.3 :8 6.5 {su} |\n:8 3.5{h} {sd} :8 6.5 :8 2.3{h} {sd} :8 5.3 :8 2.1{h} {sd} :8 5.1{h} :8 2.1 :8 5.3{h} {su} :8 2.3 :8 6.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex90",
+       "title": "Seu andamento no Ex. 90",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 91 – Tétrades do campo harmônico de C",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 3.5{h} {sd} :8 7.5 :8 4.3{h} {sd} :8 5.3 :8 3.1{h} {sd} :8 7.1 :8 3.1 {su} :8 5.3 {su} :8 4.3 {sd} :8 7.5 {su} |\n:8 5.5{h} {sd} :8 8.5 :8 5.3{h} {sd} :8 7.3 :8 5.1{h} {sd} :8 8.1 :8 5.1 {su} :8 7.3 {su} :8 5.3 {sd} :8 8.5 {su} |\n:8 7.5{h} {sd} :8 10.5 :8 7.3{h} {sd} :8 9.3 :8 7.1{h} {sd} :8 10.1 :8 7.1 {su} :8 9.3 {su} :8 7.3 {sd} :8 10.5 {su} |\n:8 8.5{h} {sd} :8 12.5 :8 9.3{h} {sd} :8 10.3 :8 8.1{h} {sd} :8 12.1 :8 8.1 {su} :8 10.3 {su} :8 9.3 {sd} :8 12.5 {su} |\n:8 10.5{h} {sd} :8 14.5 :8 10.3{h} {sd} :8 12.3 :8 10.1{h} {sd} :8 13.1 :8 10.1 {su} :8 12.3 {su} :8 10.3 {sd} :8 14.5 {su} |\n:8 12.5{h} {sd} :8 15.5 :8 12.3{h} {sd} :8 14.3 :8 12.1{h} {sd} :8 15.1 :8 12.1 {su} :8 14.3 {su} :8 12.3 {sd} :8 15.5 {su} |\n:8 14.5{h} {sd} :8 17.5 :8 14.3{h} {sd} :8 16.3 :8 13.1{h} {sd} :8 17.1 :8 13.1 {su} :8 16.3 {su} :8 14.3 {sd} :8 17.5 {su} |\n:8 15.5{h} {sd} :8 19.5 :8 16.3{h} {sd} :8 17.3 :8 15.1{h} {sd} :8 19.1 :8 15.1 {su} :8 17.3 {su} :8 16.3 {sd} :8 19.5 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex91",
+       "title": "Seu andamento no Ex. 91",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t6-6",
+     "title": "Seqüência com as tétrades do campo harmônico de Fá",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para fechar o capítulo, uma seqüência que percorre as seis cordas com as tétrades do campo harmônico de Fá. Compasso de 3 por 4, em semicolcheias."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 92 – Seqüência de arpejos com as tétrades do campo harmônico de F",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 1.6{h} {sd} :16 5.6 :16 2.4{h} {sd} :16 3.4 :16 1.2{h} {sd} :16 5.2{h} :16 1.2 :16 3.4{h} {su} :16 2.4 :16 5.6{h} {su} :8 1.6 |\n:16 1.5{h} {sd} :16 5.5 :16 2.3{h} {sd} :16 3.3 :16 1.1{h} {sd} :16 5.1{h} :16 1.1 :16 3.3{h} {su} :16 2.3 :16 5.5{h} {su} :8 1.5 |\n:16 3.6{h} {sd} :16 6.6 :16 3.4{h} {su} :16 5.4 :16 3.2{h} {sd} :16 6.2{h} :16 3.2 :16 5.4{h} {su} :16 3.4 :16 6.6{h} {sd} :8 3.6 |\n:16 3.5{h} {su} :16 7.5 :16 3.3{h} {sd} :16 5.3 :16 3.1{h} {su} :16 6.1{h} :16 3.1 :16 5.3{h} {sd} :16 3.3 :16 7.5{h} {su} :8 3.5 |\n:16 5.6{h} {sd} :16 8.6 :16 5.4{h} {su} :16 7.4 :16 5.2{h} {sd} :16 8.2{h} :16 5.2 :16 7.4{h} {su} :16 5.4 :16 8.6{h} {sd} :8 5.6 |\n:16 5.5{h} {su} :16 8.5 :16 5.3{h} {sd} :16 7.3 :16 5.1{h} {su} :16 8.1{h} :16 5.1 :16 7.3{h} {sd} :16 5.3 :16 8.5{h} {su} :8 5.5 |\n:16 6.6{h} {sd} :16 10.6 :16 7.4{h} {su} :16 8.4 :16 6.2{h} {sd} :16 10.2{h} :16 6.2 :16 8.4{h} {su} :16 7.4 :16 10.6{h} {sd} :8 6.6 |\n:16 7.5{h} {su} :16 10.5 :16 7.3{h} {sd} :16 9.3 :16 6.1{h} {su} :16 10.1{h} :16 6.1 :16 9.3{h} {sd} :8 7.3 :8 10.5 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex92",
+       "title": "Seu andamento no Ex. 92",
+       "start": 50
+      },
+      {
+       "type": "note",
+       "html": "Crie as suas próprias seqüências de arpejos: troque a ordem das notas, mude as cordas e aplique-as em outras tonalidades."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "title": "7. LICKS",
+   "topics": [
+    {
+     "id": "t7-1",
+     "title": "Licks",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para finalizar o curso, aqui estão alguns <b>licks</b> com sonoridades muito interessantes, que causam um impacto mais virtuosístico. O objetivo deste capítulo é tornar o estudo ainda mais musical e incentivar a pesquisa por novas idéias."
+      },
+      {
+       "type": "note",
+       "html": "Estude cada lick devagar, com as notas limpas e as mãos relaxadas, e depois procure transpô-lo para outras tonalidades e usá-lo nas suas próprias frases."
+      }
+     ]
+    },
+    {
+     "id": "t7-2",
+     "title": "Seqüências horizontal e diagonal",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 93 – Seqüência horizontal em 6 notas por tempo na escala de A",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 2.1{h} {tu 6 sd} :16 4.1{h} {tu 6} :16 5.1 {tu 6} :16 4.1 {tu 6 su} :16 2.1 {tu 6 sd} :16 5.2 {tu 6 su} :16 2.1{h} {tu 6 sd} :16 5.1 {tu 6} :16 2.1{h} {tu 6 su} :16 4.1 {tu 6} :16 2.1 {tu 6 sd} :16 5.2 {tu 6 su} |\n:16 4.1{h} {tu 6 sd} :16 5.1{h} {tu 6} :16 7.1 {tu 6} :16 5.1 {tu 6 su} :16 4.1 {tu 6 sd} :16 7.2 {tu 6 su} :16 4.1{h} {tu 6 sd} :16 7.1 {tu 6} :16 4.1{h} {tu 6 su} :16 5.1 {tu 6} :16 4.1 {tu 6 sd} :16 7.2 {tu 6 su} |\n:16 5.1{h} {tu 6 sd} :16 7.1{h} {tu 6} :16 9.1 {tu 6} :16 7.1 {tu 6 su} :16 5.1 {tu 6 sd} :16 9.2 {tu 6 su} :16 5.1{h} {tu 6 sd} :16 9.1 {tu 6} :16 5.1{h} {tu 6 su} :16 7.1 {tu 6} :16 5.1 {tu 6 sd} :16 9.2 {tu 6 su} |\n:16 7.1{h} {tu 6 sd} :16 9.1{h} {tu 6} :16 10.1 {tu 6} :16 9.1 {tu 6 su} :16 7.1 {tu 6 sd} :16 10.2 {tu 6 su} :16 7.1{h} {tu 6 sd} :16 10.1 {tu 6} :16 7.1{h} {tu 6 su} :16 9.1 {tu 6} :16 7.1 {tu 6 sd} :16 10.2 {tu 6 su} |\n:16 9.1{h} {tu 6 sd} :16 10.1{h} {tu 6} :16 12.1 {tu 6} :16 10.1 {tu 6 su} :16 9.1 {tu 6 sd} :16 12.2 {tu 6 su} :16 9.1{h} {tu 6 sd} :16 12.1 {tu 6} :16 9.1{h} {tu 6 su} :16 10.1 {tu 6} :16 9.1 {tu 6 sd} :16 12.2 {tu 6 su} |\n:2 10.2{v} {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex93",
+       "title": "Seu andamento no Ex. 93",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 94 – Seqüência diagonal em 4 notas por tempo na escala de F",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 1.6{h} {sd} :16 3.6{h} :16 5.6 :16 1.5{h} {sd} :16 3.5{h} :16 5.5{h} :16 3.5{h} :16 1.5 :16 5.6{h} {su} :16 3.6{h} :16 1.6{h} :16 3.6{h} :16 5.6 :16 1.5{h} {sd} :16 3.5{h} :16 5.5 |\n:16 3.5{h} {sd} :16 5.5{h} :16 7.5 :16 3.4{h} {sd} :16 5.4{h} :16 7.4{h} :16 5.4{h} :16 3.4 :16 7.5{h} {su} :16 5.5{h} :16 3.5{h} :16 5.5{h} :16 7.5 :16 3.4{h} {sd} :16 5.4{h} :16 7.4 |\n:16 5.4{h} {sd} :16 7.4{h} :16 8.4 :16 5.3{h} {sd} :16 7.3{h} :16 9.3{h} :16 7.3{h} :16 5.3 :16 8.4{h} {su} :16 7.4{h} :16 5.4{h} :16 7.4{h} :16 8.4 :16 5.3{h} {sd} :16 7.3{h} :16 9.3 |\n:16 7.3{h} {sd} :16 9.3{h} :16 10.3 :16 8.2{h} {sd} :16 10.2{h} :16 11.2{h} :16 10.2{h} :16 8.2 :16 10.3{h} {su} :16 9.3{h} :16 7.3{h} :16 9.3{h} :16 10.3 :16 8.2{h} {sd} :16 10.2{h} :16 11.2 |\n:16 10.2{h} {sd} :16 11.2{h} :16 13.2 :16 10.1{h} {sd} :16 12.1{h} :16 13.1{h} :16 12.1{h} :16 10.1 :16 13.2{h} {su} :16 11.2{h} :16 10.2{h} :16 11.2{h} :16 13.2 :16 10.1{h} {sd} :16 12.1{h} :16 13.1 |\n:1 13.1{v} {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex94",
+       "title": "Seu andamento no Ex. 94",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "t7-3",
+     "title": "Seqüências com ligados e palhetada",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 95 – Seqüência diagonal em 8 notas por tempo na escala de Em",
+       "tempo": 45,
+       "tex": "\\tempo 45\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :32 17.1{h} {sd} :32 15.1{h} :32 14.1{sl} :32 12.1{h} :32 14.1{h} :32 15.1{h} :32 14.1{h} :32 12.1 :32 15.2{h} {su} :32 13.2{h} :32 12.2{sl} :32 10.2{h} :32 12.2{h} :32 13.2{h} :32 12.2{h} :32 10.2 :32 12.3{h} {su} :32 11.3{h} :32 9.3{sl} :32 7.3{h} :32 9.3{h} :32 11.3{h} :32 9.3{h} :32 7.3 |\n:32 10.4{h} {su} :32 9.4{h} :32 7.4{sl} :32 5.4{h} :32 7.4{h} :32 9.4{h} :32 7.4{h} :32 5.4 :32 9.5{h} {su} :32 7.5{h} :32 5.5{sl} :32 3.5{h} :32 5.5{h} :32 7.5{h} :32 5.5{h} :32 3.5 :32 7.6{h} {su} :32 5.6{h} :32 3.6{sl} :32 2.6{h} :32 3.6{h} :32 5.6{h} :32 3.6{h} :32 2.6 |\n:2 (0.6 2.5) {d}",
+       "hint": "O último compasso termina em um acorde de duas notas (cordas soltas e segunda casa). Os slides ligam as notas sem nova palhetada."
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex95",
+       "title": "Seu andamento no Ex. 95",
+       "start": 45
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 96 – Seqüência com ligados e palhetada em 3 e 4 notas por tempo na escala de Bm",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 9.1{h} {sd} :16 10.1{h} :16 9.1{h} :16 7.1 :8 10.2 {tu 3 su} :8 8.2 {tu 3 sd} :8 7.2 {tu 3 su} :16 8.2{h} {sd} :16 10.2{h} :16 8.2{h} :16 7.2 :8 9.3 {tu 3 su} :8 7.3 {tu 3 sd} :8 6.3 {tu 3 su} |\n:16 7.3{h} {sd} :16 9.3{h} :16 7.3{h} :16 6.3 :8 9.4 {tu 3 su} :8 7.4 {tu 3 sd} :8 5.4 {tu 3 su} :16 7.4{h} {sd} :16 9.4{h} :16 7.4{h} :16 5.4 :8 9.5 {tu 3 su} :8 7.5 {tu 3 sd} :8 5.5 {tu 3 su} |\n:16 7.5{h} {sd} :16 9.5{h} :16 7.5{h} :16 5.5 :8 9.6 {tu 3 su} :8 7.6 {tu 3 sd} :8 5.6 {tu 3 su} :2 7.6 {sd}",
+       "hint": "Os tempos alternam grupos de 4 notas (semicolcheias) e de 3 notas (tercinas)."
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex96",
+       "title": "Seu andamento no Ex. 96",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 97 – Seqüência em 4 e 5 notas por tempo na escala de A",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.6{h} {sd} :16 7.6{h} :16 9.6 :16 5.5{h} {sd} :16 7.5{h} {tu 5} :16 9.5{h} {tu 5} :16 7.5{h} {tu 5} :16 5.5 {tu 5} :16 9.6 {tu 5 su} :16 5.5{h} {sd} :16 7.5{h} :16 9.5 :16 6.4{h} {sd} :16 7.4{h} {tu 5} :16 9.4{h} {tu 5} :16 7.4{h} {tu 5} :16 6.4 {tu 5} :16 9.5 {tu 5 su} |\n:16 6.4{h} {sd} :16 7.4{h} :16 9.4 :16 6.3{h} {sd} :16 7.3{h} {tu 5} :16 9.3{h} {tu 5} :16 7.3{h} {tu 5} :16 6.3 {tu 5} :16 9.4 {tu 5 su} :16 6.3{h} {sd} :16 7.3{h} :16 9.3 :16 7.2{h} {sd} :16 9.2{h} {tu 5} :16 10.2{h} {tu 5} :16 9.2{h} {tu 5} :16 7.2 {tu 5} :16 9.3 {tu 5 su} |\n:16 7.2{h} {sd} :16 9.2{h} :16 10.2 :16 7.1{h} {sd} :16 9.1{h} {tu 5} :16 10.1{h} {tu 5} :16 9.1{h} {tu 5} :16 7.1 {tu 5} :16 10.2{h} {tu 5 su} :16 9.2{h} :16 10.2{h} :16 12.2 :16 9.1{h} {sd} :16 10.1{h} {tu 5} :16 12.1{h} {tu 5} :16 10.1{h} {tu 5} :16 9.1 {tu 5} :16 12.2 {tu 5 su} |\n:4 9.1 {sd} :2 12.2{b (0 0 30 4) v} {su d}",
+       "hint": "Os tempos alternam grupos de 4 notas e de 5 notas (quiálteras). A nota final é um bend de um tom inteiro (“Full”)."
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex97",
+       "title": "Seu andamento no Ex. 97",
+       "start": 60
+      }
+     ]
+    },
+    {
+     "id": "t7-4",
+     "title": "Pentatônicas e saltos de cordas",
+     "blocks": [
+      {
+       "type": "exercise",
+       "title": "Ex. 98 – Seqüência em 4 notas por tempo na escala Pentatônica de Em",
+       "tempo": 60,
+       "tex": "\\tempo 60\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 10.6{h} {sd} :16 15.6{h} :16 10.6{h} :16 12.6 :16 10.5{h} {sd} :16 14.5{h} :16 10.5{h} :16 12.5 :16 9.4{h} {sd} :16 14.4{h} :16 9.4{h} :16 12.4 :16 9.3{h} {sd} :16 14.3{h} :16 9.3{h} :16 12.3 |\n:16 10.2{h} {sd} :16 15.2{h} :16 10.2{h} :16 12.2 :16 10.1{h} {sd} :16 15.1{h} :16 10.1{h} :16 12.1 :2 15.2{v} {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex98",
+       "title": "Seu andamento no Ex. 98",
+       "start": 60
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 99 – Seqüência em 6 notas por tempo na escala Pentatônica Blues de Am",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 15.1{h} {tu 6 sd} :16 11.1{h} {tu 6} :16 12.1{h} {tu 6} :16 15.1{h} {tu 6} :16 12.1{h} {tu 6} :16 11.1 {tu 6} :16 15.2{h} {tu 6 su} :16 10.2{h} {tu 6} :16 13.2{h} {tu 6} :16 15.2{h} {tu 6} :16 13.2{h} {tu 6} :16 10.2 {tu 6} :16 12.3{h} {tu 6 su} :16 8.3{h} {tu 6} :16 9.3{h} {tu 6} :16 12.3{h} {tu 6} :16 9.3{h} {tu 6} :16 8.3 {tu 6} :16 12.4{h} {tu 6 su} :16 7.4{h} {tu 6} :16 10.4{h} {tu 6} :16 12.4{h} {tu 6} :16 10.4{h} {tu 6} :16 7.4 {tu 6} |\n:16 10.5{h} {tu 6 su} :16 6.5{h} {tu 6} :16 7.5{h} {tu 6} :16 10.5{h} {tu 6} :16 7.5{h} {tu 6} :16 6.5 {tu 6} :16 10.6{h} {tu 6 su} :16 5.6{h} {tu 6} :16 8.6{h} {tu 6} :16 10.6{h} {tu 6} :16 8.6{h} {tu 6} :16 5.6 {tu 6} :2 8.6{v} {sd}",
+       "hint": "A pentatônica blues acrescenta a “blue note” (quinta bemol) à pentatônica menor."
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex99",
+       "title": "Seu andamento no Ex. 99",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 100 – Seqüência com saltos de cordas na escala de G",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 3.6{h} {sd} :16 5.6{h} :16 7.6 :16 4.4{h} {sd} :16 5.4{h} :16 7.4{h} :16 5.4{h} :16 4.4{sl} :16 5.4{h} :16 7.4{h} :16 9.4 :16 7.2{h} {sd} :16 8.2{h} :16 10.2{h} :16 8.2{h} :16 7.2 |\n:16 9.4{h} {su} :16 7.4{h} :16 5.4{sl} :16 4.4{h} :16 5.4{h} :16 7.4{h} :16 5.4{h} :16 4.4 :16 7.6{h} {su} :16 5.6{h} :16 3.6{h} :16 5.6{h} :4 7.6 |\n:16 3.5{h} {sd} :16 5.5{h} :16 7.5 :16 4.3{h} {sd} :16 5.3{h} :16 7.3{h} :16 5.3{h} :16 4.3{sl} :16 5.3{h} :16 7.3{h} :16 9.3 :16 7.1{h} {sd} :16 8.1{h} :16 10.1{h} :16 8.1{h} :16 7.1 |\n:16 9.3{h} {su} :16 7.3{h} :16 5.3{sl} :16 4.3{h} :16 5.3{h} :16 7.3{h} :16 5.3{h} :16 4.3 :16 7.5{h} {su} :16 5.5{h} :16 3.5{h} :16 5.5{h} :4 7.5 |\n:16 5.6{h} {sd} :16 7.6{h} :16 8.6 :16 5.4{h} {sd} :16 7.4{h} :16 9.4{h} :16 7.4{h} :16 5.4{sl} :16 7.4{h} :16 9.4{h} :16 10.4 :16 8.2{h} {sd} :16 10.2{h} :16 12.2{h} :16 10.2{h} :16 8.2 |\n:16 10.4{h} {su} :16 9.4{h} :16 7.4{sl} :16 5.4{h} :16 7.4{h} :16 9.4{h} :16 7.4{h} :16 5.4 :16 8.6{h} {su} :16 7.6{h} :16 5.6{h} :16 7.6{h} :4 8.6 |\n:16 5.5{h} {sd} :16 7.5{h} :16 9.5 :16 5.3{h} {sd} :16 7.3{h} :16 9.3{h} :16 7.3{h} :16 5.3{sl} :16 7.3{h} :16 9.3{h} :16 11.3 :16 8.1{h} {sd} :16 10.1{h} :16 12.1{h} :16 10.1{h} :16 8.1 |\n:16 11.3{h} {su} :16 9.3{h} :16 7.3{sl} :16 5.3{h} :16 7.3{h} :16 9.3{h} :16 7.3{h} :16 5.3 :16 9.5{h} {su} :16 7.5{h} :16 5.5{h} :16 7.5{h} :4 9.5"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex100",
+       "title": "Seu andamento no Ex. 100",
+       "start": 50
+      },
+      {
+       "type": "note",
+       "html": "Parabéns por chegar ao final do curso! Volte aos primeiros capítulos de tempos em tempos: com a técnica mais firme, os mesmos exercícios em andamentos mais altos vão mostrar a sua evolução, e os registros de andamento comprovam isso em números."
+      }
+     ]
+    }
+   ]
   }
  ]
 }

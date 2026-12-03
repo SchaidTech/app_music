@@ -114,6 +114,12 @@
       h += `<text x="128" y="244" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="700" font-size="20" fill="#f3efe6">H</text>`;
       h += `<path d="M126 356Q172 306 218 356" fill="none" stroke="#cfc8b8" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="1 7"/>` + nota(126, 356, false) + nota(218, 356, true);
       h += `<text x="172" y="324" text-anchor="middle" font-family="Oswald,sans-serif" font-weight="700" font-size="20" fill="#f3efe6">P</text>`;
+    } else if (v.art === 'maior'){
+      // degraus da escala maior: 7 notas subindo e a oitava, com a tônica em destaque
+      const pts = [0, 1, 2, 3, 4, 5, 6, 7].map(i => [34 + i * 33, 372 - i * 21]);
+      h += `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="#55555e" stroke-width="2" opacity=".7"/>`;
+      pts.forEach(([x, y], i) => { const t = i === 0 || i === 7; h += t ? `<circle cx="${x}" cy="${y}" r="17" fill="${a}" opacity=".75" filter="url(#${id}g)"/><circle cx="${x}" cy="${y}" r="12" fill="${a}"/>` : `<circle cx="${x}" cy="${y}" r="9" fill="#cfc8b8" opacity=".9"/>`; });
+      [[1, 'T'], [2, 'T'], [3, 'ST'], [4, 'T'], [5, 'T'], [6, 'T'], [7, 'ST']].forEach(([i, t]) => { const x = (pts[i - 1][0] + pts[i][0]) / 2, y = (pts[i - 1][1] + pts[i][1]) / 2 + 24; h += `<text x="${x}" y="${y}" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#9a968c">${t}</text>`; });
     } else if (v.art === 'palheta'){
       // cordas horizontais, palheta em destaque e os símbolos de palhetada (⊓ para baixo, V para cima)
       for (let k = 0; k < 6; k++) h += `<line x1="0" y1="${228 + k * 24}" x2="300" y2="${228 + k * 24}" stroke="#8c8c96" stroke-width="${1 + (5 - k) * .35}" opacity=".55"/>`;

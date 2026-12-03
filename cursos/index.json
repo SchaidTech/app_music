@@ -57,5 +57,17 @@
    "accent": "#a78bfa",
    "art": "ligadura"
   }
+ },
+ {
+  "id": "domine-escala-maior",
+  "title": "Domine a Escala Maior",
+  "path": "cursos/domine-escala-maior/course.json",
+  "cover": {
+   "l1": "DOMINE A",
+   "l2": "ESCALA MAIOR",
+   "tag": "CAGED · 3 notas por corda",
+   "accent": "#f5c542",
+   "art": "maior"
+  }
  }
 ]
