@@ -112,3 +112,11 @@
 .bpmlog-row{display:flex;gap:8px;flex-wrap:wrap}.bpmlog-row input{width:84px;background:#0e0e11;border:1px solid var(--panel-edge);border-radius:10px;color:#f3efe6;padding:0 10px;min-height:40px;font-size:1rem}
 .bpmlog-row button{min-height:40px;border-radius:10px;border:0;background:var(--orange);color:#1a1004;padding:0 14px;font-weight:600;cursor:pointer;font-family:var(--body)}.bpmlog-row button.ghost{background:transparent;border:1px solid var(--panel-edge);color:var(--ink-dim);font-weight:500}
 .bpmlog-list{margin-top:10px;font-size:.8rem;color:var(--ink-dim)}.bpmlog-best{color:#f3efe6;margin-bottom:6px}.bpmlog-chips{display:flex;flex-wrap:wrap;gap:6px}.bpmlog-chips .chip{border:1px solid var(--panel-edge);border-radius:999px;padding:3px 10px;background:#0e0e11}.bpmlog-chips .chip.top{border-color:var(--orange);color:var(--orange)}
+.cv-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.c-hero{flex-direction:column;align-items:stretch}.c-cover{width:100%;max-width:520px}
+
+/* Filtro da biblioteca */
+.bib-busca{box-sizing:border-box;width:100%;margin-top:14px;padding:10px 16px;border-radius:999px;border:1px solid var(--panel-edge);background:var(--panel);color:var(--ink);font:inherit}
+.bib-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.bib-chip{padding:7px 14px;border-radius:999px;border:1px solid var(--panel-edge);background:var(--panel);color:var(--ink);font-family:inherit;font-size:.82rem;cursor:pointer}
+.bib-chip[aria-pressed="true"]{background:#ff9437;border-color:#ff9437;color:#111;font-weight:700}
+.bib-card[hidden]{display:none}.bib-card em{float:right;font-style:normal;font-weight:700}.bib-vazio{text-align:center;color:var(--ink-dim)}

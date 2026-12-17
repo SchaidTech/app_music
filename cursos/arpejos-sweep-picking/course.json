@@ -1,0 +1,3921 @@
+{
+ "id": "arpejos-sweep-picking",
+ "title": "Arpejos com Sweep Picking",
+ "modules": [
+  {
+   "id": "m1",
+   "title": "1. TÉCNICA BÁSICA",
+   "topics": [
+    {
+     "id": "m1-1",
+     "title": "O que é o Sweep Picking",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Neste capítulo você vai aprender os fundamentos da técnica de <b>Sweep Picking</b> com exercícios simples, que também desenvolvem a precisão da palhetada e a coordenação da mão esquerda (a mão da escala). Pratique tudo em andamento bem lento, com as mãos relaxadas, e preste atenção nas figuras rítmicas, procurando fazer as divisões com precisão."
+      },
+      {
+       "type": "h3",
+       "text": "Conceito e princípios do Sweep Picking"
+      },
+      {
+       "type": "p",
+       "html": "O <b>Sweep Picking</b> é a técnica que consiste em manter a <b>direção do movimento da palhetada</b> ao tocar notas em cordas vizinhas, de modo a fazer menos movimentos com a mão direita (a mão da palheta). Por isso também é conhecida como <b>Economy Picking</b>. Ela permite tocar frases, escalas e principalmente arpejos com bastante velocidade e fluidez."
+      },
+      {
+       "type": "p",
+       "html": "A palavra <i>sweep</i>, em inglês, significa &ldquo;varrer&rdquo;, e é praticamente isso que a palheta deve fazer: passar pelas cordas atacando uma de cada vez, com movimento e pressão uniformes, em sincronia com a mão esquerda, que vai pressionando a nota de cada corda na hora exata em que a palheta passa por ela."
+      },
+      {
+       "type": "p",
+       "html": "Para ter um bom sweep, comece sempre devagar e cuide de: manter as mãos relaxadas, fazer movimentos curtos, sincronizar as mãos, abafar as cordas que não estão sendo tocadas e executar a divisão rítmica correta. Outro ponto-chave: ao tocar uma corda, procure repousar a palheta imediatamente na próxima, até a hora de tocá-la."
+      },
+      {
+       "type": "note",
+       "html": "Nas tablaturas, o sentido da palhetada aparece embaixo: um quadrado aberto (para baixo) é palhetada para baixo e um V é palhetada para cima. Uma linha tracejada depois do símbolo indica uma sequência de palhetadas no mesmo sentido, que é exatamente o sweep."
+      }
+     ]
+    },
+    {
+     "id": "m1-2",
+     "title": "Sweep com cordas abafadas: 2 cordas",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Vamos começar com as <b>cordas abafadas</b>, para focar toda a atenção na mão direita e na palheta. Use a mão esquerda para abafar as cordas, encostando levemente os dedos nelas, e siga as indicações de direção das palhetadas. Cada X é uma nota abafada."
+      },
+      {
+       "type": "h3",
+       "text": "Padrões de sweep em 2 cordas"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 01 – Sweep em 2 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.2 {sd} :8 x.1 {sd} :8 x.2 {sd} :8 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex001",
+       "title": "Seu andamento no Ex. 001",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 02 – Sweep em 2 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.1 {su} :8 x.2 {su} :8 x.1 {su} :8 x.2 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex002",
+       "title": "Seu andamento no Ex. 002",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 03 – Sweep em 2 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.2 {sd} :8 x.1 {su} :8 x.1 {su} :8 x.2 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex003",
+       "title": "Seu andamento no Ex. 003",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 04 – Sweep em 2 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.2 {tu 3 sd} :8 x.1 {tu 3 sd} :8 x.1 {tu 3 su} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 sd} :8 x.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex004",
+       "title": "Seu andamento no Ex. 004",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 05 – Sweep em 2 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.1 {tu 3 sd} :8 x.1 {tu 3 su} :8 x.2 {tu 3 su} :8 x.1 {tu 3 sd} :8 x.1 {tu 3 su} :8 x.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex005",
+       "title": "Seu andamento no Ex. 005",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 06 – Sweep em 2 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.2 {tu 3 su} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 sd} :8 x.2 {tu 3 su} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex006",
+       "title": "Seu andamento no Ex. 006",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 07 – Sweep em 2 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.1 {tu 3 su} :8 x.2 {tu 3 su} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 su} :8 x.2 {tu 3 su} :8 x.2 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex007",
+       "title": "Seu andamento no Ex. 007",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m1-3",
+     "title": "Sweep com cordas abafadas: 3 cordas",
+     "blocks": [
+      {
+       "type": "h3",
+       "text": "Padrões de sweep em 3 cordas"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 08 – Sweep em 3 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.3 {tu 3 sd} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 sd} :8 x.3 {tu 3 sd} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex008",
+       "title": "Seu andamento no Ex. 008",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 09 – Sweep em 3 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.1 {tu 3 su} :8 x.2 {tu 3 su} :8 x.3 {tu 3 su} :8 x.1 {tu 3 su} :8 x.2 {tu 3 su} :8 x.3 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex009",
+       "title": "Seu andamento no Ex. 009",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 10 – Sweep em 3 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.3 {tu 3 sd} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 su} :8 x.1 {tu 3 su} :8 x.2 {tu 3 su} :8 x.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex010",
+       "title": "Seu andamento no Ex. 010",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 11 – Sweep em 3 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su} :16 x.1 {su} :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su} :16 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex011",
+       "title": "Seu andamento no Ex. 011",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 12 – Sweep em 3 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 x.1 {sd} :16 x.1 {su} :16 x.2 {su} :16 x.3 {su} :16 x.1 {sd} :16 x.1 {su} :16 x.2 {su} :16 x.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex012",
+       "title": "Seu andamento no Ex. 012",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 13 – Sweep em 3 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 x.3 {su} :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su} :16 x.3 {su} :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex013",
+       "title": "Seu andamento no Ex. 013",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 14 – Sweep em 3 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 x.1 {su} :16 x.2 {su} :16 x.3 {su} :16 x.3 {sd} :16 x.1 {su} :16 x.2 {su} :16 x.3 {su} :16 x.3 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex014",
+       "title": "Seu andamento no Ex. 014",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m1-4",
+     "title": "Sweep com cordas abafadas: 4 cordas",
+     "blocks": [
+      {
+       "type": "h3",
+       "text": "Padrões de sweep em 4 cordas"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 15 – Sweep em 4 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {sd} :8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex015",
+       "title": "Seu andamento no Ex. 015",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 16 – Sweep em 4 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su} :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex016",
+       "title": "Seu andamento no Ex. 016",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 17 – Sweep em 4 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {su} :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex017",
+       "title": "Seu andamento no Ex. 017",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 18 – Sweep em 4 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {su} :8 x.1 {su} :8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {su} :8 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex018",
+       "title": "Seu andamento no Ex. 018",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 19 – Sweep em 4 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 x.1 {sd} :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su} :8 x.1 {sd} :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex019",
+       "title": "Seu andamento no Ex. 019",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 20 – Sweep em 4 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 x.4 {su} :8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {su} :8 x.4 {su} :8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex020",
+       "title": "Seu andamento no Ex. 020",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 21 – Sweep em 4 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su} :8 x.4 {sd} :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su} :8 x.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex021",
+       "title": "Seu andamento no Ex. 021",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m1-5",
+     "title": "Sweep com cordas abafadas: 5 cordas",
+     "blocks": [
+      {
+       "type": "h3",
+       "text": "Padrões de sweep em 5 cordas"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 22 – Sweep em 5 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 x.5 {sd} :8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :4 x.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex022",
+       "title": "Seu andamento no Ex. 022",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 23 – Sweep em 5 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su} :4 x.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex023",
+       "title": "Seu andamento no Ex. 023",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 24 – Sweep em 5 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 x.5 {sd} :8 x.4 {sd} :8 x.3 {sd} :8 x.2 {sd} :8 x.1 {sd} :8 x.1 {su} :8 x.2 {su} :8 x.3 {su} :8 x.4 {su} :8 x.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex024",
+       "title": "Seu andamento no Ex. 024",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 25 – Sweep em 5 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 x.5 {sd} :16 x.4 {sd} :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su} :16 x.1 {su} :16 x.5 {sd} :16 x.4 {sd} :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su} :16 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex025",
+       "title": "Seu andamento no Ex. 025",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 26 – Sweep em 5 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 x.1 {sd} :16 x.1 {su} :16 x.2 {su} :16 x.3 {su} :16 x.4 {su} :16 x.5 {su} :16 x.1 {sd} :16 x.1 {su} :16 x.2 {su} :16 x.3 {su} :16 x.4 {sd} :16 x.5 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex026",
+       "title": "Seu andamento no Ex. 026",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 27 – Sweep em 5 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 x.5 {su} :16 x.5 {sd} :16 x.4 {sd} :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su} :16 x.5 {su} :16 x.5 {sd} :16 x.4 {sd} :16 x.3 {sd} :16 x.2 {sd} :16 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex027",
+       "title": "Seu andamento no Ex. 027",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 28 – Sweep em 5 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 x.1 {su} :16 x.2 {su} :16 x.3 {su} :16 x.4 {su} :16 x.5 {su} :16 x.5 {sd} :16 x.1 {su} :16 x.2 {su} :16 x.3 {su} :16 x.4 {su} :16 x.5 {su} :16 x.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex028",
+       "title": "Seu andamento no Ex. 028",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m1-6",
+     "title": "Sweep com cordas abafadas: 6 cordas",
+     "blocks": [
+      {
+       "type": "h3",
+       "text": "Padrões de sweep em 6 cordas"
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 29 – Sweep em 6 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.6 {tu 3 sd} :8 x.5 {tu 3 su} :8 x.4 {tu 3 sd} :8 x.3 {tu 3 su} :8 x.2 {tu 3 sd} :8 x.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex029",
+       "title": "Seu andamento no Ex. 029",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 30 – Sweep em 6 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 x.1 {tu 3 sd} :8 x.2 {tu 3 su} :8 x.3 {tu 3 sd} :8 x.4 {tu 3 su} :8 x.5 {tu 3 sd} :8 x.6 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex030",
+       "title": "Seu andamento no Ex. 030",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 31 – Sweep em 6 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 x.6 {sd} :16 x.5 {su} :16 x.4 {sd} :16 x.3 {su} :16 x.2 {sd} :16 x.1 {su} :16 x.1 {sd} :16 x.2 {su} :16 x.3 {sd} :16 x.4 {su} :16 x.5 {sd} :16 x.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex031",
+       "title": "Seu andamento no Ex. 031",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 32 – Sweep em 6 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 x.6 {sd} :8 x.5 {su} :8 x.4 {sd} :8 x.3 {su} :8 x.2 {sd} :8 x.1 {su} :8 x.1 {su} :8 x.6 {sd} :8 x.5 {su} :8 x.4 {sd} :8 x.3 {su} :8 x.2 {sd} :8 x.1 {su} :8 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex032",
+       "title": "Seu andamento no Ex. 032",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 33 – Sweep em 6 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 x.1 {sd} :8 x.1 {su} :8 x.2 {sd} :8 x.3 {su} :8 x.4 {sd} :8 x.5 {su} :8 x.6 {sd} :8 x.1 {sd} :8 x.1 {su} :8 x.2 {sd} :8 x.3 {su} :8 x.4 {sd} :8 x.5 {su} :8 x.6 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex033",
+       "title": "Seu andamento no Ex. 033",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 34 – Sweep em 6 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 x.6 {sd} :8 x.6 {su} :8 x.5 {sd} :8 x.4 {su} :8 x.3 {sd} :8 x.2 {su} :8 x.1 {sd} :8 x.6 {su} :8 x.6 {sd} :8 x.5 {su} :8 x.4 {sd} :8 x.3 {su} :8 x.2 {sd} :8 x.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex034",
+       "title": "Seu andamento no Ex. 034",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 35 – Sweep em 6 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 x.1 {sd} :8 x.2 {su} :8 x.3 {sd} :8 x.4 {su} :8 x.5 {sd} :8 x.6 {su} :8 x.6 {sd} :8 x.1 {su} :8 x.2 {sd} :8 x.3 {su} :8 x.4 {sd} :8 x.5 {su} :8 x.6 {sd} :8 x.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex035",
+       "title": "Seu andamento no Ex. 035",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m1-7",
+     "title": "Exercícios com a mão esquerda",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora que você já está mais familiarizado com o movimento do sweep, vamos adicionar <b>notas pressionadas pela mão esquerda</b>, usando todos os dedos. Os números pequenos na tablatura indicam o dedo. Assim você desenvolve também a coordenação da mão esquerda e a sincronia entre as duas mãos."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 36 – Mão esquerda (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 1.2 {sd} :8 2.1 {sd} :8 1.1 {su} :8 2.2 {sd} :8 1.2 {sd} :8 2.1 {sd} :8 1.1 {su} :8 2.2 {sd} |\n:8 1.2 {sd} :8 3.1 {sd} :8 1.1 {su} :8 3.2 {sd} :8 1.2 {sd} :8 3.1 {sd} :8 1.1 {su} :8 3.2 {sd} |\n:8 1.2 {sd} :8 4.1 {sd} :8 1.1 {su} :8 4.2 {sd} :8 1.2 {sd} :8 4.1 {sd} :8 1.1 {su} :8 4.2 {sd} |\n:8 1.2 {sd} :8 3.1 {sd} :8 1.1 {su} :8 3.2 {sd} :8 1.2 {sd} :8 3.1 {sd} :8 1.1 {su} :8 3.2 {sd} |\n:8 2.2 {sd} :8 4.1 {sd} :8 2.1 {su} :8 4.2 {su} :8 2.2 {sd} :8 4.1 {sd} :8 2.1 {su} :8 4.2 {su} |\n:8 3.2 {sd} :8 4.1 {sd} :8 3.1 {su} :8 4.2 {su} :8 3.2 {sd} :8 4.1 {sd} :8 3.1 {su} :8 4.2 {su} |\n:8 2.2 {sd} :8 4.1 {sd} :8 2.1 {su} :8 4.2 {su} :8 2.2 {sd} :8 4.1 {sd} :8 2.1 {su} :8 4.2 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex036",
+       "title": "Seu andamento no Ex. 036",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 37 – Mão esquerda (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 2.2 {sd} :8 1.1 {sd} :8 2.1 {su} :8 1.2 {sd} :8 2.2 {sd} :8 1.1 {sd} :8 2.1 {su} :8 1.2 {sd} |\n:8 3.2 {sd} :8 1.1 {sd} :8 3.1 {su} :8 1.2 {sd} :8 3.2 {sd} :8 1.1 {sd} :8 3.1 {su} :8 1.2 {sd} |\n:8 4.2 {sd} :8 1.1 {sd} :8 4.1 {su} :8 1.2 {sd} :8 4.2 {sd} :8 1.1 {sd} :8 4.1 {su} :8 1.2 {sd} |\n:8 3.2 {sd} :8 1.1 {sd} :8 3.1 {su} :8 1.2 {sd} :8 3.2 {sd} :8 1.1 {sd} :8 3.1 {su} :8 1.2 {sd} |\n:8 4.2 {sd} :8 2.1 {sd} :8 4.1 {su} :8 2.2 {su} :8 4.2 {sd} :8 2.1 {sd} :8 4.1 {su} :8 2.2 {su} |\n:8 4.2 {sd} :8 3.1 {sd} :8 4.1 {su} :8 3.2 {su} :8 4.2 {sd} :8 3.1 {sd} :8 4.1 {su} :8 3.2 {su} |\n:8 4.2 {sd} :8 2.1 {sd} :8 4.1 {su} :8 2.2 {su} :8 4.2 {sd} :8 2.1 {sd} :8 4.1 {su} :8 2.2 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex037",
+       "title": "Seu andamento no Ex. 037",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 38 – Mão esquerda (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 1.3 {tu 3 sd} :8 2.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 1.1 {tu 3 su} :8 2.2 {tu 3 su} :8 3.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex038",
+       "title": "Seu andamento no Ex. 038",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 39 – Mão esquerda (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 1.3 {tu 3 sd} :8 2.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 1.1 {tu 3 su} :8 2.2 {tu 3 su} :8 4.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex039",
+       "title": "Seu andamento no Ex. 039",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 40 – Mão esquerda (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 1.3 {tu 3 sd} :8 3.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 1.1 {tu 3 su} :8 3.2 {tu 3 su} :8 4.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex040",
+       "title": "Seu andamento no Ex. 040",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m1-8",
+     "title": "Pestanas e o dedo rolante",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Nos exercícios anteriores cada dedo pressionava uma nota. Mas, nos arpejos, muitas vezes é preciso pressionar <b>duas ou três notas em cordas diferentes com o mesmo dedo</b>, como uma pestana. Nesse caso use a técnica de <b>&ldquo;rolar&rdquo; o dedo da pestana</b> (<i>rolling finger</i>): o dedo pressiona só a nota que está sendo atacada e, ao mesmo tempo, abafa a nota anterior, diminuindo a pressão sobre ela."
+      },
+      {
+       "type": "note",
+       "html": "Pratique devagar e ouça: cada nota deve soar limpa e a anterior deve calar antes da próxima. É isso que evita que o arpejo vire um acorde borrado."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 41 – Pestana e dedo rolante (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 3.3 {tu 3 sd} :8 2.2 {tu 3 sd} :8 1.1 {tu 3 su} :8 3.1 {tu 3 su} :8 2.2 {tu 3 su} :8 1.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex041",
+       "title": "Seu andamento no Ex. 041",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 42 – Pestana e dedo rolante (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 4.3 {tu 3 sd} :8 2.2 {tu 3 sd} :8 1.1 {tu 3 su} :8 4.1 {tu 3 su} :8 2.2 {tu 3 su} :8 1.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex042",
+       "title": "Seu andamento no Ex. 042",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 43 – Pestana e dedo rolante (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 4.3 {tu 3 sd} :8 3.2 {tu 3 sd} :8 1.1 {tu 3 su} :8 4.1 {tu 3 su} :8 3.2 {tu 3 su} :8 1.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex043",
+       "title": "Seu andamento no Ex. 043",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 44 – Pestana e dedo rolante (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 1.4 {sd} :8 2.3 {sd} :8 3.2 {sd} :8 4.1 {su} :8 1.1 {su} :8 2.2 {su} :8 3.3 {su} :8 4.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex044",
+       "title": "Seu andamento no Ex. 044",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 45 – Pestana e dedo rolante (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 4.4 {sd} :8 3.3 {sd} :8 2.2 {sd} :8 1.1 {su} :8 4.1 {su} :8 3.2 {su} :8 2.3 {su} :8 1.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex045",
+       "title": "Seu andamento no Ex. 045",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 46 – Pestana e dedo rolante (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 1.2 {sd} :8 1.1 {sd} :8 1.1 {su} :8 1.2 {sd} :8 2.2 {sd} :8 2.1 {sd} :8 2.1 {su} :8 2.2 {sd} |\n:8 3.2 {sd} :8 3.1 {sd} :8 3.1 {su} :8 3.2 {sd} :8 4.2 {sd} :8 4.1 {sd} :8 4.1 {su} :8 4.2 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex046",
+       "title": "Seu andamento no Ex. 046",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 47 – Pestana e dedo rolante (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 1.3 {tu 3 sd} :8 1.2 {tu 3 sd} :8 1.1 {tu 3 su} :8 1.1 {tu 3 su} :8 1.2 {tu 3 su} :8 1.3 {tu 3 su} :8 2.3 {tu 3 sd} :8 2.2 {tu 3 sd} :8 2.1 {tu 3 su} :8 2.1 {tu 3 su} :8 2.2 {tu 3 su} :8 2.3 {tu 3 su} |\n:8 3.3 {tu 3 sd} :8 3.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 3.1 {tu 3 su} :8 3.2 {tu 3 su} :8 3.3 {tu 3 su} :8 4.3 {tu 3 sd} :8 4.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 4.1 {tu 3 su} :8 4.2 {tu 3 su} :8 4.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex047",
+       "title": "Seu andamento no Ex. 047",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m2",
+   "title": "2. TEORIA BÁSICA DAS TRÍADES",
+   "topics": [
+    {
+     "id": "m2-1",
+     "title": "Pré-requisitos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para aproveitar bem este capítulo e os seguintes, é bom já ter o domínio destes conteúdos: notas musicais e suas representações; tom e semitom; alterações (# e b); escala cromática; localização das notas em todo o braço; visualização e transposição de acordes no sistema CAGED; e intervalos."
+      },
+      {
+       "type": "p",
+       "html": "Tudo fará ainda mais sentido se você também conhecer a Escala Maior, o Campo Harmônico Maior, o Campo Harmônico da Escala Menor Harmônica e a técnica de ligaduras."
+      }
+     ]
+    },
+    {
+     "id": "m2-2",
+     "title": "Conceito e estrutura das tríades",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Uma <b>tríade</b> é um conjunto de três notas combinadas em intervalos de 3ª. Ela é formada por uma <b>tônica (T)</b>, uma nota a uma 3ª da tônica e uma nota a uma 5ª da tônica, que forma uma 3ª com a nota anterior. Na escala de Dó Maior (C D E F G A B), a tríade de C junta C (tônica), E (3ª a partir de C) e G (5ª a partir de C e 3ª a partir de E)."
+      },
+      {
+       "type": "p",
+       "html": "Dependendo das distâncias em tons e semitons entre as notas, e dos # e b, existem <b>quatro tipos de tríade</b>: maior, menor, diminuta e aumentada. Veja a estrutura de cada uma, todas montadas sobre a tônica C:"
+      },
+      {
+       "type": "table",
+       "head": [
+        "Tipo de tríade",
+        "Sufixo",
+        "Fórmula (intervalos)",
+        "Soma das 3ªs",
+        "Em C"
+       ],
+       "rows": [
+        [
+         "Maior",
+         "nenhum",
+         "T – 3M – 5J",
+         "3M + 3m",
+         "C = C E G"
+        ],
+        [
+         "Menor",
+         "m, min, –",
+         "T – 3m – 5J",
+         "3m + 3M",
+         "Cm = C Eb G"
+        ],
+        [
+         "Diminuta",
+         "m(b5), m/5b",
+         "T – 3m – 5dim",
+         "3m + 3m",
+         "Cm(b5) = C Eb Gb"
+        ],
+        [
+         "Aumentada",
+         "+, aug, (#5)",
+         "T – 3M – 5Aum",
+         "3M + 3M",
+         "C(#5) = C E G#"
+        ]
+       ]
+      },
+      {
+       "type": "note",
+       "html": "Na tríade maior, a 3ª maior (2 tons = 4 semitons) vem primeiro e a 3ª menor (1,5 tom = 3 semitons) depois; no total a 5ª justa tem 3,5 tons (7 semitons). Na menor, a ordem se inverte. Na diminuta, as duas 3ªs são menores e a 5ª tem 3 tons (6 semitons). Na aumentada, as duas são maiores e a 5ª tem 4 tons (8 semitons)."
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        4,
+        7
+       ],
+       "names": {
+        "0": "C",
+        "4": "E",
+        "7": "G"
+       },
+       "degs": {
+        "0": "T",
+        "4": "3M",
+        "7": "5J"
+       },
+       "title": "C (maior): C, E, G",
+       "pos": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         2
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "range": [
+        0,
+        5
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 0,
+       "pcs": [
+        0,
+        3,
+        7
+       ],
+       "names": {
+        "0": "C",
+        "3": "Eb",
+        "7": "G"
+       },
+       "degs": {
+        "0": "T",
+        "3": "3m",
+        "7": "5J"
+       },
+       "title": "Cm (menor): C, Eb, G",
+       "pos": [
+        [
+         1,
+         3
+        ],
+        [
+         2,
+         1
+        ],
+        [
+         3,
+         0
+        ]
+       ],
+       "range": [
+        0,
+        5
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m2-3",
+     "title": "Inversões das tríades",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Como a tríade tem três notas, podemos combiná-las em ordens diferentes e obter sonoridades diferentes do mesmo acorde ou arpejo. Quando o baixo (a nota mais grave) é a própria tônica, a tríade está em <b>estado fundamental</b>: por exemplo C, com as notas C, E, G = T, 3M, 5J."
+      },
+      {
+       "type": "p",
+       "html": "Quando o baixo é a nota que forma a 3ª com a tônica, ela está em <b>1ª inversão</b>: C/E, com as notas E, G, C = 3M, 5J, T. E quando o baixo é a nota da 5ª, está em <b>2ª inversão</b>: C/G, com G, C, E = 5J, T, 3M."
+      },
+      {
+       "type": "table",
+       "head": [
+        "Posição",
+        "Acorde",
+        "Notas, do grave ao agudo",
+        "Intervalos"
+       ],
+       "rows": [
+        [
+         "Estado fundamental",
+         "C",
+         "C, E, G",
+         "T, 3M, 5J"
+        ],
+        [
+         "1ª inversão",
+         "C/E",
+         "E, G, C",
+         "3M, 5J, T"
+        ],
+        [
+         "2ª inversão",
+         "C/G",
+         "G, C, E",
+         "5J, T, 3M"
+        ]
+       ]
+      },
+      {
+       "type": "p",
+       "html": "Independentemente da inversão, quando os intervalos seguem, do grave ao agudo, a ordem numérica crescente (T→3→5 / 3→5→T / 5→T→3), temos uma <b>tríade fechada</b>: todos os intervalos cabem dentro de uma oitava. Se seguem a ordem inversa (T→5→3 / 5→3→T / 3→T→5) e ultrapassam uma oitava, é uma <b>tríade aberta</b>."
+      },
+      {
+       "type": "note",
+       "html": "As tríades abertas geram formatos com saltos de cordas. Por isso, nos próximos capítulos, só vamos usar as <b>tríades fechadas</b>, que formam os arpejos básicos para o Sweep Picking."
+      }
+     ]
+    },
+    {
+     "id": "m2-4",
+     "title": "Tríades de Mi em todo o braço",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora uma visão geral das tríades em todo o braço da guitarra, usando como exemplo as tríades sobre a tônica <b>Mi (E)</b>. Além de observar, tente tocar as tríades experimentando vários caminhos diferentes pelo braço."
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        8,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "11": "5J"
+       },
+       "title": "Ex. 48 – Tríade de Mi Maior (E) em todo o braço",
+       "range": [
+        0,
+        17
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "11": "5J"
+       },
+       "title": "Ex. 49 – Tríade de Mi menor (Em) em todo o braço",
+       "range": [
+        0,
+        17
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        10
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "10": "Bb"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "10": "5d"
+       },
+       "title": "Ex. 50 – Tríade de Mi diminuto (Em(b5)) em todo o braço",
+       "range": [
+        0,
+        17
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        0,
+        4,
+        8
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "0": "B#"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "0": "5A"
+       },
+       "title": "Ex. 51 – Tríade de Mi Aumentado (E(#5)) em todo o braço",
+       "range": [
+        0,
+        17
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m2-5",
+     "title": "Os três shapes dos arpejos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Neste curso usamos <b>três formas básicas</b> de organizar e digitar as tríades pelo braço, chamadas de <b>shapes</b>. Elas podem ser associadas a três dos cinco modelos do sistema CAGED: <b>Shape 1 = modelo de C</b>, <b>Shape 2 = modelo de A</b> e <b>Shape 3 = modelo de E</b>."
+      },
+      {
+       "type": "p",
+       "html": "Veja cada shape com as tríades sobre a tônica Mi (E). Toque cada arpejo na ordem das cordas, subindo e descendo. Ainda não se preocupe com a técnica nem com o sentido das palhetadas: por enquanto o objetivo é se familiarizar com os desenhos e as digitações."
+      },
+      {
+       "type": "note",
+       "html": "Quando houver uma variação, ela troca a nota na corda grave por outra posição do mesmo arpejo. Os diagramas mostram a tônica em laranja; toque nas notas para ouvir."
+      }
+     ]
+    },
+    {
+     "id": "m2-6",
+     "title": "Shape 1 (modelo de C)",
+     "blocks": [
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        8,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "11": "5J"
+       },
+       "title": "Ex. 52 – Arpejo de Mi Maior – E (Shape 1)",
+       "pos": [
+        [
+         0,
+         4
+        ],
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         5,
+         7
+        ]
+       ],
+       "range": [
+        3,
+        8
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        8,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "11": "5J"
+       },
+       "title": "Ex. 53 – Variação do arpejo de Mi Maior – E (Shape 1)",
+       "pos": [
+        [
+         0,
+         4
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         5,
+         7
+        ]
+       ],
+       "range": [
+        1,
+        8
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "11": "5J"
+       },
+       "title": "Ex. 54 – Arpejo de Mi menor – Em (Shape 1)",
+       "pos": [
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         5,
+         7
+        ]
+       ],
+       "range": [
+        2,
+        8
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "11": "5J"
+       },
+       "title": "Ex. 55 – Variação do arpejo de Mi menor – Em (Shape 1)",
+       "pos": [
+        [
+         0,
+         3
+        ],
+        [
+         1,
+         2
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         4
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         5,
+         7
+        ]
+       ],
+       "range": [
+        1,
+        8
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        10
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "10": "Bb"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "10": "5d"
+       },
+       "title": "Ex. 56 – Arpejo de Mi diminuto – Em(b5) (Shape 1)",
+       "pos": [
+        [
+         0,
+         3
+        ],
+        [
+         0,
+         6
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         3,
+         3
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         3
+        ],
+        [
+         5,
+         6
+        ]
+       ],
+       "range": [
+        2,
+        8
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        0,
+        4,
+        8
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "0": "B#"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "0": "5A"
+       },
+       "title": "Ex. 57 – Arpejo de Mi Aumentado – E(#5) (Shape 1)",
+       "pos": [
+        [
+         0,
+         4
+        ],
+        [
+         0,
+         8
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         3,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         5,
+         4
+        ],
+        [
+         5,
+         8
+        ]
+       ],
+       "range": [
+        3,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m2-7",
+     "title": "Shape 2 (modelo de A)",
+     "blocks": [
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        8,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "11": "5J"
+       },
+       "title": "Ex. 58 – Arpejo de Mi Maior – E (Shape 2)",
+       "pos": [
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         11
+        ],
+        [
+         2,
+         9
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         9
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        6,
+        13
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        8,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "11": "5J"
+       },
+       "title": "Ex. 59 – Variação do arpejo de Mi Maior – E (Shape 2)",
+       "pos": [
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         6
+        ],
+        [
+         2,
+         9
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         9
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        5,
+        13
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "11": "5J"
+       },
+       "title": "Ex. 60 – Arpejo de Mi menor – Em (Shape 2)",
+       "pos": [
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         2,
+         9
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        6,
+        13
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "11": "5J"
+       },
+       "title": "Ex. 61 – Variação do arpejo de Mi menor – Em (Shape 2)",
+       "pos": [
+        [
+         0,
+         7
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         2,
+         9
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         7
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        4,
+        13
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        10
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "10": "Bb"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "10": "5d"
+       },
+       "title": "Ex. 62 – Arpejo de Mi diminuto – Em(b5) (Shape 2)",
+       "pos": [
+        [
+         0,
+         6
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         2,
+         8
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         8
+        ],
+        [
+         5,
+         6
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        5,
+        13
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        0,
+        4,
+        8
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "0": "B#"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "0": "5A"
+       },
+       "title": "Ex. 63 – Arpejo de Mi Aumentado – E(#5) (Shape 2)",
+       "pos": [
+        [
+         0,
+         8
+        ],
+        [
+         1,
+         7
+        ],
+        [
+         1,
+         11
+        ],
+        [
+         2,
+         10
+        ],
+        [
+         3,
+         9
+        ],
+        [
+         4,
+         9
+        ],
+        [
+         5,
+         8
+        ],
+        [
+         5,
+         12
+        ]
+       ],
+       "range": [
+        6,
+        13
+       ]
+      }
+     ]
+    },
+    {
+     "id": "m2-8",
+     "title": "Shape 3 (modelo de E)",
+     "blocks": [
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        8,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "11": "5J"
+       },
+       "title": "Ex. 64 – Arpejo de Mi Maior – E (Shape 3)",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         0,
+         16
+        ],
+        [
+         1,
+         14
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         16
+        ]
+       ],
+       "range": [
+        11,
+        17
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        8,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "11": "5J"
+       },
+       "title": "Ex. 65 – Variação do arpejo de Mi Maior – E (Shape 3)",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         1,
+         11
+        ],
+        [
+         1,
+         14
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         16
+        ]
+       ],
+       "range": [
+        10,
+        17
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "11": "5J"
+       },
+       "title": "Ex. 66 – Arpejo de Mi menor – Em (Shape 3)",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         0,
+         15
+        ],
+        [
+         1,
+         14
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         15
+        ]
+       ],
+       "range": [
+        11,
+        16
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        11
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "11": "B"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "11": "5J"
+       },
+       "title": "Ex. 67 – Variação do arpejo de Mi menor – Em (Shape 3)",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         1,
+         10
+        ],
+        [
+         1,
+         14
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         12
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         15
+        ]
+       ],
+       "range": [
+        9,
+        16
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        4,
+        7,
+        10
+       ],
+       "names": {
+        "4": "E",
+        "7": "G",
+        "10": "Bb"
+       },
+       "degs": {
+        "4": "T",
+        "7": "3m",
+        "10": "5d"
+       },
+       "title": "Ex. 68 – Arpejo de Mi diminuto – Em(b5) (Shape 3)",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         0,
+         15
+        ],
+        [
+         1,
+         13
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         12
+        ],
+        [
+         4,
+         11
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         15
+        ]
+       ],
+       "range": [
+        10,
+        16
+       ]
+      },
+      {
+       "type": "scale",
+       "root": 4,
+       "pcs": [
+        0,
+        4,
+        8
+       ],
+       "names": {
+        "4": "E",
+        "8": "G#",
+        "0": "B#"
+       },
+       "degs": {
+        "4": "T",
+        "8": "3M",
+        "0": "5A"
+       },
+       "title": "Ex. 69 – Arpejo de Mi Aumentado – E(#5) (Shape 3)",
+       "pos": [
+        [
+         0,
+         12
+        ],
+        [
+         0,
+         16
+        ],
+        [
+         1,
+         15
+        ],
+        [
+         2,
+         14
+        ],
+        [
+         3,
+         13
+        ],
+        [
+         4,
+         13
+        ],
+        [
+         5,
+         12
+        ],
+        [
+         5,
+         16
+        ]
+       ],
+       "range": [
+        11,
+        17
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m3",
+   "title": "3. ARPEJOS EM 2 CORDAS",
+   "topics": [
+    {
+     "id": "m3-1",
+     "title": "Mecânicas de execução",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Até que enfim vamos aplicar o Sweep Picking para arpejar as tríades. Para começar, vários padrões de execução em 2 cordas, muitos inspirados em trechos de solos de guitarristas conhecidos, como Yngwie Malmsteen, Kirk Hammett, Randy Rhoads e Marty Friedman."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 70 – Arpejo em 2 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 7.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 7.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex070",
+       "title": "Seu andamento no Ex. 070",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 71 – Arpejo em 2 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex071",
+       "title": "Seu andamento no Ex. 071",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 72 – Arpejo em 2 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 7.1 {tu 3 su} :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex072",
+       "title": "Seu andamento no Ex. 072",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 73 – Arpejo em 2 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} :8 7.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex073",
+       "title": "Seu andamento no Ex. 073",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 74 – Arpejo em 2 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex074",
+       "title": "Seu andamento no Ex. 074",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 75 – Arpejo em 2 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex075",
+       "title": "Seu andamento no Ex. 075",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 76 – Arpejo em 2 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 7.1 {sd h} :16 4.1 :16 5.2 {su} :16 7.1 {sd h} :16 4.1 :16 5.2 {su} :16 7.1 {sd h} :16 4.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex076",
+       "title": "Seu andamento no Ex. 076",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 77 – Arpejo em 2 cordas (8)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex077",
+       "title": "Seu andamento no Ex. 077",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 78 – Arpejo em 2 cordas (9)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 7.1 {sd h} :16 4.1 :16 5.2 {sd} :16 4.1 {sd} :16 7.1 {su h} :16 4.1 :16 5.2 {sd} :16 4.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex078",
+       "title": "Seu andamento no Ex. 078",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 79 – Arpejo em 2 cordas (10)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.1 {sd h} :16 4.1 :16 5.2 {sd} :16 4.1 {sd} :16 7.1 {su h} :16 4.1 :16 7.1 {su h} :16 4.1 :16 5.2 {sd} :16 4.1 {sd} :16 7.1 {su h} :16 4.1 :16 7.1 {su h} :16 4.1 :16 5.2 {sd} :16 4.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex079",
+       "title": "Seu andamento no Ex. 079",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m3-2",
+     "title": "Shapes dos arpejos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Nos próximos exercícios você pratica em sequência os três shapes (inversões) de cada tipo de tríade, para ficar com todos eles na ponta dos dedos. Os exemplos usam a mecânica do Ex. 70, mas vale experimentar outras mecânicas para treiná-las e obter sonoridades diferentes."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 80 – Shapes (inversões) do arpejo de Mi Maior – E",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 7.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 7.1 {tu 3 su} |\n:8 9.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 12.1 {tu 3 su} :8 9.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 12.1 {tu 3 su} |\n:8 12.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 16.1 {tu 3 su} :8 12.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 16.1 {tu 3 su} |\n:8 17.2 {tu 3 sd} :8 16.1 {tu 3 su} :8 19.1 {tu 3 su} :8 17.2 {tu 3 sd} :8 16.1 {tu 3 su} :8 19.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex080",
+       "title": "Seu andamento no Ex. 080",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 81 – Shapes (inversões) do arpejo de Mi menor – Em",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 7.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 7.1 {tu 3 su} |\n:8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 12.1 {tu 3 su} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 12.1 {tu 3 su} |\n:8 12.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 15.1 {tu 3 su} :8 12.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 15.1 {tu 3 su} |\n:8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 19.1 {tu 3 su} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 19.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex081",
+       "title": "Seu andamento no Ex. 081",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 82 – Shapes (inversões) do arpejo de Mi diminuto – Em(b5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 6.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 6.1 {tu 3 su} |\n:8 8.2 {tu 3 sd} :8 6.1 {tu 3 su} :8 12.1 {tu 3 su} :8 8.2 {tu 3 sd} :8 6.1 {tu 3 su} :8 12.1 {tu 3 su} |\n:8 11.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 15.1 {tu 3 su} :8 11.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 15.1 {tu 3 su} |\n:8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 18.1 {tu 3 su} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 18.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex082",
+       "title": "Seu andamento no Ex. 082",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 83 – Shapes (inversões) do arpejo de Mi Aumentado – E(#5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 8.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 8.1 {tu 3 su} |\n:8 9.2 {tu 3 sd} :8 8.1 {tu 3 su} :8 12.1 {tu 3 su} :8 9.2 {tu 3 sd} :8 8.1 {tu 3 su} :8 12.1 {tu 3 su} |\n:8 13.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 16.1 {tu 3 su} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 16.1 {tu 3 su} |\n:8 17.2 {tu 3 sd} :8 16.1 {tu 3 su} :8 20.1 {tu 3 su} :8 17.2 {tu 3 sd} :8 16.1 {tu 3 su} :8 20.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex083",
+       "title": "Seu andamento no Ex. 083",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m3-3",
+     "title": "Arpejos no Campo Harmônico Maior",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Agora vamos exercitar sequências de arpejos dentro do Campo Harmônico Maior: um shape, uma tonalidade e uma mecânica diferente em cada exercício. Depois você pode criar as suas próprias variações, estudos e ideias musicais, experimentando outras tonalidades e mecânicas e trocando a ordem dos arpejos."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 84 – Arpejos do campo harmônico de Mi Maior (E) com o Shape 1",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su} :8 7.1 {tu 3 sd} :8 4.1 {tu 3 su} :8 5.2 {tu 3 su} |\n:8 9.1 {tu 3 sd} :8 5.1 {tu 3 su} :8 7.2 {tu 3 su} :8 9.1 {tu 3 sd} :8 5.1 {tu 3 su} :8 7.2 {tu 3 su} |\n:8 11.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 9.2 {tu 3 su} :8 11.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 9.2 {tu 3 su} |\n:8 12.1 {tu 3 sd} :8 9.1 {tu 3 su} :8 10.2 {tu 3 su} :8 12.1 {tu 3 sd} :8 9.1 {tu 3 su} :8 10.2 {tu 3 su} |\n:8 14.1 {tu 3 sd} :8 11.1 {tu 3 su} :8 12.2 {tu 3 su} :8 14.1 {tu 3 sd} :8 11.1 {tu 3 su} :8 12.2 {tu 3 su} |\n:8 16.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 14.2 {tu 3 su} :8 16.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 14.2 {tu 3 su} |\n:8 17.1 {tu 3 sd} :8 14.1 {tu 3 su} :8 16.2 {tu 3 su} :8 17.1 {tu 3 sd} :8 14.1 {tu 3 su} :8 16.2 {tu 3 su} |\n:8 19.1 {tu 3 sd} :8 16.1 {tu 3 su} :8 17.2 {tu 3 su} :8 19.1 {tu 3 sd} :8 16.1 {tu 3 su} :8 17.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex084",
+       "title": "Seu andamento no Ex. 084",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 85 – Arpejos do campo harmônico de Ré Maior (D) com o Shape 2",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.2 {tu 3 sd} :8 5.1 {tu 3 su} :8 10.1 {tu 3 su} :8 7.2 {tu 3 sd} :8 5.1 {tu 3 su} :8 10.1 {tu 3 su} |\n:8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 12.1 {tu 3 su} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 12.1 {tu 3 su} |\n:8 10.2 {tu 3 sd} :8 9.1 {tu 3 su} :8 14.1 {tu 3 su} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 su} :8 14.1 {tu 3 su} |\n:8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 15.1 {tu 3 su} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 15.1 {tu 3 su} |\n:8 14.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 17.1 {tu 3 su} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 17.1 {tu 3 su} |\n:8 15.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 19.1 {tu 3 su} :8 15.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 19.1 {tu 3 su} |\n:8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 21.1 {tu 3 su} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 21.1 {tu 3 su} |\n:8 19.2 {tu 3 sd} :8 17.1 {tu 3 su} :8 22.1 {tu 3 su} :8 19.2 {tu 3 sd} :8 17.1 {tu 3 su} :8 22.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex085",
+       "title": "Seu andamento no Ex. 085",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 86 – Arpejos do campo harmônico de Sol Maior (G) com o Shape 3",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 7.1 {sd h} :16 3.1 :16 3.2 {sd} :16 3.1 {sd} :16 7.1 {su h} :16 3.1 :16 3.2 {sd} :16 3.1 {sd} |\n:16 8.1 {su h} :16 5.1 :16 5.2 {sd} :16 5.1 {sd} :16 8.1 {su h} :16 5.1 :16 5.2 {sd} :16 5.1 {sd} |\n:16 10.1 {su h} :16 7.1 :16 7.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 :16 7.2 {sd} :16 7.1 {sd} |\n:16 12.1 {su h} :16 8.1 :16 8.2 {sd} :16 8.1 {sd} :16 12.1 {su h} :16 8.1 :16 8.2 {sd} :16 8.1 {sd} |\n:16 14.1 {su h} :16 10.1 :16 10.2 {sd} :16 10.1 {sd} :16 14.1 {su h} :16 10.1 :16 10.2 {sd} :16 10.1 {sd} |\n:16 15.1 {su h} :16 12.1 :16 12.2 {sd} :16 12.1 {sd} :16 15.1 {su h} :16 12.1 :16 12.2 {sd} :16 12.1 {sd} |\n:16 17.1 {su h} :16 14.1 :16 13.2 {sd} :16 14.1 {sd} :16 17.1 {su h} :16 14.1 :16 13.2 {sd} :16 14.1 {sd} |\n:16 19.1 {su h} :16 15.1 :16 15.2 {sd} :16 15.1 {sd} :16 19.1 {su h} :16 15.1 :16 15.2 {sd} :16 15.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex086",
+       "title": "Seu andamento no Ex. 086",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m3-4",
+     "title": "Estudos musicais",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para finalizar o capítulo, estudos mais musicais, que combinam shapes diferentes das tríades e até algumas tétrades, com sonoridades do estilo Neoclássico, representado por guitarristas como Yngwie Malmsteen e Vinnie Moore. Depois de estudar tudo isso, procure também criar os seus próprios estudos: é uma forma divertida de desenvolver ao mesmo tempo a técnica e a criatividade, e você ainda pode acabar tendo boas ideias para as suas composições."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 87 – Estudo na tonalidade de Ré menor (Dm)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 17.1 {tu 3 su} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 17.1 {tu 3 su} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 17.1 {tu 3 su} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 17.1 {tu 3 su} |\n:8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 18.1 {tu 3 su} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 18.1 {tu 3 su} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 18.1 {tu 3 su} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 18.1 {tu 3 su} |\n:8 13.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} |\n:8 12.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 15.1 {tu 3 su} |\n:8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 13.1 {tu 3 su} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 13.1 {tu 3 su} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 13.1 {tu 3 su} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 13.1 {tu 3 su} |\n:8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 sd} :8 12.1 {tu 3 su} |\n:8 10.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 12.1 {tu 3 su} |\n:8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex087",
+       "title": "Seu andamento no Ex. 087",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 88 – Estudo na tonalidade de Mi Maior (E)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 19.1 {sd h} :16 16.1 :16 17.2 {sd} :16 16.1 {sd} :16 19.1 {su h} :16 16.1 :16 19.1 {su h} :16 16.1 :16 17.2 {sd} :16 16.1 {sd} :16 19.1 {su h} :16 16.1 :16 19.1 {su h} :16 16.1 :16 17.2 {sd} :16 16.1 {sd} |\n:16 19.1 {su h} :16 14.1 :16 16.2 {sd} :16 14.1 {sd} :16 19.1 {su h} :16 14.1 :16 16.2 {sd} :16 14.1 {sd} :16 19.1 {su h} :16 14.1 :16 16.2 {sd} :16 14.1 {sd} :16 19.1 {su h} :16 14.1 :16 16.2 {sd} :16 14.1 {sd} |\n:16 16.1 {su h} :16 11.1 :16 12.2 {sd} :16 11.1 {sd} :16 16.1 {su h} :16 11.1 :16 12.2 {sd} :16 11.1 {sd} :16 16.1 {su h} :16 11.1 :16 12.2 {sd} :16 11.1 {sd} :16 16.1 {su h} :16 11.1 :16 12.2 {sd} :16 11.1 {sd} |\n:16 12.1 {su h} :16 7.1 :16 9.2 {sd} :16 7.1 {su} :16 12.1 {sd h} :16 7.1 :16 9.2 {sd} :16 7.1 {su} :16 12.1 {sd h} :16 7.1 :16 9.2 {sd} :16 7.1 {su} :16 12.1 {sd h} :16 7.1 :16 9.2 {sd} :16 7.1 {su} |\n:16 14.1 {sd h} :16 11.1 :16 12.2 {sd} :16 11.1 {sd} :16 14.1 {su h} :16 11.1 :16 12.2 {sd} :16 11.1 {sd} :16 17.1 {su h} :16 14.1 :16 16.2 {sd} :16 14.1 {su} :16 17.1 {sd h} :16 14.1 :16 16.2 {sd} :16 14.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex088",
+       "title": "Seu andamento no Ex. 088",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 89 – Estudo na tonalidade de Lá menor (Am)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.2 {tu 3 sd} :8 5.1 {tu 3 su} :8 8.1 {tu 3 su} :8 5.2 {tu 3 sd} :8 5.1 {tu 3 su} :8 8.1 {tu 3 su} :8 5.3 {tu 3 sd} :8 5.2 {tu 3 su} :8 8.2 {tu 3 su} :8 5.3 {tu 3 sd} :8 5.2 {tu 3 su} :8 8.2 {tu 3 su} |\n:8 5.4 {tu 3 sd} :8 4.3 {tu 3 sd} :8 7.3 {tu 3 su} :8 5.4 {tu 3 sd} :8 4.3 {tu 3 sd} :8 7.3 {tu 3 su} :8 8.5 {tu 3 sd} :8 7.4 {tu 3 su} :8 10.4 {tu 3 su} :8 8.5 {tu 3 sd} :8 7.4 {tu 3 su} :8 10.4 {tu 3 su} |\n:8 12.6 {tu 3 sd} :8 11.5 {tu 3 su} :8 14.5 {tu 3 su} :8 12.6 {tu 3 sd} :8 11.5 {tu 3 su} :8 14.5 {tu 3 su} :8 12.5 {tu 3 sd} :8 10.4 {tu 3 su} :8 14.4 {tu 3 su} :4 12.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex089",
+       "title": "Seu andamento no Ex. 089",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 90 – Estudo na tonalidade de Lá menor (Am), 2",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.6 {tu 3 sd} :8 3.5 {tu 3 su} :8 7.5 {tu 3 su} :8 5.6 {tu 3 sd} :8 3.5 {tu 3 su} :8 7.5 {tu 3 su} :8 5.5 {tu 3 sd} :8 3.4 {tu 3 sd} :8 7.4 {tu 3 su} :8 5.5 {tu 3 sd} :8 3.4 {tu 3 sd} :8 7.4 {tu 3 su} |\n:8 5.4 {tu 3 sd} :8 4.3 {tu 3 sd} :8 7.3 {tu 3 su} :8 5.4 {tu 3 sd} :8 4.3 {tu 3 sd} :8 7.3 {tu 3 su} :8 5.3 {tu 3 sd} :8 5.2 {tu 3 su} :8 8.2 {tu 3 su} :8 5.3 {tu 3 sd} :8 5.2 {tu 3 su} :8 8.2 {tu 3 su} |\n:8 5.2 {tu 3 sd} :8 4.1 {tu 3 su} :8 7.1 {tu 3 su} :8 9.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 10.1 {tu 3 su} :8 10.2 {tu 3 sd} :8 8.1 {tu 3 su} :8 12.1 {tu 3 su} :4 10.2 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex090",
+       "title": "Seu andamento no Ex. 090",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m4",
+   "title": "4. ARPEJOS EM 3 CORDAS",
+   "topics": [
+    {
+     "id": "m4-1",
+     "title": "Mecânicas de execução",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Como no capítulo anterior, começamos pelos padrões de execução, agora nos arpejos em 3 cordas."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 91 – Arpejo em 3 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 2.3 {tu 3 sd} :8 3.2 {tu 3 sd} :8 2.1 {tu 3 su} :8 5.1 {tu 3 sd h} :8 2.1 {tu 3} :8 3.2 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex091",
+       "title": "Seu andamento no Ex. 091",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 92 – Arpejo em 3 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.1 {tu 3 sd h} :8 2.1 {tu 3} :8 3.2 {tu 3 su} :8 2.3 {tu 3 su} :8 3.2 {tu 3 sd} :8 2.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex092",
+       "title": "Seu andamento no Ex. 092",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 93 – Arpejo em 3 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {su} :16 5.1 {su} :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {su} :16 5.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex093",
+       "title": "Seu andamento no Ex. 093",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 94 – Arpejo em 3 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.1 {sd} :16 2.1 {su} :16 3.2 {su} :16 2.3 {su} :16 5.1 {sd} :16 2.1 {su} :16 3.2 {su} :16 2.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex094",
+       "title": "Seu andamento no Ex. 094",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 95 – Arpejo em 3 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {su} :16 5.1 {su} :16 5.1 {sd} :16 2.1 {su} :16 3.2 {su} :16 2.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex095",
+       "title": "Seu andamento no Ex. 095",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 96 – Arpejo em 3 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.1 {sd h} :16 2.1 :16 3.2 {su} :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {su} :16 5.1 {sd h} :16 2.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex096",
+       "title": "Seu andamento no Ex. 096",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 97 – Arpejo em 3 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 2.3 {sd} :16 3.2 {sd} :16 2.1 {sd} :16 5.1 {su h} :16 2.1 :16 3.2 {su} :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {sd} :16 5.1 {su h} :16 2.1 :16 3.2 {su} :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {sd} :16 5.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex097",
+       "title": "Seu andamento no Ex. 097",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 98 – Arpejo em 3 cordas (8)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.1 {sd h} :16 2.1 :16 3.2 {su} :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {sd} :16 5.1 {su h} :16 2.1 :16 3.2 {su} :16 2.3 {sd} :16 3.2 {sd} :16 2.1 {sd} :16 5.1 {su h} :16 2.1 :16 3.2 {sd} :16 2.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex098",
+       "title": "Seu andamento no Ex. 098",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m4-2",
+     "title": "Shapes dos arpejos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Praticamos em sequência os três shapes (inversões) de cada tipo de tríade, agora em 3 cordas, todos sobre a tônica Mi (E). Os exemplos usam a mecânica do Ex. 92; experimente outras mecânicas, outras tonalidades e outras figuras rítmicas para estudar de forma ainda mais completa."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 99 – Shapes (inversões) do arpejo de Mi Maior – E",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} :8 4.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} |\n:8 12.1 {tu 3 su h} :8 7.1 {tu 3} :8 9.2 {tu 3 su} :8 9.3 {tu 3 sd} :8 9.2 {tu 3 sd} :8 7.1 {tu 3 sd} |\n:8 16.1 {tu 3 su h} :8 12.1 {tu 3} :8 12.2 {tu 3 su} :8 13.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 12.1 {tu 3 sd} |\n:8 19.1 {tu 3 su h} :8 16.1 {tu 3} :8 17.2 {tu 3 su} :8 16.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 16.1 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex099",
+       "title": "Seu andamento no Ex. 099",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 100 – Shapes (inversões) do arpejo de Mi menor – Em",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {tu 3 sd h} :8 3.1 {tu 3} :8 5.2 {tu 3 su} :8 4.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 3.1 {tu 3 sd} |\n:8 12.1 {tu 3 su h} :8 7.1 {tu 3} :8 8.2 {tu 3 su} :8 9.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 sd} |\n:8 15.1 {tu 3 su h} :8 12.1 {tu 3} :8 12.2 {tu 3 su} :8 12.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 12.1 {tu 3 sd} |\n:8 19.1 {tu 3 su h} :8 15.1 {tu 3} :8 17.2 {tu 3 su} :8 16.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex100",
+       "title": "Seu andamento no Ex. 100",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 101 – Shapes (inversões) do arpejo de Mi diminuto – Em(b5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 6.1 {tu 3 sd h} :8 3.1 {tu 3} :8 5.2 {tu 3 su} :8 3.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 3.1 {tu 3 sd} |\n:8 12.1 {tu 3 su h} :8 6.1 {tu 3} :8 8.2 {tu 3 su} :8 9.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 6.1 {tu 3 sd} |\n:8 15.1 {tu 3 su h} :8 12.1 {tu 3} :8 11.2 {tu 3 su} :8 12.3 {tu 3 sd} :8 11.2 {tu 3 sd} :8 12.1 {tu 3 sd} |\n:8 18.1 {tu 3 su h} :8 15.1 {tu 3} :8 17.2 {tu 3 su} :8 15.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex101",
+       "title": "Seu andamento no Ex. 101",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 102 – Shapes (inversões) do arpejo de Mi Aumentado – E(#5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 8.1 {tu 3 sd h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} :8 5.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} |\n:8 12.1 {tu 3 su h} :8 8.1 {tu 3} :8 9.2 {tu 3 su} :8 9.3 {tu 3 sd} :8 9.2 {tu 3 sd} :8 8.1 {tu 3 sd} |\n:8 16.1 {tu 3 su h} :8 12.1 {tu 3} :8 13.2 {tu 3 su} :8 13.3 {tu 3 sd} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 sd} |\n:8 20.1 {tu 3 su h} :8 16.1 {tu 3} :8 17.2 {tu 3 su} :8 17.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 16.1 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex102",
+       "title": "Seu andamento no Ex. 102",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m4-3",
+     "title": "Arpejos no Campo Harmônico Maior",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Sequências de arpejos em 3 cordas dentro do Campo Harmônico Maior, com um shape, uma tonalidade e uma mecânica diferente em cada exercício. Depois crie as suas variações, trocando tonalidades, mecânicas, figuras rítmicas e a ordem dos arpejos."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 103 – Arpejos do campo harmônico de Mi Maior (E) com o Shape 1",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 4.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 4.1 {tu 3 sd} :8 7.1 {tu 3 su h} :8 4.1 {tu 3} :8 5.2 {tu 3 su} |\n:8 6.3 {tu 3 sd} :8 7.2 {tu 3 sd} :8 5.1 {tu 3 sd} :8 9.1 {tu 3 su h} :8 5.1 {tu 3} :8 7.2 {tu 3 su} |\n:8 8.3 {tu 3 sd} :8 9.2 {tu 3 sd} :8 7.1 {tu 3 sd} :8 11.1 {tu 3 su h} :8 7.1 {tu 3} :8 9.2 {tu 3 su} |\n:8 9.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 12.1 {tu 3 su h} :8 9.1 {tu 3} :8 10.2 {tu 3 su} |\n:8 11.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 11.1 {tu 3 sd} :8 14.1 {tu 3 su h} :8 11.1 {tu 3} :8 12.2 {tu 3 su} |\n:8 13.3 {tu 3 sd} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 16.1 {tu 3 su h} :8 12.1 {tu 3} :8 14.2 {tu 3 su} |\n:8 14.3 {tu 3 sd} :8 16.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 17.1 {tu 3 sd h} :8 14.1 {tu 3} :8 16.2 {tu 3 su} |\n:8 16.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 16.1 {tu 3 su} :8 19.1 {tu 3 sd h} :8 16.1 {tu 3} :8 17.2 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex103",
+       "title": "Seu andamento no Ex. 103",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 104 – Arpejos do campo harmônico de Ré Maior (D) com o Shape 2",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 10.1 {sd h} :16 5.1 :16 7.2 {su} :16 7.3 {sd} :16 7.2 {sd} :16 5.1 {su} :16 10.1 {sd h} :16 5.1 |\n:16 12.1 {sd h} :16 7.1 :16 8.2 {su} :16 9.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 12.1 {sd h} :16 7.1 |\n:16 14.1 {sd h} :16 9.1 :16 10.2 {su} :16 11.3 {sd} :16 10.2 {sd} :16 9.1 {su} :16 14.1 {sd h} :16 9.1 |\n:16 15.1 {sd h} :16 10.1 :16 12.2 {su} :16 12.3 {sd} :16 12.2 {sd} :16 10.1 {su} :16 15.1 {sd h} :16 10.1 |\n:16 17.1 {sd h} :16 12.1 :16 14.2 {su} :16 14.3 {sd} :16 14.2 {sd} :16 12.1 {su} :16 17.1 {sd h} :16 12.1 |\n:16 19.1 {sd h} :16 14.1 :16 15.2 {su} :16 16.3 {sd} :16 15.2 {sd} :16 14.1 {su} :16 19.1 {sd h} :16 14.1 |\n:16 21.1 {sd h} :16 15.1 :16 17.2 {su} :16 18.3 {sd} :16 17.2 {sd} :16 15.1 {su} :16 21.1 {sd h} :16 15.1 |\n:16 22.1 {sd h} :16 17.1 :16 19.2 {su} :16 19.3 {sd} :16 19.2 {sd} :16 17.1 {su} :16 22.1 {sd h} :16 17.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex104",
+       "title": "Seu andamento no Ex. 104",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 105 – Arpejos do campo harmônico de Sol Maior (G) com o Shape 3",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 4.3 {sd} :16 3.2 {sd} :16 3.1 {su} :16 7.1 {su} :16 7.1 {sd} :16 3.1 {su} :16 3.2 {su} :16 4.3 {su} |\n:16 5.3 {sd} :16 5.2 {sd} :16 5.1 {su} :16 8.1 {su} :16 8.1 {sd} :16 5.1 {su} :16 5.2 {su} :16 5.3 {su} |\n:16 7.3 {sd} :16 7.2 {sd} :16 7.1 {su} :16 10.1 {su} :16 10.1 {sd} :16 7.1 {su} :16 7.2 {su} :16 7.3 {su} |\n:16 9.3 {sd} :16 8.2 {sd} :16 8.1 {su} :16 12.1 {su} :16 12.1 {sd} :16 8.1 {su} :16 8.2 {su} :16 9.3 {su} |\n:16 11.3 {sd} :16 10.2 {sd} :16 10.1 {sd} :16 14.1 {su} :16 14.1 {sd} :16 10.1 {su} :16 10.2 {su} :16 11.3 {sd} |\n:16 12.3 {sd} :16 12.2 {sd} :16 12.1 {sd} :16 15.1 {su} :16 15.1 {sd} :16 12.1 {su} :16 12.2 {su} :16 12.3 {sd} |\n:16 14.3 {sd} :16 13.2 {sd} :16 14.1 {sd} :16 17.1 {su} :16 17.1 {sd} :16 14.1 {su} :16 13.2 {su} :16 14.3 {sd} |\n:16 16.3 {sd} :16 15.2 {sd} :16 15.1 {sd} :16 19.1 {su} :16 19.1 {sd} :16 15.1 {su} :16 15.2 {su} :16 16.3 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex105",
+       "title": "Seu andamento no Ex. 105",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m4-4",
+     "title": "Estudos musicais",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para finalizar o capítulo, estudos com sonoridades que remetem ao estilo Neoclássico, bastante explorado por guitarristas como Yngwie Malmsteen, Vinnie Moore e Michael Angelo Batio. Depois de estudar tudo isso, procure também criar os seus próprios estudos: é uma forma divertida de desenvolver ao mesmo tempo a técnica e a criatividade, e você ainda pode acabar tendo boas ideias para as suas composições."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 106 – Estudo na tonalidade de Ré menor (Dm) – Dórico",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 17.1 {sd h} :16 13.1 :16 15.2 {su} :16 14.3 {sd} :16 15.2 {sd} :16 13.1 {su} :16 17.1 {sd h} :16 13.1 :16 17.1 {sd h} :16 13.1 :16 15.2 {su} :16 14.3 {sd} :16 15.2 {sd} :16 13.1 {su} :16 17.1 {sd h} :16 13.1 |\n:16 15.1 {sd h} :16 10.1 :16 12.2 {su} :16 12.3 {sd} :16 12.2 {sd} :16 10.1 {su} :16 15.1 {sd h} :16 10.1 :16 15.1 {sd h} :16 10.1 :16 12.2 {su} :16 12.3 {sd} :16 12.2 {sd} :16 10.1 {su} :16 15.1 {sd h} :16 10.1 |\n:16 13.1 {sd h} :16 8.1 :16 10.2 {su} :16 10.3 {sd} :16 10.2 {sd} :16 8.1 {sd} :16 13.1 {su h} :16 8.1 :16 13.1 {su h} :16 8.1 :16 10.2 {su} :16 10.3 {sd} :16 10.2 {sd} :16 8.1 {sd} :16 13.1 {su h} :16 8.1 |\n:16 10.1 {su h} :16 7.1 :16 8.2 {su} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 :16 10.1 {su h} :16 7.1 :16 8.2 {su} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 |\n:16 8.1 {su h} :16 5.1 :16 6.2 {su} :16 5.3 {sd} :16 6.2 {sd} :16 5.1 {sd} :16 8.1 {su h} :16 5.1 :16 8.1 {su h} :16 5.1 :16 6.2 {su} :16 5.3 {sd} :16 6.2 {sd} :16 5.1 {sd} :16 8.1 {su h} :16 5.1"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex106",
+       "title": "Seu andamento no Ex. 106",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 107 – Estudo na tonalidade de Mi menor (Em)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 15.1 {tu 3 sd h} :8 12.1 {tu 3} :8 12.2 {tu 3 su} :8 12.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 19.1 {tu 3 su h} :8 15.1 {tu 3} :8 17.2 {tu 3 su} :8 16.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} |\n:8 19.1 {tu 3 sd h} :8 14.1 {tu 3} :8 15.2 {tu 3 su} :8 16.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 14.1 {tu 3 sd h} :8 10.1 {tu 3} :8 12.2 {tu 3 su} :8 11.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} |\n:8 19.1 {tu 3 sd h} :8 14.1 {tu 3} :8 15.2 {tu 3 su} :8 16.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 14.1 {tu 3 sd} :8 14.1 {tu 3 su h} :8 10.1 {tu 3} :8 12.2 {tu 3 su} :8 11.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 sd} |\n:8 12.1 {tu 3 su h} :8 9.1 {tu 3} :8 11.2 {tu 3 su} :8 12.3 {tu 3 sd} :8 11.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 15.1 {tu 3 su h} :8 12.1 {tu 3} :8 14.2 {tu 3 su} :8 15.3 {tu 3 sd} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} |\n:8 14.1 {tu 3 su h} :8 11.1 {tu 3} :8 13.2 {tu 3 su} :8 14.3 {tu 3 sd} :8 13.2 {tu 3 sd} :8 11.1 {tu 3 sd} :8 17.1 {tu 3 su h} :8 14.1 {tu 3} :8 16.2 {tu 3 su} :8 17.3 {tu 3 sd} :8 16.2 {tu 3 sd} :8 14.1 {tu 3 sd} |\n:8 7.1 {tu 3 su h} :8 3.1 {tu 3} :8 5.2 {tu 3 su} :8 4.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 3.1 {tu 3 su} :2 0.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex107",
+       "title": "Seu andamento no Ex. 107",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 108 – Estudo na tonalidade de Si menor (Bm)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 11.3 {sd} :16 12.2 {sd} :16 10.1 {su} :16 14.1 {sd h} :16 10.1 :16 12.2 {su} :16 11.3 {sd} :16 12.2 {sd} :16 10.1 {su} :16 14.1 {sd h} :16 10.1 :16 12.2 {su} :16 11.3 {sd} :16 12.2 {sd} :16 10.1 {su} :16 14.1 {su} |\n:16 7.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 10.1 {sd h} :16 7.1 :16 8.2 {su} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 10.1 {sd h} :16 7.1 :16 8.2 {su} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 10.1 {su} |\n:16 6.3 {sd} :16 7.2 {sd} :16 5.1 {sd} :16 9.1 {su h} :16 5.1 :16 7.2 {su} :16 6.3 {sd} :16 7.2 {sd} :16 5.1 {sd} :16 9.1 {su h} :16 5.1 :16 7.2 {su} :16 6.3 {sd} :16 7.2 {sd} :16 5.1 {sd} :16 9.1 {su} |\n:16 7.3 {sd} :16 9.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 :16 9.2 {su} :16 7.3 {sd} :16 9.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 :16 9.2 {su} :16 7.3 {sd} :16 9.2 {sd} :16 7.1 {sd} :16 10.1 {su} |\n:16 9.3 {sd} :16 11.2 {sd} :16 9.1 {sd} :16 12.1 {su h} :16 9.1 :16 11.2 {su} :16 9.3 {sd} :16 11.2 {sd} :16 9.1 {sd} :16 12.1 {su h} :16 9.1 :16 11.2 {su} :16 9.3 {sd} :16 11.2 {sd} :16 9.1 {sd} :16 12.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex108",
+       "title": "Seu andamento no Ex. 108",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m5",
+   "title": "5. ARPEJOS EM 4 CORDAS",
+   "topics": [
+    {
+     "id": "m5-1",
+     "title": "Mecânicas de execução",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Mais uma vez começamos pelos padrões de execução, agora arpejando a tríade de Sol Maior (G) em 4 cordas."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 109 – Arpejo em 4 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex109",
+       "title": "Seu andamento no Ex. 109",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 110 – Arpejo em 4 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex110",
+       "title": "Seu andamento no Ex. 110",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 111 – Arpejo em 4 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 su} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex111",
+       "title": "Seu andamento no Ex. 111",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 112 – Arpejo em 4 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 9.4 {sd} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 7.1 {su} :16 8.2 {su} :16 7.3 {su} :16 9.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex112",
+       "title": "Seu andamento no Ex. 112",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 113 – Arpejo em 4 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :4 10.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex113",
+       "title": "Seu andamento no Ex. 113",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 114 – Arpejo em 4 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 10.1 {sd} :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :4 9.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex114",
+       "title": "Seu andamento no Ex. 114",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 115 – Arpejo em 4 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :8 10.1 {su} :8 10.1 {sd} :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex115",
+       "title": "Seu andamento no Ex. 115",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 116 – Arpejo em 4 cordas (8)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 5.4 {su} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :4 7.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex116",
+       "title": "Seu andamento no Ex. 116",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 117 – Arpejo em 4 cordas (9)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {sd} :4 5.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex117",
+       "title": "Seu andamento no Ex. 117",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 118 – Arpejo em 4 cordas (10)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.4 {su} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {sd} :8 5.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex118",
+       "title": "Seu andamento no Ex. 118",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 119 – Arpejo em 4 cordas (11)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.4 {tu 3 su} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 sd} :8 10.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex119",
+       "title": "Seu andamento no Ex. 119",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 120 – Arpejo em 4 cordas (12)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 10.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 sd} :8 5.4 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex120",
+       "title": "Seu andamento no Ex. 120",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 121 – Arpejo em 4 cordas (13)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.4 {tu 3 su} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 10.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 sd} :8 5.4 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex121",
+       "title": "Seu andamento no Ex. 121",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 122 – Arpejo em 4 cordas (14)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 9.4 {sd} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 10.1 {sd h} :16 7.1 :16 8.2 {su} :16 7.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex122",
+       "title": "Seu andamento no Ex. 122",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 123 – Arpejo em 4 cordas (15)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.4 {sd h} :16 9.4 :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {sd} :16 8.2 {su} :16 7.3 {su} :16 9.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex123",
+       "title": "Seu andamento no Ex. 123",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 124 – Arpejo em 4 cordas (16)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.4 {tu 5 sd h} :16 9.4 {tu 5} :16 7.3 {tu 5 sd} :16 8.2 {tu 5 sd} :16 7.1 {tu 5 sd} :16 10.1 {tu 5 su h} :16 7.1 {tu 5} :16 8.2 {tu 5 su} :16 7.3 {tu 5 su} :16 9.4 {tu 5 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex124",
+       "title": "Seu andamento no Ex. 124",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m5-2",
+     "title": "Shapes dos arpejos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Praticamos em sequência os três shapes de cada tipo de tríade, agora em 4 cordas, todos sobre a tônica Sol (G). A partir daqui o estudo dos shapes fica um pouco mais longo, porque há duas opções de visualização e execução: com uma nota na 4ª corda e com duas notas na 4ª corda."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 125 – Shapes (inversões) do arpejo de Sol Maior – G",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 10.1 {sd h} :8 7.1 :8 8.2 {su} :8 7.3 {sd} |\n:8 12.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 10.1 {su} :8 15.1 {sd h} :8 10.1 :8 12.2 {su} :8 12.3 {su} |\n:8 17.4 {sd} :8 16.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 19.1 {sd h} :8 15.1 :8 15.2 {su} :8 16.3 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex125",
+       "title": "Seu andamento no Ex. 125",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 126 – Variação dos shapes de G com duas notas na 4ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.4 {sd h} :8 9.4 :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 10.1 {sd h} :8 7.1 :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} |\n:8 9.4 {sd h} :8 12.4 :8 12.3 {sd} :8 12.2 {sd} :8 10.1 {su} :8 15.1 {sd h} :8 10.1 :8 12.2 {su} :8 12.3 {su} :8 12.4 {su} |\n:8 12.4 {sd h} :8 17.4 :8 16.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 19.1 {sd h} :8 15.1 :8 15.2 {su} :8 16.3 {sd} :8 17.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex126",
+       "title": "Seu andamento no Ex. 126",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 127 – Shapes (inversões) do arpejo de Sol menor – Gm",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 8.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 6.1 {su} :8 10.1 {sd h} :8 6.1 :8 8.2 {su} :8 7.3 {sd} |\n:8 12.4 {sd} :8 12.3 {sd} :8 11.2 {sd} :8 10.1 {su} :8 15.1 {sd h} :8 10.1 :8 11.2 {su} :8 12.3 {su} |\n:8 17.4 {sd} :8 15.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 18.1 {sd h} :8 15.1 :8 15.2 {su} :8 15.3 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex127",
+       "title": "Seu andamento no Ex. 127",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 128 – Variação dos shapes de Gm com duas notas na 4ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.4 {sd h} :8 8.4 :8 7.3 {sd} :8 8.2 {sd} :8 6.1 {su} :8 10.1 {sd h} :8 6.1 :8 8.2 {su} :8 7.3 {su} :8 8.4 {su} |\n:8 8.4 {sd h} :8 12.4 :8 12.3 {sd} :8 11.2 {sd} :8 10.1 {su} :8 15.1 {sd h} :8 10.1 :8 11.2 {su} :8 12.3 {su} :8 12.4 {su} |\n:8 12.4 {sd h} :8 17.4 :8 15.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 18.1 {sd h} :8 15.1 :8 15.2 {su} :8 15.3 {su} :8 17.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex128",
+       "title": "Seu andamento no Ex. 128",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 129 – Shapes (inversões) do arpejo de Sol diminuto – Gm(b5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 8.4 {sd} :8 6.3 {sd} :8 8.2 {sd} :8 6.1 {sd} :8 9.1 {su h} :8 6.1 :8 8.2 {su} :8 6.3 {su} |\n:8 11.4 {sd} :8 12.3 {sd} :8 11.2 {sd} :8 9.1 {sd} :8 15.1 {su h} :8 9.1 :8 11.2 {su} :8 12.3 {su} |\n:8 17.4 {sd} :8 15.3 {sd} :8 14.2 {sd} :8 15.1 {sd} :8 18.1 {su h} :8 15.1 :8 14.2 {su} :8 15.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex129",
+       "title": "Seu andamento no Ex. 129",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 130 – Variação dos shapes de Gm(b5) com duas notas na 4ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.4 {sd h} :8 8.4 :8 6.3 {sd} :8 8.2 {sd} :8 6.1 {sd} :8 9.1 {su h} :8 6.1 :8 8.2 {su} :8 6.3 {su} :8 8.4 {sd} |\n:8 8.4 {su h} :8 11.4 :8 12.3 {sd} :8 11.2 {sd} :8 9.1 {sd} :8 15.1 {su h} :8 9.1 :8 11.2 {su} :8 12.3 {su} :8 11.4 {sd} |\n:8 11.4 {su h} :8 17.4 :8 15.3 {sd} :8 14.2 {sd} :8 15.1 {sd} :8 18.1 {su h} :8 15.1 :8 14.2 {su} :8 15.3 {su} :8 17.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex130",
+       "title": "Seu andamento no Ex. 130",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 131 – Shapes (inversões) do arpejo de Sol Aumentado – G(#5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 9.4 {sd} :8 8.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 11.1 {sd h} :8 7.1 :8 8.2 {su} :8 8.3 {sd} |\n:8 13.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 11.1 {su} :8 15.1 {sd h} :8 11.1 :8 12.2 {su} :8 12.3 {su} |\n:8 17.4 {sd} :8 16.3 {sd} :8 16.2 {sd} :8 15.1 {su} :8 19.1 {sd h} :8 15.1 :8 16.2 {su} :8 16.3 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex131",
+       "title": "Seu andamento no Ex. 131",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 132 – Variação dos shapes de G(#5) com duas notas na 4ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.4 {sd h} :8 9.4 :8 8.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 11.1 {sd h} :8 7.1 :8 8.2 {su} :8 8.3 {su} :8 9.4 {su} |\n:8 9.4 {sd h} :8 13.4 :8 12.3 {sd} :8 12.2 {sd} :8 11.1 {sd} :8 15.1 {su h} :8 11.1 :8 12.2 {su} :8 12.3 {su} :8 13.4 {su} |\n:8 13.4 {sd h} :8 17.4 :8 16.3 {sd} :8 16.2 {sd} :8 15.1 {su} :8 19.1 {sd h} :8 15.1 :8 16.2 {su} :8 16.3 {sd} :8 17.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex132",
+       "title": "Seu andamento no Ex. 132",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m5-3",
+     "title": "Arpejos no Campo Harmônico Maior",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Sequências de arpejos em 4 cordas dentro do Campo Harmônico Maior, com um shape, uma tonalidade e uma mecânica diferente em cada exercício."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 133 – Arpejos do campo harmônico de Sol Maior (G) com o Shape 3",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.4 {sd} :8 4.3 {sd} :8 3.2 {sd} :8 3.1 {su} :8 7.1 {su} :8 7.1 {sd} :8 3.1 {su} :8 3.2 {su} :8 4.3 {su} :8 5.4 {su} |\n:8 7.4 {sd} :8 5.3 {sd} :8 5.2 {sd} :8 5.1 {su} :8 8.1 {su} :8 8.1 {sd} :8 5.1 {su} :8 5.2 {su} :8 5.3 {su} :8 7.4 {su} |\n:8 9.4 {sd} :8 7.3 {sd} :8 7.2 {sd} :8 7.1 {su} :8 10.1 {su} :8 10.1 {sd} :8 7.1 {su} :8 7.2 {su} :8 7.3 {su} :8 9.4 {su} |\n:8 10.4 {sd} :8 9.3 {sd} :8 8.2 {sd} :8 8.1 {sd} :8 12.1 {su} :8 12.1 {sd} :8 8.1 {su} :8 8.2 {su} :8 9.3 {su} :8 10.4 {sd} |\n:8 12.4 {sd} :8 11.3 {sd} :8 10.2 {sd} :8 10.1 {sd} :8 14.1 {su} :8 14.1 {sd} :8 10.1 {su} :8 10.2 {su} :8 11.3 {su} :8 12.4 {sd} |\n:8 14.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 12.1 {sd} :8 15.1 {su} :8 15.1 {sd} :8 12.1 {su} :8 12.2 {su} :8 12.3 {su} :8 14.4 {sd} |\n:8 16.4 {sd} :8 14.3 {sd} :8 13.2 {sd} :8 14.1 {sd} :8 17.1 {su} :8 17.1 {sd} :8 14.1 {su} :8 13.2 {su} :8 14.3 {su} :8 16.4 {sd} |\n:8 17.4 {sd} :8 16.3 {sd} :8 15.2 {sd} :8 15.1 {sd} :8 19.1 {su} :8 19.1 {sd} :8 15.1 {su} :8 15.2 {su} :8 16.3 {su} :8 17.4 {sd} |\n:1 17.4 {sd} :4 r"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex133",
+       "title": "Seu andamento no Ex. 133",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 134 – Arpejos do campo harmônico de Mi Maior (E) com o Shape 1",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 2.4 {sd h} :8 6.4 :8 4.3 {sd} :8 5.2 {sd} :8 4.1 {sd} :8 7.1 {su h} :8 4.1 :8 5.2 {su} :8 4.3 {su} :8 6.4 {sd} |\n:8 4.4 {su h} :8 7.4 :8 6.3 {sd} :8 7.2 {sd} :8 5.1 {sd} :8 9.1 {su h} :8 5.1 :8 7.2 {su} :8 6.3 {su} :8 7.4 {sd} |\n:8 6.4 {su h} :8 9.4 :8 8.3 {sd} :8 9.2 {sd} :8 7.1 {sd} :8 11.1 {su h} :8 7.1 :8 9.2 {su} :8 8.3 {su} :8 9.4 {sd} |\n:8 7.4 {su h} :8 11.4 :8 9.3 {sd} :8 10.2 {sd} :8 9.1 {su} :8 12.1 {sd h} :8 9.1 :8 10.2 {su} :8 9.3 {su} :8 11.4 {su} |\n:8 9.4 {sd h} :8 13.4 :8 11.3 {sd} :8 12.2 {sd} :8 11.1 {sd} :8 14.1 {su h} :8 11.1 :8 12.2 {su} :8 11.3 {su} :8 13.4 {su} |\n:8 11.4 {sd h} :8 14.4 :8 13.3 {sd} :8 14.2 {sd} :8 12.1 {sd} :8 16.1 {su h} :8 12.1 :8 14.2 {su} :8 13.3 {su} :8 14.4 {su} |\n:8 13.4 {sd h} :8 16.4 :8 14.3 {sd} :8 16.2 {sd} :8 14.1 {su} :8 17.1 {sd h} :8 14.1 :8 16.2 {su} :8 14.3 {su} :8 16.4 {su} |\n:8 14.4 {sd h} :8 18.4 :8 16.3 {sd} :8 17.2 {sd} :8 16.1 {su} :8 19.1 {sd h} :8 16.1 :8 17.2 {su} :8 16.3 {su} :8 18.4 {su} |\n:1 14.4 {sd} :4 r"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex134",
+       "title": "Seu andamento no Ex. 134",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 135 – Arpejos do campo harmônico de Ré Maior (D) com o Shape 2",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 4.4 {tu 3 su} :8 7.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 7.2 {tu 3 sd} :8 5.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 10.1 {tu 3 sd} :8 5.1 {tu 3 su} :8 7.2 {tu 3 su} :8 7.3 {tu 3 su} :8 7.4 {tu 3 sd} :8 4.4 {tu 3 sd} |\n:8 5.4 {tu 3 su} :8 9.4 {tu 3 sd} :8 9.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 12.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 9.3 {tu 3 su} :8 9.4 {tu 3 sd} :8 5.4 {tu 3 sd} |\n:8 7.4 {tu 3 su} :8 11.4 {tu 3 sd} :8 11.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 14.1 {tu 3 su} :8 14.1 {tu 3 sd} :8 9.1 {tu 3 su} :8 10.2 {tu 3 su} :8 11.3 {tu 3 su} :8 11.4 {tu 3 sd} :8 7.4 {tu 3 sd} |\n:8 9.4 {tu 3 su} :8 12.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 15.1 {tu 3 su} :8 15.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 12.2 {tu 3 su} :8 12.3 {tu 3 su} :8 12.4 {tu 3 su} :8 9.4 {tu 3 sd} |\n:8 11.4 {tu 3 su} :8 14.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 17.1 {tu 3 su} :8 17.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 14.2 {tu 3 su} :8 14.3 {tu 3 su} :8 14.4 {tu 3 su} :8 11.4 {tu 3 sd} |\n:8 12.4 {tu 3 su} :8 16.4 {tu 3 sd} :8 16.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 19.1 {tu 3 su} :8 19.1 {tu 3 sd} :8 14.1 {tu 3 su} :8 15.2 {tu 3 su} :8 16.3 {tu 3 su} :8 16.4 {tu 3 su} :8 11.4 {tu 3 sd} |\n:8 14.4 {tu 3 su} :8 17.4 {tu 3 sd} :8 18.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 sd} :8 21.1 {tu 3 su} :8 21.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 17.2 {tu 3 su} :8 18.3 {tu 3 su} :8 17.4 {tu 3 sd} :8 14.4 {tu 3 sd} |\n:8 16.4 {tu 3 su} :8 19.4 {tu 3 sd} :8 19.3 {tu 3 sd} :8 19.2 {tu 3 sd} :8 17.1 {tu 3 sd} :8 22.1 {tu 3 su} :8 22.1 {tu 3 sd} :8 17.1 {tu 3 su} :8 19.2 {tu 3 su} :8 19.3 {tu 3 su} :8 19.4 {tu 3 sd} :8 16.4 {tu 3 sd} |\n:1 12.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex135",
+       "title": "Seu andamento no Ex. 135",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m5-4",
+     "title": "Estudos musicais",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para finalizar, estudos mais musicais. Os arpejos em 4 cordas foram muito usados também por Marty Friedman, além dos guitarristas citados nos capítulos anteriores. Depois de estudar tudo isso, procure também criar os seus próprios estudos: é uma forma divertida de desenvolver ao mesmo tempo a técnica e a criatividade, e você ainda pode acabar tendo boas ideias para as suas composições."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 136 – Estudo musical na tonalidade de Mi Maior (E)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 14.4 {sd} :16 13.3 {sd} :16 12.2 {sd} :16 12.1 {su} :16 16.1 {sd h} :16 12.1 :16 12.2 {su} :16 13.3 {sd} :16 14.4 {sd} :16 13.3 {sd} :16 12.2 {sd} :16 12.1 {su} :16 16.1 {sd h} :16 12.1 :16 12.2 {su} :16 13.3 {sd} |\n:16 13.4 {sd} :16 11.3 {sd} :16 12.2 {sd} :16 11.1 {su} :16 14.1 {sd h} :16 11.1 :16 12.2 {su} :16 11.3 {sd} :16 13.4 {sd} :16 11.3 {sd} :16 12.2 {sd} :16 11.1 {su} :16 14.1 {sd h} :16 11.1 :16 12.2 {su} :16 11.3 {sd} |\n:16 9.4 {sd} :16 8.3 {sd} :16 9.2 {sd} :16 7.1 {sd} :16 11.1 {su h} :16 7.1 :16 9.2 {su} :16 8.3 {su} :16 9.4 {sd} :16 8.3 {sd} :16 9.2 {sd} :16 7.1 {sd} :16 11.1 {su h} :16 7.1 :16 9.2 {su} :16 8.3 {su} |\n:16 6.4 {sd} :16 4.3 {sd} :16 5.2 {sd} :16 4.1 {sd} :16 7.1 {su h} :16 4.1 :16 5.2 {su} :16 4.3 {su} :16 6.4 {sd} :16 4.3 {sd} :16 5.2 {sd} :16 4.1 {sd} :16 7.1 {su h} :16 4.1 :16 5.2 {su} :16 4.3 {su} |\n:16 9.4 {sd} :16 8.3 {sd} :16 7.2 {sd} :16 7.1 {sd} :16 11.1 {su h} :16 7.1 :16 7.2 {su} :16 8.3 {su} :16 13.4 {sd} :16 11.3 {sd} :16 12.2 {sd} :16 11.1 {sd} :16 14.1 {su h} :16 11.1 :16 12.2 {su} :16 11.3 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex136",
+       "title": "Seu andamento no Ex. 136",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 137 – Estudo musical na tonalidade de Sol Maior (G)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 5.4 {tu 5 sd} :16 4.3 {tu 5 sd} :16 3.2 {tu 5 sd} :16 3.1 {tu 5 su} :16 7.1 {tu 5 su} :16 7.1 {tu 5 sd} :16 3.1 {tu 5 su} :16 3.2 {tu 5 su} :16 4.3 {tu 5 su} :16 5.4 {tu 5 su} |\n:16 9.4 {tu 5 sd} :16 7.3 {tu 5 sd} :16 7.2 {tu 5 sd} :16 7.1 {tu 5 su} :16 10.1 {tu 5 su} :16 10.1 {tu 5 sd} :16 7.1 {tu 5 su} :16 7.2 {tu 5 su} :16 7.3 {tu 5 su} :16 9.4 {tu 5 su} |\n:16 10.4 {tu 5 sd} :16 9.3 {tu 5 sd} :16 8.2 {tu 5 sd} :16 8.1 {tu 5 sd} :16 12.1 {tu 5 su} :16 12.1 {tu 5 sd} :16 8.1 {tu 5 su} :16 8.2 {tu 5 su} :16 9.3 {tu 5 su} :16 10.4 {tu 5 sd} |\n:16 12.4 {tu 5 sd} :16 11.3 {tu 5 sd} :16 10.2 {tu 5 sd} :16 10.1 {tu 5 sd} :16 14.1 {tu 5 su} :16 14.1 {tu 5 sd} :16 10.1 {tu 5 su} :16 10.2 {tu 5 su} :16 11.3 {tu 5 su} :16 12.4 {tu 5 sd} |\n:16 9.4 {tu 5 sd} :16 7.3 {tu 5 sd} :16 8.2 {tu 5 sd} :16 7.1 {tu 5 sd} :16 10.1 {tu 5 su} :16 10.1 {tu 5 sd} :16 7.1 {tu 5 su} :16 8.2 {tu 5 su} :16 7.3 {tu 5 su} :16 9.4 {tu 5 sd} |\n:16 12.4 {tu 5 sd} :16 11.3 {tu 5 sd} :16 12.2 {tu 5 sd} :16 10.1 {tu 5 sd} :16 14.1 {tu 5 su} :16 14.1 {tu 5 sd} :16 10.1 {tu 5 su} :16 12.2 {tu 5 su} :16 11.3 {tu 5 su} :16 12.4 {tu 5 sd} |\n:16 14.4 {tu 5 sd} :16 12.3 {tu 5 sd} :16 13.2 {tu 5 sd} :16 12.1 {tu 5 sd} :16 15.1 {tu 5 su} :16 15.1 {tu 5 sd} :16 12.1 {tu 5 su} :16 13.2 {tu 5 su} :16 12.3 {tu 5 su} :16 14.4 {tu 5 sd} |\n:16 16.4 {tu 5 sd} :16 14.3 {tu 5 sd} :16 15.2 {tu 5 sd} :16 14.1 {tu 5 sd} :16 17.1 {tu 5 su} :16 17.1 {tu 5 sd} :16 14.1 {tu 5 su} :16 15.2 {tu 5 su} :16 14.3 {tu 5 su} :16 16.4 {tu 5 sd} |\n:16 12.4 {tu 5 sd} :16 12.3 {tu 5 sd} :16 12.2 {tu 5 sd} :16 10.1 {tu 5 sd} :16 15.1 {tu 5 su} :16 15.1 {tu 5 sd} :16 10.1 {tu 5 su} :16 12.2 {tu 5 su} :16 12.3 {tu 5 su} :16 12.4 {tu 5 sd} |\n:16 16.4 {tu 5 sd} :16 16.3 {tu 5 sd} :16 15.2 {tu 5 sd} :16 14.1 {tu 5 sd} :16 19.1 {tu 5 su} :16 19.1 {tu 5 sd} :16 14.1 {tu 5 su} :16 15.2 {tu 5 su} :16 16.3 {tu 5 su} :16 16.4 {tu 5 sd} |\n:16 17.4 {tu 5 sd} :16 17.3 {tu 5 sd} :16 17.2 {tu 5 sd} :16 15.1 {tu 5 su} :16 20.1 {tu 5 su} :16 20.1 {tu 5 sd} :16 15.1 {tu 5 su} :16 17.2 {tu 5 su} :16 17.3 {tu 5 su} :16 17.4 {tu 5 su} |\n:16 19.4 {tu 5 sd} :16 19.3 {tu 5 sd} :16 19.2 {tu 5 sd} :16 17.1 {tu 5 su} :16 22.1 {tu 5 su} :16 22.1 {tu 5 sd} :16 17.1 {tu 5 su} :16 19.2 {tu 5 su} :16 19.3 {tu 5 su} :16 19.4 {tu 5 su} |\n:2 17.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex137",
+       "title": "Seu andamento no Ex. 137",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 138 – Estudo musical na tonalidade de Ré menor (Dm)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 12.4 {tu 3 su} :8 15.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 su} :8 17.1 {tu 3 su} :8 17.1 {tu 3 sd} :8 13.1 {tu 3 su} :8 15.2 {tu 3 su} :8 14.3 {tu 3 su} :8 15.4 {tu 3 su} :8 12.4 {tu 3 sd} |\n:8 12.4 {tu 3 su} :8 15.4 {tu 3 sd} :8 15.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 su} :8 18.1 {tu 3 su} :8 18.1 {tu 3 sd} :8 13.1 {tu 3 su} :8 15.2 {tu 3 su} :8 15.3 {tu 3 su} :8 15.4 {tu 3 su} :8 12.4 {tu 3 sd} |\n:8 10.4 {tu 3 su} :8 14.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 15.1 {tu 3 su} :8 15.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 13.2 {tu 3 su} :8 12.3 {tu 3 su} :8 14.4 {tu 3 su} :8 10.4 {tu 3 sd} |\n:8 10.4 {tu 3 su} :8 14.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 17.1 {tu 3 su} :8 17.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 13.2 {tu 3 su} :8 14.3 {tu 3 su} :8 14.4 {tu 3 su} :8 10.4 {tu 3 sd} |\n:8 8.4 {tu 3 su} :8 12.4 {tu 3 sd} :8 10.3 {tu 3 sd} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 13.1 {tu 3 su} :8 13.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 11.2 {tu 3 su} :8 10.3 {tu 3 su} :8 12.4 {tu 3 su} :8 8.4 {tu 3 sd} |\n:8 8.4 {tu 3 su} :8 12.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 11.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 15.1 {tu 3 su} :8 15.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 11.2 {tu 3 su} :8 12.3 {tu 3 su} :8 12.4 {tu 3 su} :8 8.4 {tu 3 sd} |\n:8 7.4 {tu 3 su} :8 11.4 {tu 3 sd} :8 9.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 su} :8 12.1 {tu 3 su} :8 12.1 {tu 3 sd} :8 9.1 {tu 3 su} :8 10.2 {tu 3 su} :8 9.3 {tu 3 su} :8 11.4 {tu 3 su} :8 7.4 {tu 3 sd} |\n:8 11.4 {tu 3 su} :8 14.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 15.1 {tu 3 su} :8 15.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 14.2 {tu 3 su} :8 12.3 {tu 3 su} :8 14.4 {tu 3 su} :8 11.4 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex138",
+       "title": "Seu andamento no Ex. 138",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m6",
+   "title": "6. ARPEJOS EM 5 CORDAS",
+   "topics": [
+    {
+     "id": "m6-1",
+     "title": "Mecânicas de execução",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Os padrões de execução desta vez usam arpejos de 5 cordas sobre a tríade de Sol Maior (G)."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 139 – Arpejo em 5 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 10.5 {sd} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :4 7.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex139",
+       "title": "Seu andamento no Ex. 139",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 140 – Arpejo em 5 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} :4 10.5 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex140",
+       "title": "Seu andamento no Ex. 140",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 141 – Arpejo em 5 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 10.5 {tu 5 sd} :16 9.4 {tu 5 sd} :16 7.3 {tu 5 sd} :16 8.2 {tu 5 sd} :16 7.1 {tu 5 su} :16 7.1 {tu 5 su} :16 8.2 {tu 5 su} :16 7.3 {tu 5 su} :16 9.4 {tu 5 su} :16 10.5 {tu 5 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex141",
+       "title": "Seu andamento no Ex. 141",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 142 – Arpejo em 5 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :16 10.5 {sd} :16 9.4 {sd} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 8.2 {su} :16 7.3 {su} :16 9.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex142",
+       "title": "Seu andamento no Ex. 142",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 143 – Arpejo em 5 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 10.5 {tu 3 sd} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 10.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex143",
+       "title": "Seu andamento no Ex. 143",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 144 – Arpejo em 5 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 10.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex144",
+       "title": "Seu andamento no Ex. 144",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 145 – Arpejo em 5 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.5 {tu 3 sd} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 10.1 {tu 3 su} :8 10.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 sd} :8 10.5 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex145",
+       "title": "Seu andamento no Ex. 145",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 146 – Arpejo em 5 cordas (8)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 5.5 {tu 3 su} :8 10.5 {tu 3 sd} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex146",
+       "title": "Seu andamento no Ex. 146",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 147 – Arpejo em 5 cordas (9)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 su} :8 5.5 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex147",
+       "title": "Seu andamento no Ex. 147",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 148 – Arpejo em 5 cordas (10)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.5 {tu 3 su} :8 10.5 {tu 3 sd} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 sd} :8 5.5 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex148",
+       "title": "Seu andamento no Ex. 148",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 149 – Arpejo em 5 cordas (11)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.5 {su} :8 10.5 {sd} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :4 10.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex149",
+       "title": "Seu andamento no Ex. 149",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 150 – Arpejo em 5 cordas (12)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.1 {sd} :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} :8 10.5 {sd} :4 5.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex150",
+       "title": "Seu andamento no Ex. 150",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 151 – Arpejo em 5 cordas (13)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 5.5 {su} :8 10.5 {sd} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :8 10.1 {su} :8 10.1 {sd} :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} :8 10.5 {sd} :8 5.5 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex151",
+       "title": "Seu andamento no Ex. 151",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 152 – Arpejo em 5 cordas (14)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 10.5 {sd} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :8 10.1 {su h} :8 7.1 :8 8.2 {su} :8 7.3 {su} :8 9.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex152",
+       "title": "Seu andamento no Ex. 152",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 153 – Arpejo em 5 cordas (15)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 5.5 {sd h} :8 10.5 :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} :8 10.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex153",
+       "title": "Seu andamento no Ex. 153",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 154 – Arpejo em 5 cordas (16)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.5 {tu 3 sd h} :8 10.5 {tu 3} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 sd} :8 10.1 {tu 3 su h} :8 7.1 {tu 3} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex154",
+       "title": "Seu andamento no Ex. 154",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m6-2",
+     "title": "Shapes dos arpejos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Praticamos em sequência os três shapes de cada tipo de tríade, agora em 5 cordas, todos sobre a tônica Sol (G). Como no capítulo anterior há duas opções de visualização e execução: com uma nota na 5ª corda e com duas notas na 5ª corda."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 155 – Shapes (inversões) do arpejo de Sol Maior – G",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 10.5 {sd} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 10.1 {sd h} :8 7.1 :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} |\n:8 14.5 {sd} :8 12.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 10.1 {su} :8 15.1 {sd h} :8 10.1 :8 12.2 {su} :8 12.3 {su} :8 12.4 {su} |\n:8 17.5 {sd} :8 17.4 {sd} :8 16.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 19.1 {sd h} :8 15.1 :8 15.2 {su} :8 16.3 {su} :8 17.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex155",
+       "title": "Seu andamento no Ex. 155",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 156 – Variação dos shapes de G com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.5 {sd} :16 5.6 {su h} :16 10.5 :16 9.4 {sd} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 :16 8.2 {su} :16 7.3 {su} :16 9.4 {su} :4 10.5 {sd} |\n:16 10.5 {su} :16 5.6 {sd h} :16 14.5 :16 12.4 {sd} :16 12.3 {sd} :16 12.2 {sd} :16 10.1 {sd} :16 15.1 {su h} :16 10.1 :16 12.2 {su} :16 12.3 {su} :16 12.4 {su} :4 14.5 {sd} |\n:16 14.5 {su} :16 5.6 {sd h} :16 17.5 :16 17.4 {sd} :16 16.3 {sd} :16 15.2 {sd} :16 15.1 {sd} :16 19.1 {su h} :16 15.1 :16 15.2 {su} :16 16.3 {su} :16 17.4 {su} :4 17.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex156",
+       "title": "Seu andamento no Ex. 156",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 157 – Shapes (inversões) do arpejo de Sol menor – Gm",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 10.5 {sd} :8 8.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 6.1 {su} :8 10.1 {sd h} :8 6.1 :8 8.2 {su} :8 7.3 {su} :8 8.4 {su} |\n:8 13.5 {sd} :8 12.4 {sd} :8 12.3 {sd} :8 11.2 {sd} :8 10.1 {su} :8 15.1 {sd h} :8 10.1 :8 11.2 {su} :8 12.3 {su} :8 12.4 {su} |\n:8 17.5 {sd} :8 17.4 {sd} :8 15.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 18.1 {sd h} :8 15.1 :8 15.2 {su} :8 15.3 {su} :8 17.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex157",
+       "title": "Seu andamento no Ex. 157",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 158 – Variação dos shapes de Gm com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 5.5 {sd} :16 5.6 {su h} :16 10.5 :16 8.4 {sd} :16 7.3 {sd} :16 8.2 {sd} :16 6.1 {sd} :16 10.1 {su h} :16 6.1 :16 8.2 {su} :16 7.3 {su} :16 8.4 {su} :4 10.5 {sd} |\n:16 10.5 {su} :16 5.6 {sd h} :16 13.5 :16 12.4 {sd} :16 12.3 {sd} :16 11.2 {sd} :16 10.1 {sd} :16 15.1 {su h} :16 10.1 :16 11.2 {su} :16 12.3 {su} :16 12.4 {su} :4 13.5 {sd} |\n:16 13.5 {su} :16 5.6 {sd h} :16 17.5 :16 17.4 {sd} :16 15.3 {sd} :16 15.2 {sd} :16 15.1 {sd} :16 18.1 {su h} :16 15.1 :16 15.2 {su} :16 15.3 {su} :16 17.4 {su} :4 17.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex158",
+       "title": "Seu andamento no Ex. 158",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 159 – Shapes (inversões) do arpejo de Sol diminuto – Gm(b5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 10.5 {sd} :8 8.4 {sd} :8 6.3 {sd} :8 8.2 {sd} :8 6.1 {sd} :8 9.1 {su h} :8 6.1 :8 8.2 {su} :8 6.3 {su} :8 8.4 {sd} |\n:8 13.5 {sd} :8 11.4 {sd} :8 12.3 {sd} :8 11.2 {sd} :8 9.1 {sd} :8 15.1 {su h} :8 9.1 :8 11.2 {su} :8 12.3 {su} :8 11.4 {sd} |\n:8 16.5 {sd} :8 17.4 {sd} :8 15.3 {sd} :8 14.2 {sd} :8 15.1 {sd} :8 18.1 {su h} :8 15.1 :8 14.2 {su} :8 15.3 {su} :8 17.4 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex159",
+       "title": "Seu andamento no Ex. 159",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 160 – Variação dos shapes de Gm(b5) com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 4.5 {sd} :16 5.6 {su h} :16 10.5 :16 8.4 {sd} :16 6.3 {sd} :16 8.2 {sd} :16 6.1 {sd} :16 9.1 {su h} :16 6.1 :16 8.2 {su} :16 6.3 {su} :16 8.4 {su} :4 10.5 {sd} |\n:16 10.5 {su} :16 5.6 {sd h} :16 13.5 :16 11.4 {sd} :16 12.3 {sd} :16 11.2 {sd} :16 9.1 {sd} :16 15.1 {su h} :16 9.1 :16 11.2 {su} :16 12.3 {su} :16 11.4 {su} :4 13.5 {sd} |\n:16 13.5 {su} :16 5.6 {sd h} :16 16.5 :16 17.4 {sd} :16 15.3 {sd} :16 14.2 {sd} :16 15.1 {sd} :16 18.1 {su h} :16 15.1 :16 14.2 {su} :16 15.3 {su} :16 17.4 {su} :4 16.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex160",
+       "title": "Seu andamento no Ex. 160",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 161 – Shapes (inversões) do arpejo de Sol Aumentado – G(#5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 10.5 {sd} :8 9.4 {sd} :8 8.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 11.1 {sd h} :8 7.1 :8 8.2 {su} :8 8.3 {su} :8 9.4 {su} |\n:8 14.5 {sd} :8 13.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 11.1 {su} :8 15.1 {sd h} :8 11.1 :8 12.2 {su} :8 12.3 {su} :8 13.4 {su} |\n:8 18.5 {sd} :8 17.4 {sd} :8 16.3 {sd} :8 16.2 {sd} :8 15.1 {su} :8 19.1 {sd h} :8 15.1 :8 16.2 {su} :8 16.3 {su} :8 17.4 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex161",
+       "title": "Seu andamento no Ex. 161",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 162 – Variação dos shapes de G(#5) com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 6.5 {sd} :16 5.6 {su h} :16 10.5 :16 9.4 {sd} :16 8.3 {sd} :16 8.2 {sd} :16 7.1 {sd} :16 11.1 {su h} :16 7.1 :16 8.2 {su} :16 8.3 {su} :16 9.4 {su} :4 10.5 {sd} |\n:16 10.5 {su} :16 5.6 {sd h} :16 14.5 :16 13.4 {sd} :16 12.3 {sd} :16 12.2 {sd} :16 11.1 {sd} :16 15.1 {su h} :16 11.1 :16 12.2 {su} :16 12.3 {su} :16 13.4 {su} :4 14.5 {sd} |\n:16 14.5 {su} :16 5.6 {sd h} :16 18.5 :16 17.4 {sd} :16 16.3 {sd} :16 16.2 {sd} :16 15.1 {sd} :16 19.1 {su h} :16 15.1 :16 16.2 {su} :16 16.3 {su} :16 17.4 {su} :4 18.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex162",
+       "title": "Seu andamento no Ex. 162",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m6-3",
+     "title": "Arpejos no Campo Harmônico Maior",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Sequências de arpejos em 5 cordas dentro do Campo Harmônico Maior, com um shape, uma tonalidade e uma mecânica diferente em cada exercício."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 163 – Arpejos do campo harmônico de Ré Maior (D) com o Shape 1",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 5.5 {tu 3 sd} :8 4.4 {tu 3 sd} :8 2.3 {tu 3 sd} :8 3.2 {tu 3 sd} :8 2.1 {tu 3 su} :8 5.1 {tu 3 su} :8 5.1 {tu 3 sd} :8 2.1 {tu 3 su} :8 3.2 {tu 3 su} :8 2.3 {tu 3 su} :8 4.4 {tu 3 su} :8 5.5 {tu 3 su} |\n:8 7.5 {tu 3 sd} :8 5.4 {tu 3 sd} :8 4.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 7.1 {tu 3 su} :8 7.1 {tu 3 sd} :8 3.1 {tu 3 su} :8 5.2 {tu 3 su} :8 4.3 {tu 3 su} :8 5.4 {tu 3 su} :8 7.5 {tu 3 su} |\n:8 9.5 {tu 3 sd} :8 7.4 {tu 3 sd} :8 6.3 {tu 3 sd} :8 7.2 {tu 3 sd} :8 5.1 {tu 3 su} :8 9.1 {tu 3 su} :8 9.1 {tu 3 sd} :8 5.1 {tu 3 su} :8 7.2 {tu 3 su} :8 6.3 {tu 3 su} :8 7.4 {tu 3 su} :8 9.5 {tu 3 su} |\n:8 10.5 {tu 3 sd} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 10.1 {tu 3 su} :8 10.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 su} |\n:8 12.5 {tu 3 sd} :8 11.4 {tu 3 sd} :8 9.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 su} :8 12.1 {tu 3 su} :8 12.1 {tu 3 sd} :8 9.1 {tu 3 su} :8 10.2 {tu 3 su} :8 9.3 {tu 3 su} :8 11.4 {tu 3 su} :8 12.5 {tu 3 su} |\n:8 14.5 {tu 3 sd} :8 12.4 {tu 3 sd} :8 11.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 14.1 {tu 3 su} :8 14.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 12.2 {tu 3 su} :8 11.3 {tu 3 su} :8 12.4 {tu 3 su} :8 1.5 {tu 3 su} |\n:8 16.5 {tu 3 sd} :8 14.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 15.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 14.2 {tu 3 su} :8 12.3 {tu 3 su} :8 14.4 {tu 3 su} :8 16.5 {tu 3 su} |\n:8 17.5 {tu 3 sd} :8 16.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 17.1 {tu 3 su} :8 17.1 {tu 3 sd} :8 14.1 {tu 3 su} :8 15.2 {tu 3 su} :8 14.3 {tu 3 su} :8 16.4 {tu 3 su} :8 17.5 {tu 3 su} |\n:1 17.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex163",
+       "title": "Seu andamento no Ex. 163",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 164 – Arpejos do campo harmônico de Dó Maior (C) com o Shape 2",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.5 {tu 3 sd h} :8 7.5 {tu 3} :8 5.4 {tu 3 sd} :8 5.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 3.1 {tu 3 su} :8 8.1 {tu 3 sd h} :8 3.1 {tu 3} :8 5.2 {tu 3 su} :8 5.3 {tu 3 su} :8 5.4 {tu 3 su} :8 7.5 {tu 3 su} |\n:8 5.5 {tu 3 sd h} :8 8.5 {tu 3} :8 7.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 6.2 {tu 3 sd} :8 5.1 {tu 3 su} :8 10.1 {tu 3 sd h} :8 5.1 {tu 3} :8 6.2 {tu 3 su} :8 7.3 {tu 3 su} :8 7.4 {tu 3 su} :8 8.5 {tu 3 su} |\n:8 7.5 {tu 3 sd h} :8 10.5 {tu 3} :8 9.4 {tu 3 sd} :8 9.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 12.1 {tu 3 sd h} :8 7.1 {tu 3} :8 8.2 {tu 3 su} :8 9.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 su} |\n:8 8.5 {tu 3 sd h} :8 12.5 {tu 3} :8 10.4 {tu 3 sd} :8 10.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 8.1 {tu 3 su} :8 13.1 {tu 3 sd h} :8 8.1 {tu 3} :8 10.2 {tu 3 su} :8 10.3 {tu 3 su} :8 10.4 {tu 3 su} :8 12.5 {tu 3 su} |\n:8 10.5 {tu 3 sd h} :8 14.5 {tu 3} :8 12.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 15.1 {tu 3 sd h} :8 10.1 {tu 3} :8 12.2 {tu 3 su} :8 12.3 {tu 3 su} :8 12.4 {tu 3 su} :8 14.5 {tu 3 su} |\n:8 12.5 {tu 3 sd h} :8 15.5 {tu 3} :8 14.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 17.1 {tu 3 sd h} :8 12.1 {tu 3} :8 13.2 {tu 3 su} :8 14.3 {tu 3 su} :8 14.4 {tu 3 su} :8 15.5 {tu 3 su} |\n:8 14.5 {tu 3 sd h} :8 17.5 {tu 3} :8 15.4 {tu 3 sd} :8 16.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 13.1 {tu 3 sd} :8 19.1 {tu 3 su h} :8 13.1 {tu 3} :8 15.2 {tu 3 su} :8 16.3 {tu 3 su} :8 15.4 {tu 3 su} :8 17.5 {tu 3 sd} |\n:8 15.5 {tu 3 su h} :8 19.5 {tu 3} :8 17.4 {tu 3 sd} :8 17.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 sd} :8 20.1 {tu 3 su h} :8 15.1 {tu 3} :8 17.2 {tu 3 su} :8 17.3 {tu 3 su} :8 17.4 {tu 3 su} :8 19.5 {tu 3 sd} |\n:1 15.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex164",
+       "title": "Seu andamento no Ex. 164",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 165 – Arpejos do campo harmônico de Sol Maior (G) com o Shape 3",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 2.5 {sd} :16 5.6 {su h} :16 5.5 :16 5.4 {sd} :16 4.3 {sd} :16 3.2 {sd} :16 3.1 {sd} :16 7.1 {su h} :16 3.1 :16 3.2 {su} :16 4.3 {su} :16 5.4 {su} :4 5.5 {sd} |\n:16 3.5 {su} :16 5.6 {sd h} :16 7.5 :16 7.4 {sd} :16 5.3 {sd} :16 5.2 {sd} :16 5.1 {sd} :16 8.1 {su h} :16 5.1 :16 5.2 {su} :16 5.3 {su} :16 7.4 {su} :4 7.5 {sd} |\n:16 5.5 {su} :16 5.6 {sd h} :16 9.5 :16 9.4 {sd} :16 7.3 {sd} :16 7.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 :16 7.2 {su} :16 7.3 {su} :16 9.4 {su} :4 9.5 {sd} |\n:16 7.5 {su h} :16 10.5 :16 10.4 {sd} :16 9.3 {sd} :16 8.2 {sd} :16 8.1 {su} :16 12.1 {sd h} :16 8.1 :16 8.2 {su} :16 9.3 {su} :16 10.4 {su} :16 10.5 {su} :4 r |\n:16 9.5 {sd h} :16 12.5 :16 12.4 {sd} :16 11.3 {sd} :16 10.2 {sd} :16 10.1 {su} :16 14.1 {sd h} :16 10.1 :16 10.2 {su} :16 11.3 {su} :16 12.4 {su} :16 12.5 {su} :4 r |\n:16 10.5 {sd h} :16 14.5 :16 14.4 {sd} :16 12.3 {sd} :16 12.2 {sd} :16 12.1 {su} :16 15.1 {sd h} :16 12.1 :16 12.2 {su} :16 12.3 {su} :16 14.4 {su} :16 14.5 {su} :4 r |\n:16 12.5 {sd h} :16 15.5 :16 16.4 {sd} :16 14.3 {sd} :16 13.2 {sd} :16 14.1 {sd} :16 17.1 {su h} :16 14.1 :16 13.2 {su} :16 14.3 {su} :16 16.4 {su} :16 15.5 {sd} :4 r |\n:16 14.5 {su h} :16 17.5 :16 17.4 {sd} :16 16.3 {sd} :16 15.2 {sd} :16 15.1 {sd} :16 19.1 {su h} :16 15.1 :16 15.2 {su} :16 16.3 {su} :16 17.4 {su} :16 17.5 {sd} :4 r |\n:1 14.5 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex165",
+       "title": "Seu andamento no Ex. 165",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m6-4",
+     "title": "Estudos musicais",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para finalizar, os arpejos de 5 cordas aplicados em estudos mais musicais, com sonoridades que remetem ao estilo Neoclássico. Depois de estudar tudo isso, procure também criar os seus próprios estudos: é uma forma divertida de desenvolver ao mesmo tempo a técnica e a criatividade, e você ainda pode acabar tendo boas ideias para as suas composições."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 166 – Estudo musical na tonalidade de Lá menor (Am)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 12.5 {tu 6 sd h} :16 15.5 {tu 6} :16 14.4 {tu 6 sd} :16 14.3 {tu 6 sd} :16 13.2 {tu 6 sd} :16 12.1 {tu 6 su} :16 17.1 {tu 6 sd h} :16 12.1 {tu 6} :16 13.2 {tu 6 su} :16 14.3 {tu 6 su} :16 14.4 {tu 6 su} :16 15.5 {tu 6 su} :16 8.5 {tu 6 sd h} :16 12.5 {tu 6} :16 10.4 {tu 6 sd} :16 10.3 {tu 6 sd} :16 10.2 {tu 6 sd} :16 8.1 {tu 6 su} :16 13.1 {tu 6 sd h} :16 8.1 {tu 6} :16 10.2 {tu 6 su} :16 10.3 {tu 6 su} :16 10.4 {tu 6 su} :16 12.5 {tu 6 su} |\n:1 5.6 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex166",
+       "title": "Seu andamento no Ex. 166",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 167 – Estudo musical na tonalidade de Ré Maior (D)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 9.5 {tu 3 sd} :8 7.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 7.2 {tu 3 sd} :8 5.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 10.1 {tu 3 sd} :8 5.1 {tu 3 su} :8 7.2 {tu 3 su} :8 7.3 {tu 3 su} :8 7.4 {tu 3 su} :8 9.5 {tu 3 sd} |\n:8 7.5 {tu 3 sd} :8 7.4 {tu 3 sd} :8 6.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 5.1 {tu 3 sd} :8 9.1 {tu 3 su} :8 9.1 {tu 3 sd} :8 5.1 {tu 3 su} :8 5.2 {tu 3 su} :8 6.3 {tu 3 su} :8 7.4 {tu 3 su} :8 7.5 {tu 3 sd} |\n:8 9.5 {tu 3 sd} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 7.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 10.1 {tu 3 su} :8 10.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 7.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 9.5 {tu 3 su} |\n:8 10.5 {tu 3 sd} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 10.1 {tu 3 su} :8 10.1 {tu 3 sd} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 su} |\n:8 12.5 {tu 3 sd} :8 12.4 {tu 3 sd} :8 11.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 14.1 {tu 3 su} :8 14.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 10.2 {tu 3 su} :8 11.3 {tu 3 su} :8 12.4 {tu 3 su} :8 12.5 {tu 3 su} |\n:8 12.5 {tu 3 sd} :8 11.4 {tu 3 sd} :8 9.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 su} :8 12.1 {tu 3 su} :8 12.1 {tu 3 sd} :8 9.1 {tu 3 su} :8 10.2 {tu 3 su} :8 9.3 {tu 3 su} :8 11.4 {tu 3 su} :8 12.5 {tu 3 su} |\n:8 14.5 {tu 3 sd} :8 12.4 {tu 3 sd} :8 11.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 14.1 {tu 3 su} :8 14.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 12.2 {tu 3 su} :8 11.3 {tu 3 su} :8 12.4 {tu 3 su} :8 14.5 {tu 3 su} |\n:8 14.5 {tu 3 sd} :8 12.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 12.2 {tu 3 sd} :8 10.1 {tu 3 su} :8 15.1 {tu 3 su} :8 15.1 {tu 3 sd} :8 10.1 {tu 3 su} :8 12.2 {tu 3 su} :8 12.3 {tu 3 su} :8 12.4 {tu 3 su} :8 14.5 {tu 3 su} |\n:8 17.5 {tu 3 sd} :8 16.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 17.1 {tu 3 su} :8 17.1 {tu 3 sd} :8 14.1 {tu 3 su} :8 15.2 {tu 3 su} :8 14.3 {tu 3 su} :8 16.4 {tu 3 su} :8 17.5 {tu 3 su} |\n:8 16.5 {tu 3 sd} :8 14.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 su} :8 17.1 {tu 3 su} :8 17.1 {tu 3 sd} :8 12.1 {tu 3 su} :8 14.2 {tu 3 su} :8 14.3 {tu 3 su} :8 14.4 {tu 3 su} :8 16.5 {tu 3 su} |\n:8 17.5 {tu 3 sd} :8 16.4 {tu 3 sd} :8 16.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 14.1 {tu 3 su} :8 19.1 {tu 3 su} :8 19.1 {tu 3 sd} :8 14.1 {tu 3 su} :8 15.2 {tu 3 su} :8 16.3 {tu 3 su} :8 16.4 {tu 3 su} :8 17.5 {tu 3 su} |\n:8 17.5 {tu 3 sd} :8 17.4 {tu 3 sd} :8 16.3 {tu 3 sd} :8 15.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 19.1 {tu 3 su} :8 19.1 {tu 3 sd} :8 15.1 {tu 3 su} :8 15.2 {tu 3 su} :8 16.3 {tu 3 su} :8 17.4 {tu 3 su} :8 17.5 {tu 3 su} |\n:1 17.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex167",
+       "title": "Seu andamento no Ex. 167",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 168 – Estudo musical na tonalidade de Fá# menor (F#m)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 3 4 :16 4.5 {sd h} :16 9.5 :16 7.4 {sd} :16 6.3 {sd} :16 7.2 {sd} :16 5.1 {sd} :16 9.1 {su h} :16 5.1 :16 7.2 {su} :16 6.3 {su} :16 7.4 {su} :16 9.5 {sd} |\n:16 5.5 {su h} :16 9.5 :16 7.4 {sd} :16 7.3 {sd} :16 7.2 {sd} :16 5.1 {sd} :16 10.1 {su h} :16 5.1 :16 7.2 {su} :16 7.3 {su} :16 7.4 {su} :16 9.5 {sd} |\n:16 7.5 {su h} :16 12.5 :16 11.4 {sd} :16 9.3 {sd} :16 10.2 {sd} :16 9.1 {su} :16 12.1 {sd h} :16 9.1 :16 10.2 {su} :16 9.3 {su} :16 11.4 {su} :16 12.5 {su} |\n:16 7.5 {sd h} :16 11.5 :16 9.4 {sd} :16 9.3 {sd} :16 9.2 {sd} :16 7.1 {su} :16 12.1 {sd h} :16 7.1 :16 9.2 {su} :16 9.3 {su} :16 9.4 {su} :16 11.5 {su} |\n:16 9.5 {sd h} :16 12.5 :16 11.4 {sd} :16 11.3 {sd} :16 10.2 {sd} :16 9.1 {su} :16 14.1 {sd h} :16 9.1 :16 10.2 {su} :16 11.3 {su} :16 11.4 {su} :16 12.5 {su} |\n:16 9.5 {sd h} :16 12.5 :16 12.4 {sd} :16 11.3 {sd} :16 10.2 {sd} :16 10.1 {su} :16 14.1 {sd h} :16 10.1 :16 10.2 {su} :16 11.3 {su} :16 12.4 {su} :16 12.5 {su} |\n:16 12.5 {sd h} :16 16.5 :16 14.4 {sd} :16 14.3 {sd} :16 14.2 {sd} :16 12.1 {su} :16 17.1 {sd h} :16 12.1 :16 14.2 {su} :16 14.3 {su} :16 14.4 {su} :16 16.5 {su} |\n:16 11.5 {sd h} :16 14.5 :16 14.4 {sd} :16 13.3 {sd} :16 12.2 {sd} :16 12.1 {su} :16 16.1 {sd h} :16 12.1 :16 12.2 {su} :16 13.3 {su} :16 14.4 {su} :16 14.5 {su} |\n:16 12.5 {sd h} :16 16.5 :16 16.4 {sd} :16 14.3 {sd} :16 14.2 {sd} :16 14.1 {su} :16 17.1 {sd h} :16 14.1 :16 14.2 {su} :16 14.3 {su} :16 16.4 {su} :16 16.5 {su} |\n:16 12.5 {sd h} :16 17.5 :16 16.4 {sd} :16 14.3 {sd} :16 15.2 {sd} :16 14.1 {su} :16 17.1 {sd h} :16 14.1 :16 15.2 {su} :16 14.3 {su} :16 16.4 {su} :16 17.5 {su} |\n:16 16.5 {sd h} :16 19.5 :16 19.4 {sd} :16 18.3 {sd} :16 17.2 {sd} :16 17.1 {su} :16 21.1 {sd h} :16 17.1 :16 17.2 {su} :16 18.3 {su} :16 19.4 {su} :16 19.5 {su} |\n:16 14.5 {sd h} :16 19.5 :16 18.4 {sd} :16 16.3 {sd} :16 17.2 {sd} :16 16.1 {su} :16 19.1 {sd h} :16 16.1 :16 17.2 {su} :16 16.3 {su} :16 18.4 {su} :16 19.5 {su} |\n:2 14.6 {sd d}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex168",
+       "title": "Seu andamento no Ex. 168",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m7",
+   "title": "7. ARPEJOS EM 6 CORDAS",
+   "topics": [
+    {
+     "id": "m7-1",
+     "title": "Mecânicas de execução",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Fechamos o conteúdo com os arpejos de 6 cordas, mais uma vez sobre a tríade de Sol Maior (G). Aqui o arpejo percorre toda a extensão das cordas, subindo e descendo."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 169 – Arpejo em 6 cordas (1)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 10.6 {tu 3 sd} :8 10.5 {tu 3 su} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 su} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex169",
+       "title": "Seu andamento no Ex. 169",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 170 – Arpejo em 6 cordas (2)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 2 4 :8 7.1 {tu 3 sd} :8 8.2 {tu 3 su} :8 7.3 {tu 3 sd} :8 9.4 {tu 3 su} :8 10.5 {tu 3 sd} :8 10.6 {tu 3 su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex170",
+       "title": "Seu andamento no Ex. 170",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 171 – Arpejo em 6 cordas (3)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.6 {tu 3 sd} :8 10.5 {tu 3 su} :8 9.4 {tu 3 sd} :8 7.3 {tu 3 su} :8 8.2 {tu 3 sd} :8 7.1 {tu 3 su} :8 7.1 {tu 3 su} :8 8.2 {tu 3 su} :8 7.3 {tu 3 su} :8 9.4 {tu 3 su} :8 10.5 {tu 3 su} :8 10.6 {tu 3 sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex171",
+       "title": "Seu andamento no Ex. 171",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 172 – Arpejo em 6 cordas (4)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 10.6 {sd} :8 10.5 {su} :8 9.4 {sd} :8 7.3 {su} :8 8.2 {sd} :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} :8 10.5 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex172",
+       "title": "Seu andamento no Ex. 172",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 173 – Arpejo em 6 cordas (5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.6 {sd} :8 10.5 {su} :8 9.4 {sd} :8 7.3 {su} :8 8.2 {sd} :8 7.1 {su} :4 10.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex173",
+       "title": "Seu andamento no Ex. 173",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 174 – Arpejo em 6 cordas (6)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.1 {sd} :8 7.1 {su} :8 8.2 {su} :8 7.3 {su} :8 9.4 {su} :8 10.5 {su} :4 10.6 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex174",
+       "title": "Seu andamento no Ex. 174",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 175 – Arpejo em 6 cordas (7)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 10.6 {sd} :8 10.5 {su} :8 9.4 {sd} :8 7.3 {su} :8 8.2 {sd} :8 7.1 {su} :8 10.1 {su} :8 10.1 {sd} :8 7.1 {su} :8 8.2 {sd} :8 7.3 {su} :8 9.4 {sd} :8 10.5 {su} :8 10.6 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex175",
+       "title": "Seu andamento no Ex. 175",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 176 – Arpejo em 6 cordas (8)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 7.6 {sd} :8 10.6 {su} :8 10.5 {sd} :8 9.4 {su} :8 7.3 {sd} :8 8.2 {su} :4 7.1 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex176",
+       "title": "Seu andamento no Ex. 176",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 177 – Arpejo em 6 cordas (9)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 7.1 {sd} :8 8.2 {su} :8 7.3 {sd} :8 9.4 {su} :8 10.5 {sd} :8 10.6 {su} :4 7.6 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex177",
+       "title": "Seu andamento no Ex. 177",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 178 – Arpejo em 6 cordas (10)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 7.6 {sd} :8 10.6 {su} :8 10.5 {sd} :8 9.4 {su} :8 7.3 {sd} :8 8.2 {su} :8 7.1 {sd} :8 7.1 {su} :8 8.2 {sd} :8 7.3 {su} :8 9.4 {sd} :8 10.5 {su} :8 10.6 {sd} :8 7.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex178",
+       "title": "Seu andamento no Ex. 178",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 179 – Arpejo em 6 cordas (11)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 7.6 {sd} :8 10.6 {su} :8 10.5 {sd} :8 9.4 {su} :8 7.3 {sd} :8 8.2 {su} :8 7.1 {sd} :8 10.1 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex179",
+       "title": "Seu andamento no Ex. 179",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 180 – Arpejo em 6 cordas (12)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 10.1 {sd} :8 7.1 {su} :8 8.2 {sd} :8 7.3 {su} :8 9.4 {sd} :8 10.5 {su} :8 10.6 {sd} :8 7.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex180",
+       "title": "Seu andamento no Ex. 180",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 181 – Arpejo em 6 cordas (13)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.6 {sd} :16 10.6 {su} :16 10.5 {sd} :16 9.4 {su} :16 7.3 {sd} :16 8.2 {su} :16 7.1 {sd} :16 10.1 {su} :16 10.1 {sd} :16 7.1 {su} :16 8.2 {sd} :16 7.3 {su} :16 9.4 {sd} :16 10.5 {su} :16 10.6 {sd} :16 7.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex181",
+       "title": "Seu andamento no Ex. 181",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 182 – Arpejo em 6 cordas (14)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.6 {sd} :16 10.6 {su} :16 10.5 {sd} :16 9.4 {su} :16 7.3 {sd} :16 8.2 {su} :16 7.1 {sd h} :16 10.1 :16 10.1 {sd h} :16 7.1 :16 8.2 {sd} :16 7.3 {su} :16 9.4 {sd} :16 10.5 {su} :16 10.6 {sd} :16 7.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex182",
+       "title": "Seu andamento no Ex. 182",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 183 – Arpejo em 6 cordas (15)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.6 {sd} :16 10.6 {su} :16 10.5 {sd} :16 9.4 {sd} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {su} :16 10.1 {sd h} :16 7.1 :16 8.2 {sd} :16 7.3 {su} :16 9.4 {sd} :16 10.5 {su} :16 10.6 {sd} :16 7.6 {su} :16 r"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex183",
+       "title": "Seu andamento no Ex. 183",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 184 – Arpejo em 6 cordas (16)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 7.6 {sd} :16 5.5 {su h} :16 10.5 :16 9.4 {sd} :16 7.3 {sd} :16 8.2 {sd} :16 7.1 {sd} :16 10.1 {su h} :16 7.1 :16 8.2 {su} :16 7.3 {sd} :16 9.4 {su} :16 10.5 {sd h} :16 5.5 :16 7.6 {sd} :16 r"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex184",
+       "title": "Seu andamento no Ex. 184",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 185 – Arpejo em 6 cordas (17)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 7.6 {sd} :8 10.6 {su} :8 10.5 {sd} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {sd} :8 10.1 {su h} :8 7.1 :8 8.2 {su} :8 7.3 {sd} :8 9.4 {su} :8 10.5 {sd} :8 10.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex185",
+       "title": "Seu andamento no Ex. 185",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 186 – Arpejo em 6 cordas (18)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 7.6 {sd} :8 5.5 {su h} :8 10.5 :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 10.1 {sd h} :8 7.1 :8 8.2 {sd} :8 7.3 {su} :8 9.4 {sd} :8 10.5 {su h} :8 5.5"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex186",
+       "title": "Seu andamento no Ex. 186",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m7-2",
+     "title": "Shapes dos arpejos",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Praticamos os três shapes de cada tipo de tríade nas 6 cordas, todos sobre a tônica Sol (G). Como no capítulo anterior, o estudo dos shapes tem duas opções: com duas notas na 6ª corda e com duas notas na 5ª corda."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 187 – Shapes (inversões) do arpejo de Sol Maior – G",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd} :8 7.6 {su} :8 5.5 {sd} :8 5.4 {sd} :8 4.3 {sd} :8 3.2 {sd} :8 3.1 {su} :8 7.1 {sd} |\n:8 3.1 {su} :8 3.2 {sd} :8 4.3 {su} :8 5.4 {sd} :8 5.5 {su} :8 7.6 {sd} :4 3.6 {su} |\n:8 7.6 {sd} :8 10.6 {su} :8 10.5 {sd} :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 10.1 {sd} |\n:8 7.1 {su} :8 8.2 {sd} :8 7.3 {su} :8 9.4 {sd} :8 10.5 {su} :8 10.6 {sd} :4 7.6 {su} |\n:8 10.6 {sd} :8 15.6 {su} :8 14.5 {sd} :8 12.4 {su} :8 12.3 {sd} :8 12.2 {su h} :8 15.2 :8 15.1 {sd} |\n:8 15.2 {su h} :8 12.2 :8 12.3 {su} :8 12.4 {sd} :8 14.5 {su} :8 15.6 {sd} :4 10.6 {su} |\n:8 15.6 {sd} :8 19.6 {su} :8 17.5 {sd} :8 17.4 {sd} :8 16.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 19.1 {sd} |\n:8 15.1 {su} :8 15.2 {sd} :8 16.3 {su} :8 17.4 {sd} :8 17.5 {su} :8 19.6 {sd} :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex187",
+       "title": "Seu andamento no Ex. 187",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 188 – Variação dos shapes de G com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd} :8 2.5 {su h} :8 5.5 :8 5.4 {sd} :8 4.3 {sd} :8 3.2 {sd} :8 3.1 {su} :8 7.1 {sd} |\n:8 3.1 {su} :8 3.2 {sd} :8 4.3 {su} :8 5.4 {sd} :8 5.5 {su h} :8 2.5 :4 3.6 {su} |\n:8 7.6 {sd} :8 5.5 {su h} :8 10.5 :8 9.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 10.1 {sd} |\n:8 7.1 {su} :8 8.2 {sd} :8 7.3 {su} :8 9.4 {sd} :8 10.5 {su h} :8 5.5 :4 7.6 {su} |\n:8 10.6 {sd} :8 10.5 {su h} :8 14.5 :8 12.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 10.1 {su} :8 15.1 {sd} |\n:8 10.1 {su} :8 12.2 {sd} :8 12.3 {su} :8 12.4 {sd} :8 14.5 {su h} :8 10.5 :4 10.6 {su} |\n:8 15.6 {sd} :8 14.5 {su h} :8 17.5 :8 17.4 {sd} :8 16.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 19.1 {sd} |\n:8 15.1 {su} :8 15.2 {sd} :8 16.3 {su} :8 17.4 {sd} :8 17.5 {su h} :8 14.5 :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex188",
+       "title": "Seu andamento no Ex. 188",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 189 – Shapes (inversões) do arpejo de Sol menor – Gm",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd} :8 6.6 {su} :8 5.5 {sd} :8 5.4 {sd} :8 3.3 {sd} :8 3.2 {sd} :8 3.1 {sd} :8 6.1 {su} |\n:8 3.1 {sd} :8 3.2 {su} :8 3.3 {sd} :8 5.4 {su} :8 5.5 {sd} :8 6.6 {su} :4 3.6 {sd} |\n:8 6.6 {su} :8 10.6 {sd} :8 10.5 {sd} :8 8.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 6.1 {sd} :8 10.1 {su} |\n:8 6.1 {sd} :8 8.2 {su} :8 7.3 {sd} :8 8.4 {su} :8 10.5 {sd} :8 10.6 {su} :4 6.6 {sd} |\n:8 10.6 {su} :8 15.6 {sd} :8 13.5 {su} :8 12.4 {sd} :8 12.3 {su} :8 11.2 {sd h} :8 15.2 :8 15.1 {sd} |\n:8 15.2 {su h} :8 11.2 :8 12.3 {su} :8 12.4 {sd} :8 13.5 {su} :8 15.6 {sd} :4 10.6 {su} |\n:8 15.6 {sd} :8 18.6 {su} :8 17.5 {sd} :8 17.4 {sd} :8 15.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 18.1 {sd} |\n:8 15.1 {su} :8 15.2 {sd} :8 15.3 {su} :8 17.4 {sd} :8 17.5 {su} :8 18.6 {sd} :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex189",
+       "title": "Seu andamento no Ex. 189",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 190 – Variação dos shapes de Gm com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd h} :8 5.5 :8 5.4 {sd} :8 3.3 {sd} :8 3.2 {sd} :8 3.1 {sd} :4 6.1 {su} |\n:8 3.1 {sd} :8 3.2 {su} :8 3.3 {sd} :8 5.4 {su} :8 5.5 {sd h} :8 1.5 :4 3.6 {sd} |\n:8 6.6 {su} :8 5.5 {sd h} :8 10.5 :8 8.4 {sd} :8 7.3 {sd} :8 8.2 {sd} :8 6.1 {sd} :8 10.1 {su} |\n:8 6.1 {sd} :8 8.2 {su} :8 7.3 {sd} :8 8.4 {su} :8 10.5 {sd h} :8 5.5 :4 6.6 {sd} |\n:8 10.6 {su} :8 10.5 {sd h} :8 13.5 :8 12.4 {sd} :8 12.3 {sd} :8 11.2 {sd} :8 10.1 {su} :8 15.1 {sd} |\n:8 10.1 {su} :8 11.2 {sd} :8 12.3 {su} :8 12.4 {sd} :8 13.5 {su h} :8 10.5 :4 10.6 {su} |\n:8 15.6 {sd} :8 13.5 {su h} :8 17.5 :8 17.4 {sd} :8 15.3 {sd} :8 15.2 {sd} :8 15.1 {su} :8 18.1 {sd} |\n:8 15.1 {su} :8 15.2 {sd} :8 15.3 {su} :8 17.4 {sd} :8 17.5 {su h} :8 13.5 :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex190",
+       "title": "Seu andamento no Ex. 190",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 191 – Shapes (inversões) do arpejo de Sol diminuto – Gm(b5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd} :8 6.6 {su} :8 4.5 {sd} :8 5.4 {sd} :8 3.3 {sd} :8 2.2 {sd} :8 3.1 {sd} :8 6.1 {su} |\n:8 3.1 {sd} :8 2.2 {su} :8 3.3 {sd} :8 5.4 {su} :8 4.5 {sd} :8 6.6 {su} :4 3.6 {sd} |\n:8 6.6 {su} :8 9.6 {sd} :8 10.5 {sd} :8 8.4 {sd} :8 6.3 {sd} :8 8.2 {sd} :8 6.1 {sd} :8 9.1 {su} |\n:8 6.1 {sd} :8 8.2 {su} :8 6.3 {sd} :8 8.4 {su} :8 10.5 {sd} :8 9.6 {su} :4 6.6 {sd} |\n:8 9.6 {su} :8 15.6 {sd} :8 13.5 {su} :8 11.4 {sd} :8 12.3 {su} :8 11.2 {sd h} :8 14.2 :8 15.1 {sd} |\n:8 14.2 {su h} :8 11.2 :8 12.3 {su} :8 11.4 {sd} :8 13.5 {su} :8 15.6 {sd} :4 9.6 {su} |\n:8 15.6 {sd} :8 18.6 {su} :8 16.5 {sd} :8 17.4 {sd} :8 15.3 {sd} :8 14.2 {sd} :8 15.1 {su} :8 18.1 {sd} |\n:8 15.1 {su} :8 14.2 {sd} :8 15.3 {su} :8 17.4 {sd} :8 16.5 {su} :8 18.6 {sd} :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex191",
+       "title": "Seu andamento no Ex. 191",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 192 – Variação dos shapes de Gm(b5) com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd h} :8 4.5 :8 5.4 {sd} :8 3.3 {sd} :8 2.2 {sd} :8 3.1 {sd} :4 6.1 {su} |\n:8 3.1 {sd} :8 2.2 {su} :8 3.3 {sd} :8 5.4 {su} :8 4.5 {sd h} :8 1.5 :4 3.6 {sd} |\n:8 6.6 {su} :8 4.5 {sd h} :8 10.5 :8 8.4 {sd} :8 6.3 {sd} :8 8.2 {sd} :8 6.1 {sd} :8 9.1 {su} |\n:8 6.1 {sd} :8 8.2 {su} :8 6.3 {sd} :8 8.4 {su} :8 10.5 {sd h} :8 4.5 :4 6.6 {sd} |\n:8 9.6 {su} :8 10.5 {sd h} :8 13.5 :8 11.4 {sd} :8 12.3 {sd} :8 11.2 {sd} :8 9.1 {su} :8 15.1 {sd} |\n:8 9.1 {su} :8 11.2 {sd} :8 12.3 {su} :8 11.4 {sd} :8 13.5 {su h} :8 10.5 :4 9.6 {su} |\n:8 15.6 {sd} :8 13.5 {su h} :8 16.5 :8 17.4 {sd} :8 15.3 {sd} :8 14.2 {sd} :8 15.1 {su} :8 18.1 {sd} |\n:8 15.1 {su} :8 14.2 {sd} :8 15.3 {su} :8 17.4 {sd} :8 16.5 {su h} :8 13.5 :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex192",
+       "title": "Seu andamento no Ex. 192",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 193 – Shapes (inversões) do arpejo de Sol Aumentado – G(#5)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd} :8 7.6 {su} :8 6.5 {sd} :8 5.4 {sd} :8 4.3 {sd} :8 4.2 {sd} :8 3.1 {su} :8 7.1 {sd} |\n:8 3.1 {su} :8 4.2 {sd} :8 4.3 {su} :8 5.4 {sd} :8 6.5 {su} :8 7.6 {sd} :4 3.6 {su} |\n:8 7.6 {sd} :8 11.6 {su} :8 10.5 {sd} :8 9.4 {sd} :8 8.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 11.1 {sd} |\n:8 7.1 {su} :8 8.2 {sd} :8 8.3 {su} :8 9.4 {sd} :8 10.5 {su} :8 11.6 {sd} :4 7.6 {su} |\n:8 11.6 {sd} :8 15.6 {su} :8 14.5 {sd} :8 13.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 11.1 {su} :8 15.1 {sd} |\n:8 11.1 {su} :8 12.2 {sd} :8 12.3 {su} :8 13.4 {sd} :8 14.5 {su} :8 15.6 {sd} :4 11.6 {su} |\n:8 15.6 {sd} :8 19.6 {su} :8 18.5 {sd} :8 17.4 {sd} :8 16.3 {sd} :8 16.2 {sd} :8 15.1 {su} :8 19.1 {sd} |\n:8 15.1 {su} :8 16.2 {sd} :8 16.3 {su} :8 17.4 {sd} :8 18.5 {su} :8 19.6 {sd} :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex193",
+       "title": "Seu andamento no Ex. 193",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 194 – Variação dos shapes de G(#5) com duas notas na 5ª corda",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:8 3.6 {sd} :8 2.5 {su h} :8 6.5 :8 5.4 {sd} :8 4.3 {sd} :8 4.2 {sd} :8 3.1 {su} :8 7.1 {sd} |\n:8 3.1 {su} :8 4.2 {sd} :8 4.3 {su} :8 5.4 {sd} :8 6.5 {su h} :8 2.5 :4 3.6 {su} |\n:8 7.6 {sd} :8 6.5 {su h} :8 10.5 :8 9.4 {sd} :8 8.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 11.1 {sd} |\n:8 7.1 {su} :8 8.2 {sd} :8 8.3 {su} :8 9.4 {sd} :8 10.5 {su h} :8 6.5 :4 7.6 {su} |\n:8 11.6 {sd} :8 10.5 {su h} :8 14.5 :8 13.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 11.1 {su} :8 15.1 {sd} |\n:8 11.1 {su} :8 12.2 {sd} :8 12.3 {su} :8 13.4 {sd} :8 14.5 {su h} :8 10.5 :4 11.6 {su} |\n:8 15.6 {sd} :8 14.5 {su h} :8 18.5 :8 17.4 {sd} :8 16.3 {sd} :8 16.2 {sd} :8 15.1 {su} :8 19.1 {sd} |\n:8 15.1 {su} :8 16.2 {sd} :8 16.3 {su} :8 17.4 {sd} :8 18.5 {su h} :8 14.5 :4 15.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex194",
+       "title": "Seu andamento no Ex. 194",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m7-3",
+     "title": "Arpejos no Campo Harmônico Maior",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Sequências de arpejos em 6 cordas dentro do Campo Harmônico Maior, com um shape, uma tonalidade e uma mecânica diferente em cada exercício."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 195 – Arpejos do campo harmônico de Mi Maior (E) com o Shape 1",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 4.6 {sd} :16 7.6 {su} :16 7.5 {sd} :16 6.4 {su} :16 4.3 {sd} :16 5.2 {su} :16 4.1 {sd} :16 7.1 {su} :16 7.1 {sd} :16 4.1 {su} :16 5.2 {sd} :16 4.3 {su} :16 6.4 {sd} :16 7.5 {su} :16 7.6 {sd} :16 4.6 {su} |\n:16 5.6 {sd} :16 9.6 {su} :16 9.5 {sd} :16 7.4 {su} :16 6.3 {sd} :16 7.2 {su} :16 5.1 {sd} :16 9.1 {su} :16 9.1 {sd} :16 5.1 {su} :16 7.2 {sd} :16 6.3 {su} :16 7.4 {sd} :16 9.5 {su} :16 9.6 {sd} :16 5.6 {su} |\n:16 7.6 {sd} :16 11.6 {su} :16 11.5 {sd} :16 9.4 {su} :16 8.3 {sd} :16 9.2 {su} :16 7.1 {sd} :16 11.1 {su} :16 11.1 {sd} :16 7.1 {su} :16 9.2 {sd} :16 8.3 {su} :16 9.4 {sd} :16 11.5 {su} :16 11.6 {sd} :16 7.6 {su} |\n:16 9.6 {sd} :16 12.6 {su} :16 12.5 {sd} :16 11.4 {su} :16 9.3 {sd} :16 10.2 {su} :16 9.1 {sd} :16 12.1 {su} :16 12.1 {sd} :16 9.1 {su} :16 10.2 {sd} :16 9.3 {su} :16 11.4 {sd} :16 12.5 {su} :16 12.6 {sd} :16 9.6 {su} |\n:16 11.6 {sd} :16 14.6 {su} :16 14.5 {sd} :16 13.4 {su} :16 11.3 {sd} :16 12.2 {su} :16 11.1 {sd} :16 14.1 {su} :16 14.1 {sd} :16 11.1 {su} :16 12.2 {sd} :16 11.3 {su} :16 13.4 {sd} :16 14.5 {su} :16 14.6 {sd} :16 11.6 {su} |\n:16 12.6 {sd} :16 16.6 {su} :16 16.5 {sd} :16 14.4 {su} :16 13.3 {sd} :16 14.2 {su} :16 12.1 {sd} :16 16.1 {su} :16 16.1 {sd} :16 12.1 {su} :16 14.2 {sd} :16 13.3 {su} :16 14.4 {sd} :16 16.5 {su} :16 16.6 {sd} :16 12.6 {su} |\n:16 14.6 {sd} :16 17.6 {su} :16 18.5 {sd} :16 16.4 {su} :16 14.3 {sd} :16 16.2 {su} :16 14.1 {sd} :16 17.1 {su} :16 17.1 {sd} :16 14.1 {su} :16 16.2 {sd} :16 14.3 {su} :16 16.4 {sd} :16 18.5 {su} :16 17.6 {sd} :16 14.6 {su} |\n:16 16.6 {sd} :16 19.6 {su} :16 19.5 {sd} :16 18.4 {su} :16 16.3 {sd} :16 17.2 {su} :16 16.1 {sd} :16 19.1 {su} :16 19.1 {sd} :16 16.1 {su} :16 17.2 {sd} :16 16.3 {su} :16 18.4 {sd} :16 19.5 {su} :16 19.6 {sd} :16 16.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex195",
+       "title": "Seu andamento no Ex. 195",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 196 – Arpejos do campo harmônico de Ré Maior (D) com o Shape 2",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 7 4 :8 5.6 {sd} :8 5.5 {su h} :8 9.5 :8 7.4 {sd} :8 7.3 {sd} :8 7.2 {sd} :8 5.1 {su} :8 10.1 {sd h} :8 5.1 :8 7.2 {sd} :8 7.3 {su} :8 7.4 {sd} :8 9.5 {su h} :8 5.5 |\n:8 7.6 {su} :8 7.5 {sd h} :8 10.5 :8 9.4 {sd} :8 9.3 {sd} :8 8.2 {sd} :8 7.1 {su} :8 12.1 {sd h} :8 7.1 :8 8.2 {sd} :8 9.3 {su} :8 9.4 {sd} :8 10.5 {su h} :8 7.5 |\n:8 9.6 {su} :8 9.5 {sd h} :8 12.5 :8 11.4 {sd} :8 11.3 {sd} :8 10.2 {sd} :8 9.1 {sd} :8 14.1 {su h} :8 9.1 :8 10.2 {su} :8 11.3 {sd} :8 11.4 {su} :8 12.5 {sd h} :8 9.5 |\n:8 10.6 {sd} :8 10.5 {su h} :8 14.5 :8 12.4 {sd} :8 12.3 {sd} :8 12.2 {sd} :8 10.1 {sd} :8 15.1 {su h} :8 10.1 :8 12.2 {su} :8 12.3 {sd} :8 12.4 {su} :8 14.5 {sd h} :8 10.5 |\n:8 12.6 {sd} :8 12.5 {su h} :8 16.5 :8 14.4 {sd} :8 14.3 {sd} :8 14.2 {sd} :8 12.1 {sd} :8 17.1 {su h} :8 12.1 :8 14.2 {su} :8 14.3 {sd} :8 14.4 {su} :8 16.5 {sd h} :8 12.5 |\n:8 14.6 {sd} :8 14.5 {su h} :8 17.5 :8 16.4 {sd} :8 16.3 {sd} :8 15.2 {sd} :8 14.1 {sd} :8 19.1 {su h} :8 14.1 :8 15.2 {su} :8 16.3 {sd} :8 16.4 {su} :8 17.5 {sd h} :8 14.5 |\n:8 15.6 {sd} :8 16.5 {su h} :8 19.5 :8 17.4 {sd} :8 18.3 {sd} :8 17.2 {sd} :8 15.1 {sd} :8 21.1 {su h} :8 15.1 :8 17.2 {su} :8 18.3 {sd} :8 17.4 {su} :8 19.5 {sd h} :8 16.5 |\n:8 17.6 {sd} :8 17.5 {su h} :8 21.5 :8 19.4 {sd} :8 19.3 {sd} :8 19.2 {sd} :8 17.1 {sd} :8 22.1 {su h} :8 17.1 :8 19.2 {su} :8 19.3 {sd} :8 19.4 {su} :8 21.5 {sd h} :8 17.5"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex196",
+       "title": "Seu andamento no Ex. 196",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 197 – Arpejos do campo harmônico de Sol Maior (G) com o Shape 3",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 3.6 {sd} :16 2.5 {su h} :16 5.5 :16 5.4 {sd} :16 4.3 {sd} :16 3.2 {sd} :16 3.1 {sd} :16 7.1 {su h} :16 3.1 :16 3.2 {su} :16 4.3 {sd} :16 5.4 {su} :16 5.5 {sd h} :16 2.5 :16 3.6 {sd} :16 r |\n:16 5.6 {su} :16 3.5 {sd h} :16 7.5 :16 7.4 {sd} :16 5.3 {sd} :16 5.2 {sd} :16 5.1 {sd} :16 8.1 {su h} :16 5.1 :16 5.2 {su} :16 5.3 {sd} :16 7.4 {su} :16 7.5 {sd h} :16 3.5 :16 5.6 {sd} :16 r |\n:16 7.6 {su} :16 5.5 {sd h} :16 9.5 :16 9.4 {sd} :16 7.3 {sd} :16 7.2 {sd} :16 7.1 {su} :16 10.1 {sd h} :16 7.1 :16 7.2 {sd} :16 7.3 {su} :16 9.4 {sd} :16 9.5 {su h} :16 5.5 :16 7.6 {su} :16 r |\n:16 8.6 {sd} :16 7.5 {su h} :16 10.5 :16 10.4 {sd} :16 9.3 {sd} :16 8.2 {sd} :16 8.1 {su} :16 12.1 {sd h} :16 8.1 :16 8.2 {sd} :16 9.3 {su} :16 10.4 {sd} :16 10.5 {su h} :16 7.5 :16 8.6 {su} :16 r |\n:16 10.6 {sd} :16 9.5 {su h} :16 12.5 :16 12.4 {sd} :16 11.3 {sd} :16 10.2 {sd} :16 10.1 {su} :16 14.1 {sd h} :16 10.1 :16 10.2 {sd} :16 11.3 {su} :16 12.4 {sd} :16 12.5 {su h} :16 9.5 :16 10.6 {su} :16 r |\n:16 12.6 {sd} :16 10.5 {su h} :16 14.5 :16 14.4 {sd} :16 12.3 {sd} :16 12.2 {sd} :16 12.1 {su} :16 15.1 {sd h} :16 12.1 :16 12.2 {sd} :16 12.3 {su} :16 14.4 {sd} :16 14.5 {su h} :16 10.5 :16 12.6 {su} :16 r |\n:16 14.6 {sd} :16 12.5 {su h} :16 15.5 :16 16.4 {sd} :16 14.3 {sd} :16 13.2 {sd} :16 14.1 {su} :16 17.1 {sd h} :16 14.1 :16 13.2 {sd} :16 14.3 {su} :16 16.4 {sd} :16 15.5 {su h} :16 12.5 :16 14.6 {su} :16 r |\n:16 15.6 {sd} :16 14.5 {su h} :16 17.5 :16 17.4 {sd} :16 16.3 {sd} :16 15.2 {sd} :16 15.1 {su} :16 19.1 {sd h} :16 15.1 :16 15.2 {sd} :16 16.3 {su} :16 17.4 {sd} :16 17.5 {su h} :16 14.5 :16 15.6 {su} :16 r"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex197",
+       "title": "Seu andamento no Ex. 197",
+       "start": 50
+      }
+     ]
+    },
+    {
+     "id": "m7-4",
+     "title": "Estudos musicais",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para finalizar, estudos musicais com os arpejos de 6 cordas. Depois de estudar tudo isso, procure também criar os seus próprios estudos: é uma forma divertida de desenvolver ao mesmo tempo a técnica e a criatividade, e você ainda pode acabar tendo boas ideias para as suas composições."
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 198 – Estudo musical na tonalidade de Mi Maior (E)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 12.6 {sd} :16 11.5 {su h} :16 14.5 :16 14.4 {sd} :16 13.3 {sd} :16 12.2 {sd} :16 12.1 {sd} :16 16.1 {su h} :16 12.1 :16 12.2 {su} :16 13.3 {sd} :16 14.4 {su} :16 14.5 {sd h} :16 11.5 :16 12.6 {sd} :16 r |\n:16 11.6 {su} :16 9.5 {sd h} :16 14.5 :16 13.4 {sd} :16 11.3 {sd} :16 12.2 {sd} :16 11.1 {sd} :16 14.1 {su h} :16 11.1 :16 12.2 {su} :16 11.3 {sd} :16 13.4 {su} :16 14.5 {sd h} :16 9.5 :16 11.6 {sd} :16 r |\n:16 7.6 {su} :16 11.6 {sd} :16 11.5 {sd} :16 9.4 {sd} :16 8.3 {sd} :16 9.2 {sd} :16 7.1 {sd} :16 11.1 {su h} :16 7.1 :16 9.2 {su} :16 8.3 {sd} :16 9.4 {su} :16 11.5 {sd} :16 11.6 {su} :16 7.6 {sd} :16 r |\n:16 4.6 {su} :16 7.6 {sd} :16 7.5 {sd} :16 6.4 {sd} :16 4.3 {sd} :16 5.2 {sd} :16 4.1 {sd} :16 7.1 {su h} :16 4.1 :16 5.2 {su} :16 4.3 {sd} :16 6.4 {su} :16 7.5 {sd} :16 7.6 {su} :16 4.6 {sd} :16 r |\n:16 7.6 {su} :16 6.5 {sd h} :16 9.5 :16 9.4 {sd} :16 8.3 {sd} :16 7.2 {sd} :16 7.1 {sd} :16 11.1 {su h} :16 7.1 :16 7.2 {su} :16 8.3 {sd} :16 9.4 {su} :16 9.5 {sd h} :16 6.5 :16 7.6 {sd} :16 r |\n:1 12.6 {su}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex198",
+       "title": "Seu andamento no Ex. 198",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 199 – Estudo musical na tonalidade de Mi menor (Em) – Dórico",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n:16 12.6 {sd} :16 10.5 {su h} :16 14.5 :16 14.4 {sd} :16 12.3 {sd} :16 12.2 {sd} :16 12.1 {su} :16 15.1 {su sl} :16 19.1 {sd h} :16 15.1 :16 17.2 {sd} :16 16.3 {su} :16 17.4 {sd} :16 19.5 {su h} :16 14.5 :16 15.6 {su} |\n:16 17.6 {sd} :16 16.5 {su h} :16 19.5 :16 19.4 {sd} :16 18.3 {sd} :16 17.2 {sd} :16 17.1 {su} :16 21.1 {su sl} :16 17.1 {sd h} :16 12.1 :16 14.2 {sd} :16 14.3 {su} :16 14.4 {sd} :16 16.5 {su h} :16 12.5 :16 12.6 {su} |\n:16 15.6 {sd} :16 14.5 {su h} :16 17.5 :16 17.4 {sd} :16 16.3 {sd} :16 15.2 {sd} :16 15.1 {su} :16 19.1 {su sl} :16 15.1 {sd h} :16 10.1 :16 12.2 {sd} :16 12.3 {su} :16 12.4 {sd} :16 14.5 {su h} :16 10.5 :16 10.6 {su} |\n:16 12.6 {sd} :16 12.5 {su h} :16 16.5 :16 14.4 {sd} :16 14.3 {sd} :16 14.2 {sd} :16 12.1 {su} :16 17.1 {su sl} :16 12.1 {sd h} :16 9.1 :16 10.2 {sd} :16 9.3 {su} :16 11.4 {sd} :16 12.5 {su h} :16 7.5 :16 9.6 {su} |\n:16 10.6 {sd} :16 10.5 {su h} :16 14.5 :16 12.4 {sd} :16 12.3 {sd} :16 12.2 {sd} :16 10.1 {su} :16 15.1 {su sl} :16 10.1 {sd h} :16 7.1 :16 8.2 {sd} :16 7.3 {su} :16 9.4 {sd} :16 10.5 {su h} :16 5.5 :16 7.6 {su} |\n:1 12.6 {sd}"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex199",
+       "title": "Seu andamento no Ex. 199",
+       "start": 50
+      },
+      {
+       "type": "exercise",
+       "title": "Ex. 200 – Estudo musical na tonalidade de Ré menor (Dm)",
+       "tempo": 50,
+       "tex": "\\tempo 50\n\\instrument 27\n\\tuning e4 b3 g3 d3 a2 e2\n.\n\\ts 5 4 :8 17.6 {tu 3 sd} :8 17.5 {tu 3 su h} :8 20.5 {tu 3} :8 19.4 {tu 3 sd} :8 19.3 {tu 3 sd} :8 18.2 {tu 3 sd} :8 17.1 {tu 3 su} :8 22.1 {tu 3 sd h} :8 17.1 {tu 3} :8 18.2 {tu 3 sd} :8 19.3 {tu 3 su} :8 19.4 {tu 3 sd} :8 20.5 {tu 3 su h} :8 17.5 {tu 3} :8 17.6 {tu 3 su} |\n:8 15.6 {tu 3 sd} :8 15.5 {tu 3 su h} :8 19.5 {tu 3} :8 17.4 {tu 3 sd} :8 17.3 {tu 3 sd} :8 17.2 {tu 3 sd} :8 15.1 {tu 3 su} :8 20.1 {tu 3 sd h} :8 15.1 {tu 3} :8 17.2 {tu 3 sd} :8 17.3 {tu 3 su} :8 17.4 {tu 3 sd} :8 19.5 {tu 3 su h} :8 15.5 {tu 3} :8 15.6 {tu 3 su} |\n:8 12.6 {tu 3 sd} :8 12.5 {tu 3 su h} :8 16.5 {tu 3} :8 14.4 {tu 3 sd} :8 14.3 {tu 3 sd} :8 14.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 17.1 {tu 3 su h} :8 12.1 {tu 3} :8 14.2 {tu 3 su} :8 14.3 {tu 3 sd} :8 14.4 {tu 3 su} :8 16.5 {tu 3 sd h} :8 12.5 {tu 3} :8 12.6 {tu 3 sd} |\n:8 12.6 {tu 3 su} :8 10.5 {tu 3 sd h} :8 15.5 {tu 3} :8 14.4 {tu 3 sd} :8 12.3 {tu 3 sd} :8 13.2 {tu 3 sd} :8 12.1 {tu 3 sd} :8 15.1 {tu 3 su h} :8 12.1 {tu 3} :8 13.2 {tu 3 su} :8 12.3 {tu 3 sd} :8 14.4 {tu 3 su} :8 15.5 {tu 3 sd h} :8 10.5 {tu 3} :8 12.6 {tu 3 sd} |\n:8 9.6 {tu 3 su} :8 7.5 {tu 3 sd h} :8 12.5 {tu 3} :8 11.4 {tu 3 sd} :8 9.3 {tu 3 sd} :8 10.2 {tu 3 sd} :8 9.1 {tu 3 sd} :8 12.1 {tu 3 su h} :8 9.1 {tu 3} :8 10.2 {tu 3 su} :8 9.3 {tu 3 sd} :8 11.4 {tu 3 su} :8 12.5 {tu 3 sd h} :8 7.5 {tu 3} :8 9.6 {tu 3 sd} |\n:8 8.6 {tu 3 su} :8 7.5 {tu 3 sd h} :8 10.5 {tu 3} :8 10.4 {tu 3 sd} :8 9.3 {tu 3 sd} :8 8.2 {tu 3 sd} :8 8.1 {tu 3 sd} :8 12.1 {tu 3 su h} :8 8.1 {tu 3} :8 8.2 {tu 3 su} :8 9.3 {tu 3 sd} :8 10.4 {tu 3 su} :8 10.5 {tu 3 sd h} :8 7.5 {tu 3} :8 8.6 {tu 3 sd} |\n:8 5.6 {tu 3 su} :8 4.5 {tu 3 sd h} :8 7.5 {tu 3} :8 7.4 {tu 3 sd} :8 6.3 {tu 3 sd} :8 5.2 {tu 3 sd} :8 5.1 {tu 3 sd} :8 9.1 {tu 3 su h} :8 5.1 {tu 3} :8 5.2 {tu 3 su} :8 6.3 {tu 3 sd} :8 7.4 {tu 3 su} :8 7.5 {tu 3 sd h} :8 4.5 {tu 3} :8 5.6 {tu 3 sd} |\n:1 10.6 {su} :4 r"
+      },
+      {
+       "type": "bpmlog",
+       "id": "ex200",
+       "title": "Seu andamento no Ex. 200",
+       "start": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m8",
+   "title": "8. APRECIAÇÃO MUSICAL",
+   "topics": [
+    {
+     "id": "m8-1",
+     "title": "Apreciação musical",
+     "blocks": [
+      {
+       "type": "p",
+       "html": "Para uma boa formação musical, além do estudo da técnica, da teoria, do repertório e da composição, é essencial a <b>apreciação musical</b>, que é simplesmente ouvir boa música. Mas ela rende mais quando é direcionada a um objetivo."
+      },
+      {
+       "type": "p",
+       "html": "Aqui o objetivo é enriquecer as suas referências auditivas com bons exemplos de aplicação de arpejos com Sweep Picking. Escute a obra destes guitarristas, procure reconhecer os arpejos que você estudou e perceba como cada um usa a técnica musicalmente:"
+      },
+      {
+       "type": "ul",
+       "items": [
+        "Yngwie J. Malmsteen",
+        "Vinnie Moore",
+        "Frank Gambale",
+        "Andy Timmons",
+        "Tony MacAlpine",
+        "Marty Friedman",
+        "Jason Becker",
+        "Greg Howe",
+        "Michael Angelo Batio",
+        "Michael Romeo",
+        "Luca Turilli",
+        "Alexi Laiho",
+        "Jeff Loomis",
+        "Synyster Gates",
+        "Kiko Loureiro",
+        "Steve Vai",
+        "Kirk Hammett",
+        "John Petrucci",
+        "Guthrie Govan"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

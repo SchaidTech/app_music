@@ -14,6 +14,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="tema.css">
+<script src="capas.js"></script>
 <script src="diag.js"></script>
 <script src="fretboard.js"></script>
 <script src="braco.js"></script>
@@ -92,7 +93,7 @@
   function esc(s){ return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
 
   // ---------- telas ----------
-  function coverSVG(c){
+  function coverSVG(c){ return capaSVG(c);
     const v = c.cover || {}, a = v.accent || '#ff9437', id = 'cv' + Math.random().toString(36).slice(2, 6);
     const X = (i, y) => (20 + i * 52) + (400 - y) / 230 * ((150 + (i - 2.5) * 14) - (20 + i * 52));
     let h = `<svg viewBox="0 0 300 400" class="cover" role="img" aria-label="${esc(c.title)}"><defs><linearGradient id="${id}b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1d23"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient><filter id="${id}g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="6"/></filter></defs><rect width="300" height="400" fill="url(#${id}b)"/>`;
@@ -120,6 +121,27 @@
       h += `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="#55555e" stroke-width="2" opacity=".7"/>`;
       pts.forEach(([x, y], i) => { const t = i === 0 || i === 7; h += t ? `<circle cx="${x}" cy="${y}" r="17" fill="${a}" opacity=".75" filter="url(#${id}g)"/><circle cx="${x}" cy="${y}" r="12" fill="${a}"/>` : `<circle cx="${x}" cy="${y}" r="9" fill="#cfc8b8" opacity=".9"/>`; });
       [[1, 'T'], [2, 'T'], [3, 'ST'], [4, 'T'], [5, 'T'], [6, 'T'], [7, 'ST']].forEach(([i, t]) => { const x = (pts[i - 1][0] + pts[i][0]) / 2, y = (pts[i - 1][1] + pts[i][1]) / 2 + 24; h += `<text x="${x}" y="${y}" text-anchor="middle" font-family="Inter,sans-serif" font-size="11" font-weight="700" fill="#9a968c">${t}</text>`; });
+    } else if (v.art === 'pentatonica'){
+      // formato de 2 notas por corda: 6 cordas (linhas) x 2 notas, com as tônicas em destaque
+      const cols = [[0, 2], [0, 3], [0, 3], [0, 2], [1, 3], [0, 2]];
+      for (let r = 0; r < 6; r++) { const y = 150 + r * 34; h += `<line x1="26" y1="${y}" x2="214" y2="${y}" stroke="#55555e" stroke-width="1.5" opacity=".8"/>`; }
+      cols.forEach((c, r) => c.forEach((k, j) => { const x = 62 + k * 44 + (r % 2) * 10, y = 150 + r * 34, t = (r === 0 && j === 0) || (r === 5 && j === 1) || (r === 2 && j === 1); h += t ? `<circle cx="${x}" cy="${y}" r="15" fill="${a}" opacity=".75" filter="url(#${id}g)"/><circle cx="${x}" cy="${y}" r="11" fill="${a}"/>` : `<circle cx="${x}" cy="${y}" r="9" fill="#cfc8b8" opacity=".92"/>`; }));
+    } else if (v.art === 'modos'){
+      // 7 modos: sete notas em anel (heptágono), a tônica do modo em destaque
+      const cx = 150, cy = 292, R = 82, pt = i => [cx + R * Math.sin(i * 2 * Math.PI / 7), cy - R * Math.cos(i * 2 * Math.PI / 7)];
+      h += `<polygon points="${[0,1,2,3,4,5,6].map(i => pt(i).join(',')).join(' ')}" fill="none" stroke="#55555e" stroke-width="2" opacity=".75"/>`;
+      [0,1,2,3,4,5,6].forEach(i => { const [x, y] = pt(i); h += i === 1 ? `<circle cx="${x}" cy="${y}" r="21" fill="${a}" opacity=".75" filter="url(#${id}g)"/><circle cx="${x}" cy="${y}" r="16" fill="${a}"/>` : `<circle cx="${x}" cy="${y}" r="13" fill="#16161b" stroke="#cfc8b8" stroke-width="2.4"/>`; });
+    } else if (v.art === 'tapping'){
+      // tapping: cordas e dois toques (o dedo da direita em destaque)
+      for (let i = 0; i < 6; i++) h += `<line x1="0" y1="${230 + i * 24}" x2="300" y2="${230 + i * 24}" stroke="#8c8c96" stroke-width="${1 + i * .35}" opacity=".6"/>`;
+      h += `<circle cx="220" cy="254" r="34" fill="none" stroke="${a}" stroke-width="3" opacity=".5"/><circle cx="220" cy="254" r="18" fill="${a}" filter="url(#${id}g)"/><circle cx="220" cy="254" r="14" fill="${a}"/>`;
+      [70, 122].forEach(x => { h += `<circle cx="${x}" cy="254" r="11" fill="#cfc8b8"/>`; });
+      h += `<path d="M70 238Q145 190 220 232" fill="none" stroke="${a}" stroke-width="3" stroke-linecap="round"/>`;
+    } else if (v.art === 'sweep'){
+      // sweep: seis cordas e uma palhetada diagonal varrendo todas
+      for (let i = 0; i < 6; i++) h += `<line x1="70" y1="${250 + i * 18}" x2="230" y2="${250 + i * 18}" stroke="#6b6b74" stroke-width="${1.2 + i * .35}" opacity=".8"/>`;
+      h += `<path d="M82 244 L218 346" stroke="${a}" stroke-width="5" stroke-linecap="round" fill="none" filter="url(#${id}g)"/>`;
+      [0,1,2,3,4,5].forEach(i => { const x = 90 + i * 25, y = 250 + i * 18; h += `<circle cx="${x}" cy="${y}" r="7" fill="${a}"/>`; });
     } else if (v.art === 'palheta'){
       // cordas horizontais, palheta em destaque e os símbolos de palhetada (⊓ para baixo, V para cima)
       for (let k = 0; k < 6; k++) h += `<line x1="0" y1="${228 + k * 24}" x2="300" y2="${228 + k * 24}" stroke="#8c8c96" stroke-width="${1 + (5 - k) * .35}" opacity=".55"/>`;
@@ -136,14 +158,30 @@
     if (v.tag) h += `<text x="24" y="170" font-family="Inter,sans-serif" font-weight="600" font-size="13" letter-spacing="2" fill="#9a968c">${esc(String(v.tag).toUpperCase())}</text>`;
     return h + '</svg>';
   }
+  let fNivel = 'Todos', fBusca = '';
+  const semAcento = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  function filtrar(){
+    let n = 0;
+    $app.querySelectorAll('.bib-card').forEach(el => {
+      const ok = (fNivel === 'Todos' || el.dataset.nivel === fNivel) && el.dataset.busca.includes(semAcento(fBusca.trim()));
+      el.hidden = !ok; if (ok) n++;
+    });
+    $app.querySelectorAll('.bib-chip').forEach(b => b.setAttribute('aria-pressed', b.dataset.n === fNivel));
+    $app.querySelector('.bib-vazio').hidden = n > 0;
+  }
   function renderList(){
     $back.href = 'index.html'; $back.textContent = '‹ Menu';
-    let html = `<div class="eyebrow">Biblioteca</div><h1 class="h-title">Cursos</h1><div class="cv-grid">`;
+    let html = `<div class="eyebrow">Biblioteca</div><h1 class="h-title">Cursos</h1>
+      <input class="bib-busca" type="search" placeholder="Pesquisar cursos..." aria-label="Pesquisar cursos" value="${esc(fBusca)}">
+      <div class="bib-chips">${['Todos','Iniciante','Intermediário','Avançado'].map(n => `<button type="button" class="bib-chip" data-n="${n}">${n}</button>`).join('')}</div><div class="cv-grid">`;
     courseIndex.forEach(c => {
-      const course = courseCache[c.id], pr = course ? progressOf(course) : null;
-      html += `<a class="cv-card" href="#/c/${esc(c.id)}">${coverSVG(c)}<div class="cv-info"><div class="bar"><i data-course="${esc(c.id)}" style="width:${pr ? pr.pct : 0}%"></i></div><span data-lbl="${esc(c.id)}">${pr ? pr.done + ' de ' + pr.total + ' tópicos' : 'Abrir curso'}</span></div></a>`;
+      const v = c.cover || {}, course = courseCache[c.id], pct = course ? progressOf(course).pct : 0;
+      html += `<a class="cv-card bib-card" data-nivel="${esc(v.nivel || '')}" data-busca="${esc(semAcento([c.title, v.l1, v.l2, v.tag].join(' ')))}" href="#/c/${esc(c.id)}">${coverSVG(c)}<div class="cv-info"><div class="bar"><i data-course="${esc(c.id)}" style="width:${pct}%"></i></div><span data-lbl="${esc(c.id)}">${course ? progressOf(course).done + ' de ' + progressOf(course).total + ' tópicos' : 'Abrir curso'}</span><em>${esc(v.nivel || '')}</em></div></a>`;
     });
-    $app.innerHTML = html + '</div>';
+    $app.innerHTML = html + '</div><p class="bib-vazio" hidden>Nenhum curso encontrado.</p>';
+    $app.querySelector('.bib-busca').oninput = e => { fBusca = e.target.value; filtrar(); };
+    $app.querySelectorAll('.bib-chip').forEach(b => b.onclick = () => { fNivel = b.dataset.n; filtrar(); });
+    filtrar();
     courseIndex.forEach(async c => {
       try{
         const pr = progressOf(await getCourse(c.id));

@@ -50,7 +50,7 @@ const Escala = (() => {
       const i = cordas.indexOf(nt.s), tonica = nt.pc === b.root || (b.dest && b.dest.includes(nt.pc)), t2 = b.root2 != null && nt.pc === b.root2;
       const txt = modo === 'degs' ? (b.degs || {})[nt.pc] : (b.names || {})[nt.pc];
       const t = txt == null ? '' : String(txt), fs = t.length > 3 ? 8 : t.length > 1 ? 9.5 : 12;
-      if (b.blue != null && nt.pc === b.blue){
+      if (b.blue != null && [].concat(b.blue).indexOf(nt.pc) >= 0){
         const x = X(nt.f), y = Y(i), k = nt.f === 0 ? 9.5 : 11.2;
         s += `<g class="es-n es-blue" data-s="${nt.s}" data-f="${nt.f}" tabindex="0"><rect x="${x - k}" y="${y - k}" width="${2 * k}" height="${2 * k}" rx="4" fill="#2faa5a" stroke="#bff0cf" stroke-width="1.5"/><text x="${x}" y="${y + 3.4}" text-anchor="middle" font-size="${String(txt).length > 1 ? 9.5 : 12}" font-weight="700" fill="#04180b">${esc(txt == null ? '' : txt)}</text></g>`;
         return;

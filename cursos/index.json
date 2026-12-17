@@ -7,7 +7,8 @@
    "l1": "MÉTODO DE",
    "l2": "GUITARRA",
    "tag": "Nível 1 · Iniciante",
-   "accent": "#ff9437"
+   "accent": "#ff9437",
+   "nivel": "Iniciante"
   }
  },
  {
@@ -19,7 +20,8 @@
    "l2": "ACORDES",
    "tag": "Guitarra e Violão",
    "accent": "#3fd0b0",
-   "art": "acorde"
+   "art": "acorde",
+   "nivel": "Iniciante"
   }
  },
  {
@@ -31,7 +33,8 @@
    "l2": "ESCALAS",
    "tag": "Guitarra e Violão",
    "accent": "#6ea8ff",
-   "art": "escala"
+   "art": "escala",
+   "nivel": "Intermediário"
   }
  },
  {
@@ -43,7 +46,8 @@
    "l2": "ALTERNADA",
    "tag": "Técnica · 100 exercícios",
    "accent": "#e8503a",
-   "art": "palheta"
+   "art": "palheta",
+   "nivel": "Iniciante"
   }
  },
  {
@@ -55,7 +59,8 @@
    "l2": "LIGADURAS",
    "tag": "Hammer-on e pull-off",
    "accent": "#a78bfa",
-   "art": "ligadura"
+   "art": "ligadura",
+   "nivel": "Intermediário"
   }
  },
  {
@@ -67,7 +72,60 @@
    "l2": "ESCALA MAIOR",
    "tag": "CAGED · 3 notas por corda",
    "accent": "#f5c542",
-   "art": "maior"
+   "art": "maior",
+   "nivel": "Iniciante"
+  }
+ },
+ {
+  "id": "domine-pentatonica",
+  "title": "Domine a Pentatônica",
+  "path": "cursos/domine-pentatonica/course.json",
+  "cover": {
+   "l1": "DOMINE A",
+   "l2": "PENTATÔNICA",
+   "tag": "Licks · Blues · Padrões",
+   "accent": "#4dd0e1",
+   "art": "pentatonica",
+   "nivel": "Intermediário"
+  }
+ },
+ {
+  "id": "domine-modos-gregos",
+  "title": "Domine os Modos Gregos",
+  "path": "cursos/domine-modos-gregos/course.json",
+  "cover": {
+   "l1": "DOMINE OS",
+   "l2": "MODOS GREGOS",
+   "tag": "Sonoridades · Harmonia · Improviso",
+   "accent": "#f472b6",
+   "art": "modos",
+   "nivel": "Avançado"
+  }
+ },
+ {
+  "id": "arpejos-sweep-picking",
+  "title": "Arpejos com Sweep Picking",
+  "path": "cursos/arpejos-sweep-picking/course.json",
+  "cover": {
+   "l1": "ARPEJOS COM",
+   "l2": "SWEEP PICKING",
+   "tag": "Tríades · Técnica · Estudos",
+   "accent": "#a3e635",
+   "art": "sweep",
+   "nivel": "Avançado"
+  }
+ },
+ {
+  "id": "tapping",
+  "title": "Tapping",
+  "path": "cursos/tapping/course.json",
+  "cover": {
+   "l1": "TÉCNICA DE",
+   "l2": "TAPPING",
+   "tag": "Padrões · Escalas · Arpejos",
+   "accent": "#ff5fa2",
+   "art": "tapping",
+   "nivel": "Avançado"
   }
  }
 ]

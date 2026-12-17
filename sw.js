@@ -1,10 +1,11 @@
-const CACHE_NAME = 'app-musica-v47';
+const CACHE_NAME = 'app-musica-v62';
 const APP_SHELL = [
   './index.html',
   './modulo-intervalos.html',
   './modulo-acordes-escalas.html',
   './modulo-tab.html',
   './modulo-cursos.html',
+  './capas.js',
   './style.css',
   './tema.css',
   './cursos.css',
