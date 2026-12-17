@@ -1,0 +1,131 @@
+[
+ {
+  "id": "metodo-guitarra-nivel-1",
+  "title": "Método de Guitarra – Nível 1 – Iniciante",
+  "path": "cursos/metodo-guitarra-nivel-1/course.json",
+  "cover": {
+   "l1": "MÉTODO DE",
+   "l2": "GUITARRA",
+   "tag": "Nível 1 · Iniciante",
+   "accent": "#ff9437",
+   "nivel": "Iniciante"
+  }
+ },
+ {
+  "id": "guia-de-acordes",
+  "title": "Guia de Acordes – Guitarra e Violão",
+  "path": "cursos/guia-de-acordes/course.json",
+  "cover": {
+   "l1": "GUIA DE",
+   "l2": "ACORDES",
+   "tag": "Guitarra e Violão",
+   "accent": "#3fd0b0",
+   "art": "acorde",
+   "nivel": "Iniciante"
+  }
+ },
+ {
+  "id": "guia-de-escalas",
+  "title": "Guia de Escalas – Guitarra e Violão",
+  "path": "cursos/guia-de-escalas/course.json",
+  "cover": {
+   "l1": "GUIA DE",
+   "l2": "ESCALAS",
+   "tag": "Guitarra e Violão",
+   "accent": "#6ea8ff",
+   "art": "escala",
+   "nivel": "Intermediário"
+  }
+ },
+ {
+  "id": "palhetada-alternada",
+  "title": "Dominando a Palhetada Alternada",
+  "path": "cursos/palhetada-alternada/course.json",
+  "cover": {
+   "l1": "PALHETADA",
+   "l2": "ALTERNADA",
+   "tag": "Técnica · 100 exercícios",
+   "accent": "#e8503a",
+   "art": "palheta",
+   "nivel": "Iniciante"
+  }
+ },
+ {
+  "id": "dominando-ligaduras",
+  "title": "Dominando a Técnica de Ligaduras",
+  "path": "cursos/dominando-ligaduras/course.json",
+  "cover": {
+   "l1": "TÉCNICA DE",
+   "l2": "LIGADURAS",
+   "tag": "Hammer-on e pull-off",
+   "accent": "#a78bfa",
+   "art": "ligadura",
+   "nivel": "Intermediário"
+  }
+ },
+ {
+  "id": "domine-escala-maior",
+  "title": "Domine a Escala Maior",
+  "path": "cursos/domine-escala-maior/course.json",
+  "cover": {
+   "l1": "DOMINE A",
+   "l2": "ESCALA MAIOR",
+   "tag": "CAGED · 3 notas por corda",
+   "accent": "#f5c542",
+   "art": "maior",
+   "nivel": "Iniciante"
+  }
+ },
+ {
+  "id": "domine-pentatonica",
+  "title": "Domine a Pentatônica",
+  "path": "cursos/domine-pentatonica/course.json",
+  "cover": {
+   "l1": "DOMINE A",
+   "l2": "PENTATÔNICA",
+   "tag": "Licks · Blues · Padrões",
+   "accent": "#4dd0e1",
+   "art": "pentatonica",
+   "nivel": "Intermediário"
+  }
+ },
+ {
+  "id": "domine-modos-gregos",
+  "title": "Domine os Modos Gregos",
+  "path": "cursos/domine-modos-gregos/course.json",
+  "cover": {
+   "l1": "DOMINE OS",
+   "l2": "MODOS GREGOS",
+   "tag": "Sonoridades · Harmonia · Improviso",
+   "accent": "#f472b6",
+   "art": "modos",
+   "nivel": "Avançado"
+  }
+ },
+ {
+  "id": "arpejos-sweep-picking",
+  "title": "Arpejos com Sweep Picking",
+  "path": "cursos/arpejos-sweep-picking/course.json",
+  "cover": {
+   "l1": "ARPEJOS COM",
+   "l2": "SWEEP PICKING",
+   "tag": "Tríades · Técnica · Estudos",
+   "accent": "#a3e635",
+   "art": "sweep",
+   "nivel": "Avançado"
+  }
+ },
+ {
+  "id": "tapping",
+  "title": "Tapping",
+  "path": "cursos/tapping/course.json",
+  "cover": {
+   "l1": "TÉCNICA DE",
+   "l2": "TAPPING",
+   "tag": "Padrões · Escalas · Arpejos",
+   "accent": "#ff5fa2",
+   "art": "tapping",
+   "nivel": "Avançado"
+  }
+ }
+]
