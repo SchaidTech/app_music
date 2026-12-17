@@ -120,3 +120,13 @@
 .bib-chip{padding:7px 14px;border-radius:999px;border:1px solid var(--panel-edge);background:var(--panel);color:var(--ink);font-family:inherit;font-size:.82rem;cursor:pointer}
 .bib-chip[aria-pressed="true"]{background:#ff9437;border-color:#ff9437;color:#111;font-weight:700}
 .bib-card[hidden]{display:none}.bib-card em{float:right;font-style:normal;font-weight:700}.bib-vazio{text-align:center;color:var(--ink-dim)}
+/* Plano de estudos */
+.pl-btn,.pl-hoje{display:block;margin-top:14px;padding:14px 16px;border-radius:16px;border:1px solid #ff9437;background:var(--panel);color:var(--ink);text-decoration:none}
+.pl-btn small{display:block;color:var(--ink-dim)}.pl-hoje h2{margin:4px 0 8px;font-size:1.1rem}
+.pl-res{margin-top:10px}.pl-rot{font-size:.84rem;color:var(--ink-dim)}
+.pl-un{margin:20px 0 8px;font-size:.95rem}.pl-un em{color:var(--ink-dim);font-size:.75rem}
+.pl-dia{margin-bottom:6px;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--panel-edge)}
+.pl-dia summary{cursor:pointer;font-weight:700}.pl-dia summary small{float:right;font-weight:400;color:var(--ink-dim)}
+.pl-item{display:flex;gap:10px;align-items:center;padding:8px 0;color:var(--ink);text-decoration:none}
+.pl-item i{width:20px;height:20px;flex-shrink:0;border-radius:50%;border:1px solid var(--panel-edge);font-style:normal;text-align:center;line-height:20px;font-size:.75rem}
+.pl-item.ok i{background:#ff9437;color:#111}.pl-item small{display:block;color:var(--ink-dim)}

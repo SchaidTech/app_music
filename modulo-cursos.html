@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="tema.css">
 <script src="capas.js"></script>
+<script src="plano.js"></script>
 <script src="diag.js"></script>
 <script src="fretboard.js"></script>
 <script src="braco.js"></script>
@@ -172,6 +173,7 @@
   function renderList(){
     $back.href = 'index.html'; $back.textContent = '‹ Menu';
     let html = `<div class="eyebrow">Biblioteca</div><h1 class="h-title">Cursos</h1>
+      <a class="pl-btn" href="#/plano"><b>Plano de estudos diário ›</b><small>Todos os cursos, organizados por assunto e nível</small></a>
       <input class="bib-busca" type="search" placeholder="Pesquisar cursos..." aria-label="Pesquisar cursos" value="${esc(fBusca)}">
       <div class="bib-chips">${['Todos','Iniciante','Intermediário','Avançado'].map(n => `<button type="button" class="bib-chip" data-n="${n}">${n}</button>`).join('')}</div><div class="cv-grid">`;
     courseIndex.forEach(c => {
@@ -661,9 +663,14 @@
     const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
     try{
       if (!courseIndex) courseIndex = await loadJSON('cursos/index.json');
-      if (parts[0] === 'c' && parts[1]){
+      if (parts[0] === 'plano'){
+        await window.Plano.render({app:$app, back:$back, esc, isDone, getCourse});
+      } else if (parts[0] === 'c' && parts[1]){
         const course = await getCourse(parts[1]);
-        if (parts[2] === 't' && parts[3]) renderTopic(course, parts[3]);
+        if (parts[2] === 't' && parts[3]){
+          renderTopic(course, parts[3]);
+          if (window.Plano.ativo) window.Plano.ajustar($app, $back, parts[1], parts[3]);
+        }
         else renderCourse(course);
       } else {
         renderList();

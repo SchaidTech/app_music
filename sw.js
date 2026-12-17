@@ -1,4 +1,4 @@
-const CACHE_NAME = 'app-musica-v62';
+const CACHE_NAME = 'app-musica-v64';
 const APP_SHELL = [
   './index.html',
   './modulo-intervalos.html',
@@ -6,6 +6,7 @@ const APP_SHELL = [
   './modulo-tab.html',
   './modulo-cursos.html',
   './capas.js',
+  './plano.js',
   './style.css',
   './tema.css',
   './cursos.css',

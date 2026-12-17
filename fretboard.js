@@ -196,3 +196,32 @@ function renderScalePattern(container, rootPc, intervals, numFrets = 12){
 
   container.appendChild(wrap);
 }
+
+// ---------- Acordes e escalas dos cursos ----------
+const _ = null;
+const EXTRA_ACORDES = {   // chave: [nome, grupo, semitons, forma E (6ª), forma A (5ª), forma D (4ª)]
+  '5':['5 (power chord)','Tríades',[0,7],[0,2,2,_,_,_],[_,0,2,2,_,_],[_,_,0,2,3,_]],
+  'aum':['Aumentado','Tríades',[0,4,8],[0,3,2,1,1,0],[_,0,3,2,2,1],[_,_,0,3,3,2]],
+  'sus2':['sus2','Suspensos',[0,2,7],_,[_,0,2,2,0,0],[_,_,0,2,3,0]],
+  'sus4':['sus4','Suspensos',[0,5,7],[0,2,2,2,0,0],[_,0,2,2,3,0],[_,_,0,2,3,3]],
+  '7M':['7M (sétima maior)','Tétrades',[0,4,7,11],[0,2,1,1,0,0],[_,0,2,1,2,0],[_,_,0,2,2,2]],
+  'm7b5':['m7(♭5) meio diminuto','Tétrades',[0,3,6,10],[0,1,0,0,_,_],[_,0,1,0,1,_],[_,_,0,1,1,1]],
+  'dim':['° (diminuto)','Tétrades',[0,3,6,9],[0,1,2,0,2,0],[_,0,1,2,1,2],[_,_,0,1,0,1]],
+  '6':['6','Com extensão',[0,4,7,9],[0,2,2,1,2,0],[_,0,2,2,2,2],[_,_,0,2,0,2]],
+  'm6':['m6','Com extensão',[0,3,7,9],[0,2,2,0,2,0],[_,0,2,2,1,2],[_,_,0,2,0,1]],
+  'add9':['add9','Com extensão',[0,2,4,7],[0,2,4,1,0,0],[_,0,2,4,2,0],_],
+  '9':['9 (nona)','Com extensão',[0,2,4,7,10],[0,2,0,1,0,2],[_,0,-1,0,0,0],_],
+};
+const CHORD_INTERVALS = { maior:[0,4,7], menor:[0,3,7], '7':[0,4,7,10], m7:[0,3,7,10] };
+for (const [k, [nome, , iv, E, A, D]] of Object.entries(EXTRA_ACORDES)){
+  CHORD_SHAPES[k] = {}; if (E) CHORD_SHAPES[k].E = E; if (A) CHORD_SHAPES[k].A = A; if (D) CHORD_SHAPES[k].D = D;
+  CHORD_QUALITY_LABELS[k] = nome; CHORD_INTERVALS[k] = iv;
+}
+const ESCALAS_EXTRA = {
+  'Modos gregos':{ dorico:['Dórico',[0,2,3,5,7,9,10]], frigio:['Frígio',[0,1,3,5,7,8,10]], lidio:['Lídio',[0,2,4,6,7,9,11]], mixolidio:['Mixolídio',[0,2,4,5,7,9,10]], locrio:['Lócrio',[0,1,3,5,6,8,10]] },
+  'Variações menores':{ harmonica:['Menor harmônica',[0,2,3,5,7,8,11]], melodica:['Menor melódica',[0,2,3,5,7,9,11]], harmoeolio:['Harmoeólio',[0,2,3,5,7,8,10,11]], melodorico:['Melodórico',[0,2,3,5,7,9,10,11]], cigana:['Menor cigana',[0,2,3,6,7,8,11]] },
+  'Blues e bebop':{ blues:['Pentatônica blues (maior)',[0,2,3,4,7,9]], bluesm:['Blues menor',[0,3,5,6,7,10]], voodoo:['Blues voodoo',[0,3,5,6,7,9]], bebop:['Bebop dominante',[0,2,4,5,7,9,10,11]] },
+  'Outras pentatônicas':{ p7:['Pentatônica M7',[0,4,5,7,10]], p7s4:['Pentatônica M7(#4)',[0,4,6,7,10]], pm6:['Pentatônica m6',[0,3,5,7,9]], pmeio:['Pentatônica meio diminuta',[0,3,5,6,10]], pdim:['Pentatônica diminuta',[0,3,5,6,9]], hirajoshi:['Hirajoshi',[0,2,3,7,8]] },
+  'Simétricas':{ diminuta:['Diminuta',[0,2,3,5,6,8,9,11]], domdim:['Dominante diminuta',[0,1,3,4,6,7,9,10]], tons:['Tons inteiros',[0,2,4,6,8,10]] },
+};
+for (const g of Object.values(ESCALAS_EXTRA)) for (const [k, [label, intervals]] of Object.entries(g)) SCALE_TYPES[k] = { label, intervals };

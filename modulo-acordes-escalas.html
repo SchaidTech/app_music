@@ -19,13 +19,14 @@
 <script src="braco.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
 <script src="violao.js"></script>
+<style>.mais-sel{display:block;width:100%;margin-top:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--panel-edge);background:var(--panel);color:var(--ink);font:inherit}.formula{margin:2px 0 12px;font-size:.82rem;color:var(--ink-dim);text-align:center}</style>
 </head>
 <body>
   <div class="stage">
     <a class="back-link" href="index.html">‹ Menu</a>
     <header>
       <h1>Acordes & Escalas</h1>
-      <p>Escolha a tônica e veja as 5 formas do CAGED no braço.</p>
+      <p>Escolha a tônica e veja acordes e escalas no braço.</p>
     </header>
 
     <div class="pedal">
@@ -52,6 +53,7 @@
           <button data-quality="7">7</button>
           <button data-quality="m7">m7</button>
         </div>
+        <select class="mais-sel" id="maisAcordes" aria-label="Mais acordes"></select>
       </div>
 
       <div class="selector-group" id="scaleControls" style="display:none;">
@@ -64,6 +66,7 @@
           <button data-scale="maior">Maior</button>
           <button data-scale="menor-natural">Menor natural</button>
         </div>
+        <select class="mais-sel" id="maisEscalas" aria-label="Mais escalas"></select>
       </div>
     </div>
 
@@ -125,9 +128,10 @@
   function renderShapeLibrary(){
     const rootName = noteNameFromPc(state.rootPc);
     document.getElementById('chordTitle').textContent = `${rootName} ${CHORD_QUALITY_LABELS[state.quality]}`;
+    formula('chordTitle', CHORD_INTERVALS[state.quality]);
     const lib = document.getElementById('shapeLibrary');
     lib.innerHTML = '';
-    SHAPE_ORDER.forEach(shapeLetter => {
+    SHAPE_ORDER.filter(l => CHORD_SHAPES[state.quality][l]).forEach(shapeLetter => {
       const frets = getChordFrets(state.rootPc, state.quality, shapeLetter);
       const card = document.createElement('div');
       card.className = 'shape-card';
@@ -156,11 +160,35 @@
     const rootName = noteNameFromPc(state.rootPc);
     const scale = SCALE_TYPES[state.scaleType];
     document.getElementById('scaleTitle').textContent = `${rootName} — ${scale.label}`;
+    formula('scaleTitle', scale.intervals);
     const area = document.getElementById('scaleDiagramArea');
     renderBraco(area, { start:state.start, pcs:scalePcs(state.rootPc, scale.intervals), rootPc:state.rootPc, names:state.names });
     document.getElementById('bLabel').innerHTML = `Casas ${state.start ? state.start + 1 : 0} a ${state.start + 5}<small>${state.names ? 'nomes das notas' : 'notas da escala'}</small>`;
     document.getElementById('bPrev').disabled = state.start <= 0; document.getElementById('bNext').disabled = state.start >= 12;
   }
+
+  const GRAUS = ['1','♭2','2','♭3','3','4','♭5','5','♯5','6','♭7','7'];
+  function grau(i, iv){
+    if (i === 8 && iv.includes(7)) return '♭6';
+    if (i === 6 && iv.includes(7) && !iv.includes(5)) return '♯4';
+    if (state.tab === 'acordes' && i === 2 && state.quality.endsWith('9')) return '9';
+    if (state.tab === 'acordes' && state.quality === 'dim' && i === 9) return '°7';
+    return GRAUS[i];
+  }
+  function formula(id, iv){
+    const t = document.getElementById(id); let p = document.getElementById(id + 'F');
+    if (!p){ p = document.createElement('p'); p.id = id + 'F'; p.className = 'formula'; t.after(p); }
+    p.textContent = 'Graus: ' + iv.map(i => grau(i, iv)).join(' ') + '  ·  Notas: ' + iv.map(i => noteNameFromPc(state.rootPc + i)).join(' ');
+  }
+  function preencher(id, titulo, grupos, campo, botoes){
+    const s = document.getElementById(id);
+    s.innerHTML = `<option value="">${titulo}</option>` + Object.entries(grupos).map(([g, o]) => `<optgroup label="${g}">${Object.entries(o).map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</optgroup>`).join('');
+    s.addEventListener('change', () => { if (!s.value) return; state[campo] = s.value; document.querySelectorAll(botoes).forEach(b => b.classList.remove('active')); render(); });
+    document.querySelectorAll(botoes).forEach(b => b.addEventListener('click', () => { s.value = ''; }));
+  }
+  const gruposAc = {}; for (const [k, v] of Object.entries(EXTRA_ACORDES)) (gruposAc[v[1]] ||= {})[k] = v[0];
+  preencher('maisAcordes', 'Mais acordes…', gruposAc, 'quality', '#qualitySelector button, #qualitySelector2 button');
+  preencher('maisEscalas', 'Mais escalas…', Object.fromEntries(Object.entries(ESCALAS_EXTRA).map(([g, o]) => [g, Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v[0]]))])), 'scaleType', '#scaleTypeSelector button, #scaleTypeSelector2 button');
 
   function render(){
     if (state.tab === 'acordes') renderShapeLibrary();
