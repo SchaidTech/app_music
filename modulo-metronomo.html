@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Metrônomo</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Metrônomo">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="metronomo.css">
+</head>
+<body>
+<div class="stage mt">
+  <div class="eyebrow">Ritmo</div>
+  <h1 class="h-title">Metrônomo</h1>
+  <p class="lead">Defina o BPM, toque junto e aumente a velocidade aos poucos.</p>
+
+  <section class="pedal" id="mtCard">
+    <div class="mt-bpm">
+      <button type="button" class="mt-pm" id="menos" aria-label="Diminuir 1 BPM">−</button>
+      <div class="mt-num">
+        <input id="bpm" type="text" inputmode="numeric" maxlength="3" aria-label="Batidas por minuto">
+        <small>BPM · <span id="andamento">Allegro</span></small>
+      </div>
+      <button type="button" class="mt-pm" id="mais" aria-label="Aumentar 1 BPM">+</button>
+    </div>
+    <input type="range" id="slider" min="30" max="300" aria-label="BPM">
+    <div class="mt-pre" id="presets"></div>
+
+    <div class="mt-pulsos" id="pulsos" aria-label="Tempos do compasso"></div>
+    <p class="mt-dica">Toque num tempo para alternar: forte, normal ou mudo.</p>
+
+    <div class="mt-acoes">
+      <button type="button" class="mt-tap" id="tap"><b>Tap</b><small>tempo</small></button>
+      <button type="button" class="mt-play" id="play" aria-label="Iniciar metrônomo">
+        <svg viewBox="0 0 24 24" aria-hidden="true" id="icoPlay"><path d="M8 5l11 7-11 7z"/></svg>
+      </button>
+      <button type="button" class="mt-tap" id="tempoPratica" title="Toque para zerar"><b id="tpTxt">0:00</b><small>prática</small></button>
+    </div>
+  </section>
+
+  <section class="pedal">
+    <div class="selector-label">Compasso e som</div>
+    <div class="mt-st" id="stBeats"></div>
+    <span class="selector-label mt-sub">Subdivisão</span>
+    <div class="segmented" id="segSub">
+      <button data-v="1">Nenhuma</button><button data-v="2">1/8</button><button data-v="3">Tercinas</button><button data-v="4">1/16</button>
+    </div>
+    <span class="selector-label mt-sub">Som</span>
+    <div class="segmented" id="segSom">
+      <button data-v="clique">Clique</button><button data-v="madeira">Madeira</button><button data-v="bip">Bip</button>
+    </div>
+    <span class="selector-label mt-sub">Volume</span>
+    <input type="range" id="vol" min="0" max="100" aria-label="Volume">
+    <div class="chips" style="margin:12px 0 0"><button type="button" class="chip" id="vibra" aria-pressed="false">Vibrar no tempo 1</button></div>
+  </section>
+
+  <section class="pedal" id="trCard">
+    <div class="mt-tr-topo">
+      <div><div class="selector-label" style="margin:0">Treino de velocidade</div><p class="mt-dica" style="margin:4px 0 0;text-align:left">Sobe o BPM sozinho até a meta, bom para ganhar velocidade sem erro.</p></div>
+      <button type="button" class="mt-sw" id="trOn" role="switch" aria-checked="false" aria-label="Ativar treino de velocidade"><i></i></button>
+    </div>
+    <div class="mt-tr-corpo" id="trCorpo">
+      <div class="mt-st" id="stMeta"></div>
+      <div class="mt-st" id="stPasso"></div>
+      <div class="mt-st" id="stCada"></div>
+      <div class="mt-tr-info" id="trInfo"></div>
+    </div>
+  </section>
+</div>
+<script src="metronomo.js"></script>
+<script src="nav.js"></script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>

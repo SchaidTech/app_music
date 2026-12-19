@@ -27,6 +27,7 @@
 <script src="intervalos.js"></script>
 <script src="escalas.js"></script>
 <link rel="stylesheet" href="cursos.css">
+<link rel="stylesheet" href="ui.css">
 </head>
 <body>
   <div class="stage">
@@ -171,7 +172,7 @@
     $app.querySelector('.bib-vazio').hidden = n > 0;
   }
   function renderList(){
-    $back.href = 'index.html'; $back.textContent = '‹ Menu';
+    $back.style.display = 'none'; limpaLeitura();
     let html = `<div class="eyebrow">Biblioteca</div><h1 class="h-title">Cursos</h1>
       <a class="pl-btn" href="#/plano"><b>Plano de estudos diário ›</b><small>Todos os cursos, organizados por assunto e nível</small></a>
       <input class="bib-busca" type="search" placeholder="Pesquisar cursos..." aria-label="Pesquisar cursos" value="${esc(fBusca)}">
@@ -193,19 +194,26 @@
     });
   }
 
+  function limpaLeitura(){ const b = document.getElementById('leitura'); if (b) b.remove(); window.onscroll = null; }
+  function barraLeitura(){
+    limpaLeitura();
+    const b = document.createElement('div'); b.id = 'leitura'; document.body.appendChild(b);
+    window.onscroll = () => { const h = document.documentElement.scrollHeight - window.innerHeight; b.style.width = (h > 0 ? Math.min(100, window.scrollY / h * 100) : 0) + '%'; };
+    window.onscroll();
+  }
   function statusOf(t){
     const n = (t.blocks || []).filter(b => b.type === 'exercise').length;
     return n ? n + (n === 1 ? ' exercício' : ' exercícios') : 'Leitura';
   }
 
   function renderCourse(course){
-    $back.href = '#/'; $back.textContent = '‹ Cursos';
+    $back.href = '#/'; $back.textContent = '‹ Cursos'; $back.style.display = ''; limpaLeitura();
     const pr = progressOf(course), c = courseIndex.find(x => x.id === course.id) || { title: course.title };
     const nxt = allTopics(course).find(x => Array.isArray(x.topic.blocks) && x.topic.blocks.length && !isDone(course.id, x.topic.id));
     let html = `<div class="c-hero"><div class="c-cover">${coverSVG(c)}</div><div class="c-meta"><div class="eyebrow">Curso</div>
       <h1 class="h-title" style="font-size:1.3rem">${esc(course.title)}</h1><div class="sub">${course.modules.length} módulos · ${pr.total} tópicos</div>
       <div class="bar"><i style="width:${pr.pct}%"></i></div><div class="sub">${pr.done} de ${pr.total} concluídos (${pr.pct}%)</div>
-      ${nxt ? `<a class="btn-go" href="#/c/${esc(course.id)}/t/${esc(nxt.topic.id)}">${pr.done ? 'Continuar' : 'Começar'}</a>` : ''}</div></div>`;
+      ${nxt ? `<a class="btn-go" href="#/c/${esc(course.id)}/t/${esc(nxt.topic.id)}">${pr.done ? 'Continuar' : 'Começar'}</a><div class="sub" style="margin-top:8px">Próximo: ${esc(nxt.topic.title)}</div>` : ''}</div></div>`;
     course.modules.forEach(m => {
       const ts = m.topics, d = ts.filter(t => isDone(course.id, t.id)).length, open = nxt && ts.includes(nxt.topic);
       html += `<details class="mod" ${open ? 'open' : ''}><summary><span class="mod-t">${esc(m.title)}</span><span class="mod-n">${d}/${ts.length}</span></summary>
@@ -225,9 +233,10 @@
     const idx = list.findIndex(x => x.topic.id === topicId);
     if (idx < 0) throw new Error('Tópico não encontrado: ' + topicId);
     const { module, topic } = list[idx];
-    $back.href = '#/c/' + course.id; $back.textContent = '‹ Curso';
+    $back.href = '#/c/' + course.id; $back.textContent = '‹ Curso'; $back.style.display = '';
 
-    $app.innerHTML = `<div class="eyebrow">${esc(module.title)}</div><h1 class="h-title">${esc(topic.title)}</h1><div class="topic-body" id="topicBody"></div>`;
+    $app.innerHTML = `<div class="tp-trilha"><span>Tópico ${idx + 1} de ${list.length}</span><i><b style="width:${Math.round((idx + 1) / list.length * 100)}%"></b></i></div><div class="eyebrow">${esc(module.title)}</div><h1 class="h-title">${esc(topic.title)}</h1><div class="topic-body" id="topicBody"></div>`;
+    barraLeitura();
     const body = document.getElementById('topicBody');
 
     (topic.blocks || []).forEach(b => {
@@ -304,8 +313,13 @@
     const row = document.createElement('div');
     row.className = 'done-row';
     row.innerHTML = `<button class="btn-main ${done ? 'is-done' : ''}" id="doneBtn">${done ? '✓ Concluído (desmarcar)' : 'Marcar como concluído'}</button>
-      ${next ? `<a class="link-next" href="#/c/${esc(course.id)}/t/${esc(next.topic.id)}">Próximo: ${esc(next.topic.title)} ›</a>` : ''}`;
+      `;
     body.appendChild(row);
+    const prev = list.slice(0, idx).reverse().find(x => Array.isArray(x.topic.blocks) && x.topic.blocks.length);
+    const nav = document.createElement('div'); nav.className = 'tp-nav';
+    nav.innerHTML = (prev ? `<a class="ant" href="#/c/${esc(course.id)}/t/${esc(prev.topic.id)}"><small>‹ Anterior</small>${esc(prev.topic.title)}</a>` : '<a class="ant vazio"></a>')
+      + (next ? `<a class="prox" href="#/c/${esc(course.id)}/t/${esc(next.topic.id)}"><small>Próximo ›</small>${esc(next.topic.title)}</a>` : '<a class="prox vazio"></a>');
+    body.appendChild(nav);
     document.getElementById('doneBtn').addEventListener('click', () => {
       const now = !isDone(course.id, topic.id);
       setDone(course.id, topic.id, now);
@@ -650,6 +664,7 @@
   // ---------- rotas ----------
   async function route(){
     cleanupExercises();
+    $back.style.display = ''; limpaLeitura();
     if ('IntersectionObserver' in window){
       io = new IntersectionObserver((entries) => {
         entries.forEach(en => {

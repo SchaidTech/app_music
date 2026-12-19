@@ -48,3 +48,6 @@ body.has-bnav{padding-bottom:88px}
 .fx-bar{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
 .fx-chip{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--panel-edge);background:transparent;color:var(--ink-dim);font-family:var(--body);font-size:.78rem;cursor:pointer}
 .fx-chip[aria-pressed="true"]{background:#2a1a08;border-color:var(--orange);color:var(--orange);font-weight:600}
+
+.tile.wide{grid-column:1/-1;flex-direction:row;align-items:center;gap:14px;background:linear-gradient(135deg,#2a1a08,#16161a);border-color:#4a2e10}.tile.wide svg{stroke:var(--orange);flex:none}.tile.wide div{display:flex;flex-direction:column;gap:3px}
+.bnav a{min-width:50px}

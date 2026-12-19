@@ -14,20 +14,38 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
 <script src="app.js"></script>
 <script src="fretboard.js"></script>
 <script src="braco.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
 <script src="violao.js"></script>
-<style>.mais-sel{display:block;width:100%;margin-top:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--panel-edge);background:var(--panel);color:var(--ink);font:inherit}.formula{margin:2px 0 12px;font-size:.82rem;color:var(--ink-dim);text-align:center}</style>
+<style>.mais-sel[hidden]{display:none}.mais-sel{display:block;width:100%;margin-top:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--panel-edge);background:var(--panel);color:var(--ink);font:inherit}.formula{margin:2px 0 12px;font-size:.82rem;color:var(--ink-dim);text-align:center}</style>
+<style>g[data-s]{transform-box:fill-box;transform-origin:center;transition:transform .12s}g.tocando{transform:scale(1.35)}g.tocando circle{fill:#fff;opacity:1;stroke:#35e0ff;stroke-width:3}g.tocou circle:last-of-type{fill:#35e0ff}</style>
+<style>
+.sl-btn{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:10px;padding:11px 16px;border-radius:14px;border:1px solid var(--panel-edge);background:linear-gradient(135deg,#1c1c22,#121216);color:var(--ink);font:inherit;font-weight:700;text-align:left;cursor:pointer}
+.sl-btn small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim)}
+.sl-btn i{font-style:normal;color:#ff9437;font-size:1.1rem}
+.sl-btn.on{border-color:#ff9437;background:linear-gradient(135deg,#3a220c,#16120f);box-shadow:0 0 14px #ff943740}
+.sl-fundo{position:fixed;inset:0;z-index:999;display:flex;align-items:flex-end;justify-content:center;background:#000b;animation:sl-f .15s}
+.sl-painel{display:flex;flex-direction:column;width:100%;max-width:560px;max-height:82vh;border-radius:22px 22px 0 0;border:1px solid var(--panel-edge);background:#131318;color:var(--ink);animation:sl-s .22s ease-out}
+.sl-topo{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--panel-edge);font-size:1.05rem}
+.sl-x{width:34px;height:34px;border-radius:50%;border:0;background:#24242c;color:var(--ink);cursor:pointer}
+.sl-corpo{overflow-y:auto;padding:4px 16px calc(20px + env(safe-area-inset-bottom,0px))}
+.sl-corpo h4{margin:16px 0 8px;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
+.sl-grade{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.sl-item{padding:10px 12px;border-radius:12px;border:1px solid var(--panel-edge);border-left:3px solid var(--c);background:#1b1b21;color:var(--ink);font:inherit;font-size:.86rem;font-weight:600;text-align:left;cursor:pointer}
+.sl-item small{display:block;margin-top:2px;font-size:.68rem;font-weight:400;color:var(--ink-dim)}
+.sl-item.on{border-color:var(--c);background:color-mix(in srgb,var(--c) 22%,#1b1b21)}
+@keyframes sl-f{from{opacity:0}}@keyframes sl-s{from{transform:translateY(40px)}}
+@media (prefers-reduced-motion:reduce){.sl-fundo,.sl-painel{animation:none}}
+</style>
 </head>
 <body>
   <div class="stage">
-    <a class="back-link" href="index.html">‹ Menu</a>
-    <header>
-      <h1>Acordes & Escalas</h1>
-      <p>Escolha a tônica e veja acordes e escalas no braço.</p>
-    </header>
+    <div class="eyebrow">Explorar</div>
+    <h1 class="h-title">Acordes &amp; Escalas</h1>
+    <p class="lead">Escolha a tônica e veja acordes e escalas no braço. Toque numa nota ou em “Ouvir” para escutar.</p>
 
     <div class="pedal">
       <div class="selector-group">
@@ -45,48 +63,46 @@
 
       <div class="selector-group" id="chordControls">
         <span class="selector-label">Qualidade</span>
-        <div class="segmented" id="qualitySelector">
+        <div class="ac-qual"><div class="segmented" id="qualitySelector">
           <button data-quality="maior" class="active">Maior</button>
           <button data-quality="menor">Menor</button>
         </div>
-        <div class="segmented" id="qualitySelector2" style="margin-top:6px;">
+        <div class="segmented" id="qualitySelector2">
           <button data-quality="7">7</button>
           <button data-quality="m7">m7</button>
-        </div>
+        </div></div>
         <select class="mais-sel" id="maisAcordes" aria-label="Mais acordes"></select>
       </div>
 
       <div class="selector-group" id="scaleControls" style="display:none;">
         <span class="selector-label">Tipo de escala</span>
-        <div class="segmented" id="scaleTypeSelector">
+        <div class="ac-qual"><div class="segmented" id="scaleTypeSelector">
           <button data-scale="pentatonica-maior" class="active">Pent. maior</button>
           <button data-scale="pentatonica-menor">Pent. menor</button>
         </div>
-        <div class="segmented" id="scaleTypeSelector2" style="margin-top:6px;">
+        <div class="segmented" id="scaleTypeSelector2">
           <button data-scale="maior">Maior</button>
-          <button data-scale="menor-natural">Menor natural</button>
-        </div>
+          <button data-scale="menor-natural">Menor nat.</button>
+        </div></div>
         <select class="mais-sel" id="maisEscalas" aria-label="Mais escalas"></select>
       </div>
     </div>
 
     <div class="pedal" id="chordSection">
-      <div class="selector-label" id="chordTitle" style="margin-bottom:10px; font-size:0.95rem; color:var(--ink);">—</div>
+      <div class="ac-titulo" id="chordTitle">—</div>
       <div class="shape-library" id="shapeLibrary"></div>
-      <div class="repeat-row" style="margin:12px 0 0"><button id="namesBtn2">Rótulo: dedos</button></div>
+      <div class="ac-rotulo"><button class="btn-ghost" id="namesBtn2">Rótulo: dedos</button></div>
     </div>
 
     <div class="pedal" id="scaleSection" style="display:none;">
-      <div class="selector-label" id="scaleTitle" style="margin-bottom:10px; font-size:0.95rem; color:var(--ink);">—</div>
+      <div class="ac-titulo" id="scaleTitle">—</div>
       <div class="braco-ctl"><button id="bPrev" aria-label="Casas anteriores">‹</button><div id="bLabel">—</div><button id="bNext" aria-label="Próximas casas">›</button></div>
       <div id="scaleDiagramArea"></div>
-      <div class="repeat-row" style="margin:12px 0 0"><button id="namesBtn">Mostrar nomes</button></div>
-      <div class="repeat-row">
-        <button id="playScaleBtn">🔊 Tocar escala</button>
-      </div>
+      <div class="ac-rotulo"><button class="btn-ghost" id="namesBtn">Mostrar nomes</button><button class="btn-main" id="playScaleBtn" style="min-height:46px"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5l11 7-11 7z"/></svg> Tocar escala</button></div>
     </div>
   </div>
 
+<script src="seletor.js"></script>
 <script>
   const state = { rootPc:0, tab:'acordes', quality:'maior', scaleType:'pentatonica-maior', start:0, names:false, chordLabel:'fingers' };
   let synth = null, audioReady = false;
@@ -114,15 +130,27 @@
     });
   }
 
-  async function playChordShape(frets){
+  // ---------- reprodução com destaque nota a nota ----------
+  let timers = [];
+  function parar(){ timers.forEach(clearTimeout); timers = []; document.querySelectorAll('.tocando,.tocou').forEach(g => g.classList.remove('tocando', 'tocou')); }
+  const depois = (ms, fn) => timers.push(setTimeout(fn, ms));
+  const som = (midi, dur, atraso = 0) => synth.triggerAttackRelease(Tone.Frequency(midi, 'midi').toNote(), dur, Tone.now() + atraso);
+  function acender(el, s, f){
+    el.querySelectorAll('.tocando').forEach(g => g.classList.replace('tocando', 'tocou'));
+    const g = el.querySelector(`g[data-s="${s}"][data-f="${f}"]`);
+    if (g){ g.classList.remove('tocou'); g.classList.add('tocando'); }
+  }
+
+  async function playChordShape(frets, el){
     await ensureAudio();
-    const now = Tone.now();
-    frets.forEach((f, i) => {
-      if (f === null) return;
-      const midi = OPEN_STRING_MIDI[i] + f;
-      const note = Tone.Frequency(midi, 'midi').toNote();
-      synth.triggerAttackRelease(note, '2n', now + i * 0.06);
+    parar();
+    const notas = frets.map((f, s) => ({ s, f, midi: f === null ? null : OPEN_STRING_MIDI[s] + f })).filter(n => n.f !== null);
+    // primeiro uma corda por vez (da mais grave para a mais aguda), depois o acorde inteiro
+    notas.forEach((n, i) => depois(i * 450, () => { acender(el, n.s, n.f); som(n.midi, '4n'); }));
+    depois(notas.length * 450 + 200, () => {
+      notas.forEach((n, i) => { som(n.midi, '2n', i * 0.04); el.querySelector(`g[data-s="${n.s}"][data-f="${n.f}"]`)?.classList.add('tocando'); });
     });
+    depois(notas.length * 450 + 1700, parar);
   }
 
   function renderShapeLibrary(){
@@ -147,9 +175,9 @@
       renderBracoAcorde(diagramArea, frets, state.rootPc, state.chordLabel);
 
       const playBtn = document.createElement('button');
-      playBtn.textContent = '🔊';
-      playBtn.style.cssText = 'background:none;border:1px solid var(--panel-edge);color:var(--ink-dim);border-radius:20px;padding:3px 12px;font-size:0.8rem;cursor:pointer;';
-      playBtn.addEventListener('click', () => playChordShape(frets));
+      playBtn.className = 'btn-ghost ac-ouvir';
+      playBtn.innerHTML = '<svg viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg> Ouvir acorde';
+      playBtn.addEventListener('click', () => playChordShape(frets, diagramArea));
       card.appendChild(playBtn);
 
       lib.appendChild(card);
@@ -169,16 +197,17 @@
 
   const GRAUS = ['1','♭2','2','♭3','3','4','♭5','5','♯5','6','♭7','7'];
   function grau(i, iv){
-    if (i === 8 && iv.includes(7)) return '♭6';
+    const acorde = state.tab === 'acordes';
+    if (i === 8 && (iv.includes(7) || iv.includes(3))) return '♭6';
     if (i === 6 && iv.includes(7) && !iv.includes(5)) return '♯4';
-    if (state.tab === 'acordes' && i === 2 && state.quality.endsWith('9')) return '9';
-    if (state.tab === 'acordes' && state.quality === 'dim' && i === 9) return '°7';
+    if (acorde && i === 2 && iv.includes(4)) return '9';
+    if (acorde && i === 9 && iv.length === 4 && iv.includes(3) && iv.includes(6)) return '°7';
     return GRAUS[i];
   }
   function formula(id, iv){
     const t = document.getElementById(id); let p = document.getElementById(id + 'F');
     if (!p){ p = document.createElement('p'); p.id = id + 'F'; p.className = 'formula'; t.after(p); }
-    p.textContent = 'Graus: ' + iv.map(i => grau(i, iv)).join(' ') + '  ·  Notas: ' + iv.map(i => noteNameFromPc(state.rootPc + i)).join(' ');
+    p.innerHTML = iv.map(i => `<span class="${i === 0 ? 'r' : ''}"><b>${noteNameFromPc(state.rootPc + i)}</b><i>${grau(i, iv)}</i></span>`).join('');
   }
   function preencher(id, titulo, grupos, campo, botoes){
     const s = document.getElementById(id);
@@ -190,7 +219,12 @@
   preencher('maisAcordes', 'Mais acordes…', gruposAc, 'quality', '#qualitySelector button, #qualitySelector2 button');
   preencher('maisEscalas', 'Mais escalas…', Object.fromEntries(Object.entries(ESCALAS_EXTRA).map(([g, o]) => [g, Object.fromEntries(Object.entries(o).map(([k, v]) => [k, v[0]]))])), 'scaleType', '#scaleTypeSelector button, #scaleTypeSelector2 button');
 
+  const grausDe = iv => iv.map(i => grau(i, iv)).join(' ');
+  seletorBonito(document.getElementById('maisAcordes'), 'Mais acordes', k => grausDe(CHORD_INTERVALS[k]));
+  seletorBonito(document.getElementById('maisEscalas'), 'Mais escalas', k => grausDe(SCALE_TYPES[k].intervals));
+
   function render(){
+    parar();
     if (state.tab === 'acordes') renderShapeLibrary();
     else renderScale();
   }
@@ -236,14 +270,18 @@
 
   document.getElementById('playScaleBtn').addEventListener('click', async () => {
     await ensureAudio();
-    const now = Tone.now();
-    const scale = SCALE_TYPES[state.scaleType];
-    const baseMidi = 52 + state.rootPc;
-    const sequence = [...scale.intervals, 12];
-    sequence.forEach((iv, i) => {
-      const note = Tone.Frequency(baseMidi + iv, 'midi').toNote();
-      synth.triggerAttackRelease(note, '8n', now + i * 0.32);
+    parar();
+    // toca as notas que estão na tela, subindo a partir da tônica mais grave
+    const area = document.getElementById('scaleDiagramArea'), porAltura = new Map();
+    area.querySelectorAll('g[data-s]').forEach(g => {
+      const s = +g.dataset.s, f = +g.dataset.f, midi = OPEN_STRING_MIDI[s] + f;
+      if (!porAltura.has(midi)) porAltura.set(midi, { s, f, midi });
     });
+    const todas = [...porAltura.values()].sort((a, b) => a.midi - b.midi);
+    const ini = Math.max(0, todas.findIndex(n => n.midi % 12 === state.rootPc));
+    const seq = todas.slice(ini);
+    seq.forEach((n, i) => depois(i * 420, () => { acender(area, n.s, n.f); som(n.midi, '8n'); }));
+    depois(seq.length * 420 + 600, parar);
   });
 
   document.getElementById('bPrev').addEventListener('click', () => { state.start = Math.max(0, state.start - 1); render(); });

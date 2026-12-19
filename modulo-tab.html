@@ -20,27 +20,31 @@
 <script src="cordas.js"></script>
 <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/@coderline/alphatab@1/dist/alphaTab.min.js"></script>
 <link rel="stylesheet" href="tab.css">
+<link rel="stylesheet" href="ui.css">
 </head>
 <body>
   <div class="stage">
-    <a class="back-link" href="index.html">‹ Menu</a>
-    <header>
-      <h1>Treino de Tab</h1>
-      <p>Abra um arquivo Guitar Pro ou MusicXML, escolha o BPM e toque junto.</p>
-    </header>
+    <div class="eyebrow">Praticar</div>
+    <h1 class="h-title">Treino de Tab</h1>
+    <p class="lead">Abra um arquivo Guitar Pro ou MusicXML, escolha a velocidade e toque junto.</p>
 
-    <div class="pedal">
-      <div class="file-row">
+    <div class="pedal" style="margin-top:16px">
+      <div class="tb-vazio" id="dropZone">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>
+        <b>Abra uma tablatura</b>
+        <small>Guitar Pro ou MusicXML. No computador, você também pode arrastar o arquivo para cá.</small>
+        <div class="tb-fmt"><i>.gp</i><i>.gp5</i><i>.gpx</i><i>.musicxml</i><i>.mxl</i></div>
         <button class="btn-main" id="openBtn">Abrir tab</button>
-        <input type="file" id="fileInput" style="display:none;">
-        <span class="file-name" id="fileName">Nenhum arquivo aberto (.gp, .gp3, .gp4, .gp5, .gpx, .xml, .musicxml, .mxl)</span>
       </div>
+      <input type="file" id="fileInput" style="display:none;">
+      <div class="tb-arq" id="arqBar"><div><b id="fileName">—</b><small id="fileInfo"></small></div><button class="btn-ghost" id="trocarBtn">Trocar</button></div>
+      <button class="btn-ghost tb-ultimo" id="ultimoBtn" hidden style="width:100%">Reabrir o último: <span id="ultimoNome"></span></button>
       <div id="status"></div>
     </div>
 
     <div class="pedal">
       <div class="readout" style="margin-bottom:16px;">
-        <div class="song-title" id="songTitle">—</div>
+        <div class="song-title" id="songTitle">Nenhuma música aberta</div>
         <div class="song-artist" id="songArtist"></div>
       </div>
 
@@ -50,6 +54,7 @@
         <button class="btn-round" id="clearBtn" disabled title="Limpar trecho selecionado">✕</button>
       </div>
       <div class="time-readout" id="timeReadout">0:00 / 0:00</div>
+      <div class="tb-seek"><span id="seekA">0:00</span><input type="range" id="seek" min="0" max="1000" value="0" disabled aria-label="Posição da música"><span id="seekB">0:00</span></div>
       <div class="tab-board" id="tabBoard"></div>
 
       <div class="selector-label" style="margin-bottom:6px;">Velocidade</div>
@@ -63,6 +68,7 @@
         <input type="range" id="speedSlider" min="20" max="200" value="100" disabled>
         <span class="hint" id="speedPct">100%</span>
       </div>
+      <div class="tb-vel" id="velChips"><button class="chip" data-p="50" disabled>50%</button><button class="chip" data-p="75" disabled>75%</button><button class="chip" data-p="100" disabled>100%</button><button class="chip" data-p="125" disabled>125%</button></div>
       <div class="hint" id="baseBpmHint">BPM original da música: —</div>
 
       <div class="chips">
@@ -72,6 +78,7 @@
       </div>
       <div class="hint" style="margin-bottom:14px;">Para treinar um trecho: arraste sobre os compassos na tab para selecioná-los e ative o Loop.</div>
 
+      <details class="tb-mais"><summary>Exibição, trilha e zoom</summary>
       <div class="opts-row">
         <div class="selector-group">
           <span class="selector-label">Exibição</span>
@@ -92,11 +99,12 @@
           </div>
         </div>
       </div>
+      </details>
     </div>
 
     <div class="pedal">
       <div class="at-viewport" id="viewport">
-        <div class="at-placeholder" id="placeholder">A tablatura aparece aqui depois que você abrir um arquivo.</div>
+        <div class="at-placeholder" id="placeholder"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 11h16M4 15h16M4 19h16"/></svg>A tablatura aparece aqui depois que você abrir um arquivo.</div>
         <div id="alphaTab"></div>
       </div>
     </div>
@@ -122,9 +130,10 @@
   let scale = window.innerWidth < 520 ? 0.8 : 1.0;
   let soundFontReady = false;
 
-  const controls = ['playBtn','stopBtn','clearBtn','bpmInput','bpmMinus','bpmPlus','speedSlider','metroChip','countChip','loopChip','trackSelect'];
+  const controls = ['playBtn','stopBtn','clearBtn','bpmInput','bpmMinus','bpmPlus','speedSlider','metroChip','countChip','loopChip','trackSelect','seek'];
   function setControlsEnabled(on){
     controls.forEach(id => { $(id).disabled = !on; });
+    document.querySelectorAll('#velChips .chip').forEach(b => { b.disabled = !on; });
   }
 
   // braço realista acompanhando a música (índice 0 = 6ª corda)
@@ -172,6 +181,8 @@
 
     api.scoreLoaded.on((score) => {
       currentScore = score;
+      $('dropZone').style.display = 'none'; $('arqBar').classList.add('on'); $('ultimoBtn').hidden = true;
+      $('fileInfo').textContent = [score.artist, Math.round(score.tempo || 120) + ' BPM'].filter(Boolean).join(' · ');
       baseBpm = score.tempo || 120;
       $('songTitle').textContent = score.title || $('fileName').textContent;
       $('songArtist').textContent = score.artist || '';
@@ -203,6 +214,8 @@
 
     api.playerPositionChanged.on((e) => {
       $('timeReadout').textContent = fmtTime(e.currentTime) + ' / ' + fmtTime(e.endTime);
+      if (!seeking){ $('seek').max = Math.max(1, e.endTime); $('seek').value = e.currentTime; }
+      $('seekA').textContent = fmtTime(e.currentTime); $('seekB').textContent = fmtTime(e.endTime);
     });
   }
 
@@ -231,24 +244,43 @@
   }
 
   // ---- arquivo ----
-  $('openBtn').addEventListener('click', () => $('fileInput').click());
-  $('fileInput').addEventListener('change', async (e) => {
-    const file = e.target.files && e.target.files[0];
-    if (!file || !api) return;
-    $('fileName').textContent = file.name;
-    setStatus('Abrindo ' + file.name + '…');
+  const IDB = {
+    abre(){ return new Promise((ok, no) => { const r = indexedDB.open('appMusica.tab', 1); r.onupgradeneeded = () => r.result.createObjectStore('f'); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); }); },
+    async pega(){ const db = await this.abre(); return new Promise((ok) => { const q = db.transaction('f').objectStore('f').get('ultimo'); q.onsuccess = () => ok(q.result); q.onerror = () => ok(null); }); },
+    async grava(v){ const db = await this.abre(); db.transaction('f', 'readwrite').objectStore('f').put(v, 'ultimo'); }
+  };
+  function carrega(nome, bytes, salvar){
+    if (!api) return;
+    $('fileName').textContent = nome;
+    setStatus('Abrindo ' + nome + '…');
     setControlsEnabled(false);
     try{
-      const buf = await file.arrayBuffer();
-      const ok = api.load(new Uint8Array(buf));
+      const ok = api.load(bytes);
       if (ok === false) setStatus('Não consegui ler esse arquivo. Confira se é Guitar Pro ou MusicXML.', true);
+      else if (salvar) IDB.grava({ nome, bytes }).catch(() => {});
     }catch(err){
       setStatus('Erro ao ler o arquivo: ' + err.message, true);
     }
-    e.target.value = '';
-  });
+  }
+  async function abreArquivo(file){
+    if (!file) return;
+    carrega(file.name, new Uint8Array(await file.arrayBuffer()), true);
+  }
+  $('openBtn').addEventListener('click', () => $('fileInput').click());
+  $('trocarBtn').addEventListener('click', () => $('fileInput').click());
+  $('fileInput').addEventListener('change', async (e) => { await abreArquivo(e.target.files && e.target.files[0]); e.target.value = ''; });
+  IDB.pega().then((u) => { if (u && u.bytes){ $('ultimoNome').textContent = u.nome; $('ultimoBtn').hidden = false; $('ultimoBtn').onclick = () => carrega(u.nome, u.bytes, false); } }).catch(() => {});
+  // arrastar e soltar (computador)
+  ['dragover', 'dragenter'].forEach(ev => document.addEventListener(ev, (e) => { e.preventDefault(); $('dropZone').classList.add('arrasta'); }));
+  ['dragleave', 'drop'].forEach(ev => document.addEventListener(ev, () => $('dropZone').classList.remove('arrasta')));
+  document.addEventListener('drop', (e) => { e.preventDefault(); abreArquivo(e.dataTransfer && e.dataTransfer.files[0]); });
 
   // ---- transporte ----
+  let seeking = false;
+  $('seek').addEventListener('input', (e) => { seeking = true; $('seekA').textContent = fmtTime(Number(e.target.value)); });
+  $('seek').addEventListener('change', (e) => { if (api) api.timePosition = Number(e.target.value); seeking = false; });
+  document.querySelectorAll('#velChips .chip').forEach(b => b.addEventListener('click', () => applySpeed(Number(b.dataset.p))));
+  document.addEventListener('keydown', (e) => { if (e.code === 'Space' && e.target === document.body && api && !$('playBtn').disabled){ e.preventDefault(); api.playPause(); } });
   $('playBtn').addEventListener('click', () => api && api.playPause());
   $('stopBtn').addEventListener('click', () => api && api.stop());
   $('clearBtn').addEventListener('click', () => {

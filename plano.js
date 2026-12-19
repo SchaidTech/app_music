@@ -68,8 +68,9 @@
       const i = ordem.findIndex(x => x.curso.id === cid && x.t.id === tid);
       if (i < 0) return;
       back.href = '#/plano'; back.textContent = '‹ Plano';
-      const link = app.querySelector('.link-next'), p = ordem[i + 1];
-      if (link && p){ link.href = `#/c/${p.curso.id}/t/${p.t.id}`; link.textContent = `Próximo no plano (dia ${p.dia}): ${p.t.title} ›`; }
+      const aj = (a, x, rot) => { if (!a || !x) return; a.href = `#/c/${x.curso.id}/t/${x.t.id}`; a.classList.remove('vazio'); a.textContent = ''; const sm = document.createElement('small'); sm.textContent = rot; a.append(sm, x.t.title); };
+      aj(app.querySelector('.tp-nav .prox'), ordem[i + 1], `Próximo no plano · dia ${ordem[i + 1] ? ordem[i + 1].dia : ''} ›`);
+      aj(app.querySelector('.tp-nav .ant'), ordem[i - 1], '‹ Anterior no plano');
     }
   };
   document.addEventListener('click', e => {

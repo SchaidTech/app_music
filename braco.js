@@ -21,9 +21,9 @@ function renderBraco(el, o){
     if (!lit && has(o.ghosts, si, f)){ h += `<circle cx="${k < 0 ? wx[0] - 18 : cx(k)}" cy="${ys[r]}" r="7" fill="#2a2a32" stroke="#4a4a55"/>`; continue; }
     if (!lit) continue;
     const x = k < 0 ? wx[0] - 18 : cx(k), y = ys[r], root = pc === o.rootPc, rad = lab !== 'none' ? 11 : 9;
-    h += `<circle cx="${x}" cy="${y}" r="${rad + 2}" fill="#ff9437" opacity=".75" filter="url(#${id})"/><circle cx="${x}" cy="${y}" r="${rad}" fill="#ff9437"${root ? ' stroke="#fff4e0" stroke-width="2.4"' : ''}/>`;
+    h += `<g data-s="${si}" data-f="${f}"><circle cx="${x}" cy="${y}" r="${rad + 2}" fill="#ff9437" opacity=".75" filter="url(#${id})"/><circle cx="${x}" cy="${y}" r="${rad}" fill="#ff9437"${root ? ' stroke="#fff4e0" stroke-width="2.4"' : ''}/>`;
     const tx = lab === 'names' ? NOTE_NAMES[pc] : (lab === 'fingers' && o.fingers && f > 0 ? o.fingers[si] : null);
-    if (tx) h += `<text x="${x}" y="${y + 3.5}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a0f00" font-family="Inter,sans-serif">${tx}</text>`; }
+    if (tx) h += `<text x="${x}" y="${y + 3.5}" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1a0f00" font-family="Inter,sans-serif">${tx}</text>`; h += '</g>'; }
   if (o.frets) ys.forEach((y, r) => { if (o.frets[5 - r] === null) h += `<text x="${wx[0] - 18}" y="${y + 5}" text-anchor="middle" font-size="15" font-weight="700" fill="#9a968c" font-family="Inter,sans-serif">×</text>`; });
   if (s === 0 || o.frets || o.notes || o.ghosts) h += `<text x="${wx[0] - 18}" y="178" text-anchor="middle" font-size="11" fill="#9a968c" font-family="Inter,sans-serif">0</text>`;
   el.innerHTML = h + '</svg>';
