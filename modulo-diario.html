@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Diário de prática</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Diário">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="diario.css">
+<script src="diario.js"></script>
+</head>
+<body>
+<div class="stage dr">
+  <div class="eyebrow">Acompanhar</div>
+  <h1 class="h-title">Diário de prática</h1>
+  <p class="lead">O tempo que você estuda em cada parte do app é contado sozinho, só enquanto você está usando.</p>
+
+  <section class="pedal" id="hojeCard"></section>
+  <div class="dr-stats" id="stats"></div>
+
+  <section class="pedal">
+    <div class="selector-label">Esta semana</div>
+    <div class="dr-sem" id="semana"></div>
+    <div class="dr-leg" id="legenda"></div>
+  </section>
+
+  <section class="pedal">
+    <div class="selector-label">Últimas 12 semanas</div>
+    <div class="dr-mapa" id="mapa" role="grid" aria-label="Dias praticados"></div>
+    <div class="dr-det" id="detalhe">Toque num dia para ver os detalhes.</div>
+  </section>
+
+  <section class="pedal">
+    <div class="selector-label">Onde você mais estudou (30 dias)</div>
+    <div id="modulos"></div>
+  </section>
+
+  <a class="btn-ghost" href="modulo-cursos.html#/plano" style="margin-top:14px;width:100%">Abrir o plano de estudos</a>
+
+  <section class="pedal">
+    <div class="selector-label">Backup do progresso</div>
+    <p class="mt-dica" style="text-align:left;margin:0 0 12px">Seu progresso fica salvo só neste aparelho. Exporte um arquivo de vez em quando para não perder cursos concluídos, BPMs e este diário.</p>
+    <div class="dr-bk"><button type="button" class="btn-ghost" id="exp">Exportar</button><button type="button" class="btn-ghost" id="imp">Importar</button></div>
+    <input type="file" id="arq" accept=".json,application/json" hidden>
+    <p class="dr-aviso" id="aviso" hidden></p>
+  </section>
+</div>
+<script src="diario-ui.js"></script>
+<script src="nav.js"></script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>

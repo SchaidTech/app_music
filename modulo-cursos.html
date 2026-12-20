@@ -28,6 +28,7 @@
 <script src="escalas.js"></script>
 <link rel="stylesheet" href="cursos.css">
 <link rel="stylesheet" href="ui.css">
+<script src="diario.js"></script>
 </head>
 <body>
   <div class="stage">
@@ -322,6 +323,7 @@
     body.appendChild(nav);
     document.getElementById('doneBtn').addEventListener('click', () => {
       const now = !isDone(course.id, topic.id);
+      if (now && window.Diario) Diario.topico();
       setDone(course.id, topic.id, now);
       const btn = document.getElementById('doneBtn');
       btn.classList.toggle('is-done', now);

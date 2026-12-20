@@ -107,6 +107,7 @@
       buf = new Float32Array(N_FFT);
       ligado = quis = true; zera();
       try { if (navigator.wakeLock) wake = await navigator.wakeLock.request('screen'); } catch (e) {}
+      if (window.Diario) Diario.ativo(true);
       atualizaUI(); raf = requestAnimationFrame(tick);
     } catch (e) {
       ligado = false;
@@ -122,6 +123,7 @@
     if (stream) stream.getTracks().forEach((t) => t.stop());
     stream = null; an = null;
     if (wake) { wake.release().catch(() => {}); wake = null; }
+    if (window.Diario) Diario.ativo(false);
     zera(); atualizaUI(); renderTudo(performance.now());
   }
   el.mic.addEventListener('click', () => (ligado ? desligar(true) : ligar()));

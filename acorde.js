@@ -11,7 +11,7 @@ const Acorde = (() => {
   async function play(frets, opc){
     const o = Object.assign({ strum: 0.03, volume: 1 }, opc || {});
     await init();
-    const t0 = Tone.now() + 0.03;
+    const t0 = Tone.now() + (o.at != null ? o.at : 0.03);
     let k = 0;
     frets.forEach((f, i) => { if (f == null) return; voz.triggerAttackRelease(nome(OPEN[i] + f), '2n', t0 + k * o.strum); k++; });
   }

@@ -21,6 +21,7 @@
 <script crossorigin="anonymous" src="https://cdn.jsdelivr.net/npm/@coderline/alphatab@1/dist/alphaTab.min.js"></script>
 <link rel="stylesheet" href="tab.css">
 <link rel="stylesheet" href="ui.css">
+<script src="diario.js"></script>
 </head>
 <body>
   <div class="stage">
@@ -207,6 +208,7 @@
     api.playerStateChanged.on((e) => {
       const playing = e.state === alphaTab.synth.PlayerState.Playing;
       $('playBtn').innerHTML = playing ? 'Pausar' : 'Tocar';
+      if (window.Diario) Diario.ativo(playing);
       if (e.stopped) drawBoard([]);
     });
 

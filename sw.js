@@ -1,4 +1,4 @@
-const CACHE_NAME = 'app-musica-v70';
+const CACHE_NAME = 'app-musica-v71';
 const APP_SHELL = [
   './index.html',
   './modulo-intervalos.html',
@@ -12,6 +12,19 @@ const APP_SHELL = [
   './afinador.js',
   './afinador.css',
   './ui.css',
+  './modulo-diario.html',
+  './diario.js',
+  './diario-ui.js',
+  './diario.css',
+  './modulo-harmonia.html',
+  './harmonia.js',
+  './modulo-improviso.html',
+  './improviso.js',
+  './modulo-praticar.html',
+  './estudo.css',
+  './teoria.js',
+  './voicing.js',
+  './braco-longo.js',
   './pitch.js',
   './capas.js',
   './seletor.js',

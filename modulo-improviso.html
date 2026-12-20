@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Improviso</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Improviso">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="estudo.css">
+<script src="diario.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+<script src="violao.js"></script>
+<script src="fretboard.js"></script>
+<script src="teoria.js"></script>
+<script src="voicing.js"></script>
+<script src="braco-longo.js"></script>
+</head>
+<body>
+<div class="stage es">
+  <div class="eyebrow">Tocar junto</div>
+  <h1 class="h-title">Improviso</h1>
+  <p class="lead">Uma banda toca a progressão e o braço mostra quais notas usar sobre cada acorde.</p>
+
+  <section class="pedal im-palco" id="palco">
+    <div class="im-acorde"><small id="imRom">—</small><b id="imSym">—</b><span id="imNotas"></span></div>
+    <div class="im-prox" id="imProx"></div>
+    <div class="im-beats" id="beats"><i></i><i></i><i></i><i></i></div>
+    <div class="es-prog" id="imProg" style="justify-content:center"></div>
+    <button type="button" class="im-play" id="play" aria-label="Iniciar"><svg viewBox="0 0 24 24" id="icoPlay"><path d="M8 5l11 7-11 7z"/></svg></button>
+    <p class="mt-dica" id="imEstado">Toque para iniciar a banda.</p>
+  </section>
+
+  <section class="pedal">
+    <div class="im-escala"><span class="selector-label" style="margin:0">Escala para improvisar</span><b id="escNome">—</b></div>
+    <div id="braco"></div>
+    <div class="es-leg"><span><i style="background:#ff9437"></i>notas do acorde</span><span><i style="background:#fff4e0"></i>fundamental</span><span><i style="border:1.5px solid #a8641f;background:#241a10"></i>outras notas da escala</span></div>
+    <span class="selector-label es-sub">Escala</span>
+    <div class="segmented" id="segEsc"><button data-v="tom">Uma para o tom</button><button data-v="acorde">Uma por acorde</button></div>
+    <span class="selector-label es-sub">Trecho do braço</span>
+    <div class="es-chips" id="jan"></div>
+    <div class="es-chips" style="margin-top:6px"><button type="button" id="rot" aria-pressed="true">Nomes das notas</button></div>
+    <p class="mt-dica" id="imDica" style="text-align:left;margin-top:12px"></p>
+  </section>
+
+  <section class="pedal">
+    <span class="selector-label">Tom</span>
+    <div class="es-tons" id="tons"></div>
+    <div class="segmented" id="modos" style="margin-top:10px"><button data-m="maior">Maior</button><button data-m="menor">Menor</button></div>
+    <span class="selector-label es-sub">Progressão</span>
+    <div class="es-chips" id="progs"></div>
+    <span class="selector-label es-sub">Compassos por acorde</span>
+    <div class="segmented" id="mult"><button data-v="1">1</button><button data-v="2">2</button></div>
+  </section>
+
+  <section class="pedal">
+    <span class="selector-label">Banda</span>
+    <div class="es-chips" id="estilos"></div>
+    <div class="es-linha"><div class="es-st"><span>BPM</span><button type="button" id="bm" aria-label="Diminuir BPM">−</button><output id="bpmOut">90</output><button type="button" id="bp" aria-label="Aumentar BPM">+</button></div>
+      <button type="button" class="chip-sw" id="cnt" aria-pressed="true">Contagem</button></div>
+    <input type="range" id="bpmR" min="50" max="200" style="width:100%;accent-color:var(--orange);height:32px;margin-top:8px" aria-label="BPM">
+    <details class="tb-mais"><summary>Mixer</summary>
+      <div class="im-mix"><label>Bateria<input type="range" id="vD" min="0" max="100"></label><label>Baixo<input type="range" id="vB" min="0" max="100"></label><label>Violão<input type="range" id="vG" min="0" max="100"></label></div>
+    </details>
+  </section>
+</div>
+<script src="improviso.js"></script>
+<script src="nav.js"></script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>

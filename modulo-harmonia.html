@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Harmonia</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Harmonia">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="estudo.css">
+<script src="diario.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+<script src="violao.js"></script>
+<script src="fretboard.js"></script>
+<script src="teoria.js"></script>
+<script src="voicing.js"></script>
+<script src="acorde.js"></script>
+</head>
+<body>
+<div class="stage es">
+  <div class="eyebrow">Teoria aplicada</div>
+  <h1 class="h-title">Campo harmônico</h1>
+  <p class="lead">Escolha o tom e veja os acordes que combinam entre si, ouça cada um e monte progressões.</p>
+
+  <section class="pedal">
+    <span class="selector-label">Tônica</span>
+    <div class="es-tons" id="tons"></div>
+    <span class="selector-label es-sub">Escala</span>
+    <div class="segmented" id="modos"><button data-m="maior">Maior</button><button data-m="menor">Menor</button><button data-m="harmonica">Menor harmônica</button></div>
+    <span class="selector-label es-sub">Acordes</span>
+    <div class="segmented" id="tets"><button data-t="0">Tríades</button><button data-t="1">Tétrades</button></div>
+  </section>
+
+  <section class="pedal">
+    <span class="selector-label" id="campoTit">Campo harmônico</span>
+    <div class="es-campo" id="campo"></div>
+    <div class="es-leg"><span><i style="background:var(--t)"></i>T tônica</span><span><i style="background:var(--sd)"></i>SD subdominante</span><span><i style="background:var(--d)"></i>D dominante</span></div>
+    <div class="es-sel" id="sel"></div>
+  </section>
+
+  <section class="pedal">
+    <span class="selector-label">Progressões</span>
+    <div class="es-chips" id="progs"></div>
+    <div class="es-prog" id="prog"></div>
+    <div class="es-linha">
+      <button type="button" class="btn-main" id="tocaProg" style="min-width:150px">Tocar</button>
+      <div class="es-st"><span>BPM</span><button type="button" id="bm" aria-label="Diminuir BPM">−</button><output id="bpmOut">90</output><button type="button" id="bp" aria-label="Aumentar BPM">+</button></div>
+    </div>
+    <a class="btn-ghost es-link" id="linkImp" href="modulo-improviso.html">Improvisar em cima desta progressão</a>
+  </section>
+
+  <section class="pedal">
+    <span class="selector-label">Capotraste</span>
+    <p class="mt-dica" style="text-align:left;margin:0" id="capoTxt"></p>
+    <div class="es-capo" id="capo"></div>
+  </section>
+
+  <section class="pedal">
+    <span class="selector-label">A mesma progressão em todos os tons</span>
+    <div class="es-scroll"><table class="es-tab" id="tabTons"></table></div>
+  </section>
+</div>
+<script src="harmonia.js"></script>
+<script src="nav.js"></script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>

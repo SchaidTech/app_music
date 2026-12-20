@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Praticar</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Praticar">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
+<script src="diario.js"></script>
+</head>
+<body>
+<div class="stage">
+  <div class="eyebrow">Ferramentas</div>
+  <h1 class="h-title">Praticar</h1>
+  <p class="lead">Tudo para estudar e tocar junto. O afinador e o metrônomo ficam sempre na barra de baixo.</p>
+  <h3 class="pr-sec">Tocar junto</h3>
+  <div class="tiles"><a class="tile" href="modulo-improviso.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 15c3-9 6-9 9 0s6 9 9 0"/></svg><b>Improviso</b><span>Banda + escala no braço</span></a><a class="tile" href="modulo-tab.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18 M3 10h18 M3 14h18 M3 18h18"/></svg><b>Treino de tab</b><span>Abra uma tab e ajuste o BPM</span></a></div>
+  <h3 class="pr-sec">Estudar</h3>
+  <div class="tiles"><a class="tile" href="modulo-acordes-escalas.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5z M5 9h14 M5 14h14 M10 4v16 M15 4v16"/></svg><b>Acordes e escalas</b><span>Braço e diagramas, qualquer tônica</span></a><a class="tile" href="modulo-harmonia.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10 M9 20V4 M14 20V8 M19 20V13"/></svg><b>Harmonia</b><span>Campo harmônico, capotraste e transposição</span></a></div>
+  <h3 class="pr-sec">Ouvido e acompanhamento</h3>
+  <div class="tiles"><a class="tile" href="modulo-intervalos.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16c3-8 15-8 18 0"/></svg><b>Intervalos</b><span>Treine o ouvido</span></a><a class="tile" href="modulo-diario.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h14v16H5z M9 9h6 M9 13h6 M9 17h3"/></svg><b>Diário</b><span>Tempo de prática, sequência e backup</span></a></div>
+</div>
+<script src="nav.js"></script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>

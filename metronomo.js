@@ -68,12 +68,14 @@
     timer = setInterval(agenda, 25); agenda();
     raf = requestAnimationFrame(quadro);
     try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then((w) => { wake = w; }).catch(() => {}); } catch (e) {}
+    if (window.Diario) Diario.ativo(true);
     ui();
   }
   function para() {
     rodando = false; clearInterval(timer); cancelAnimationFrame(raf); fila = [];
     if (wake) { wake.release().catch(() => {}); wake = null; }
     document.querySelectorAll('.mt-p.ativo').forEach((p) => p.classList.remove('ativo'));
+    if (window.Diario) Diario.ativo(false);
     ui(); infoTreino();
   }
   let acentoTm = 0;
