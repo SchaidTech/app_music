@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Desafio 365 dias</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b0d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Desafio 365">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="diario.css">
+<link rel="stylesheet" href="desafio.css">
+<script src="diario.js"></script>
+<script src="desafio.js"></script>
+</head>
+<body>
+<div class="stage dr">
+  <div class="eyebrow">Um exercício por dia</div>
+  <h1 class="h-title">Desafio 365 dias</h1>
+  <p class="lead">Todo dia um exercício novo de guitarra: riffs, arpejos, técnicas. Veja a mão tocando em 3D e acompanhe pela tab.</p>
+
+  <section class="pedal" id="topo"></section>
+  <a class="pedal dc-card dc-hoje" id="hoje" href="#"></a>
+
+  <section class="pedal">
+    <div class="selector-label">Os 365 dias</div>
+    <div class="dc-cal" id="cal"></div>
+    <div class="dc-leg"><span><i style="background:var(--orange)"></i>concluído</span><span><i style="border:1.5px solid #4a2e10;background:#17171c"></i>disponível</span><span><i style="background:#17171c"></i>em breve</span><span><i style="background:#101013"></i>ainda bloqueado</span></div>
+    <div class="dr-det" id="det">Toque num dia para ver os detalhes.</div>
+  </section>
+
+  <section class="pedal">
+    <div class="selector-label">Como funciona</div>
+    <p class="ex-txt">Cada dia libera um exercício. Pratique devagar, aumente a velocidade aos poucos e marque como concluído. Os exercícios vão sendo adicionados ao app com o tempo.</p>
+    <button type="button" class="btn-ghost" id="reinicia" style="margin-top:14px;width:100%">Reiniciar o desafio</button>
+  </section>
+</div>
+<script src="desafio-ui.js"></script>
+<script src="nav.js"></script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>

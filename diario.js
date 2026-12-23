@@ -5,10 +5,10 @@
   const KEY = 'appMusica.diario.v1';
   const MODS = {
     'modulo-cursos.html': 'cursos', 'modulo-acordes-escalas.html': 'acordes', 'modulo-tab.html': 'tab', 'modulo-intervalos.html': 'ouvido',
-    'modulo-afinador.html': 'afinador', 'modulo-metronomo.html': 'bpm', 'modulo-harmonia.html': 'harmonia', 'modulo-improviso.html': 'improviso',
+    'modulo-afinador.html': 'afinador', 'modulo-metronomo.html': 'bpm', 'modulo-harmonia.html': 'harmonia', 'modulo-improviso.html': 'improviso', 'modulo-exercicio.html': 'desafio', 'modulo-desafio.html': 'desafio',
   };
-  const NOMES = { cursos: 'Cursos', acordes: 'Acordes', tab: 'Treino de tab', ouvido: 'Ouvido', afinador: 'Afinador', bpm: 'Metrônomo', harmonia: 'Harmonia', improviso: 'Improviso' };
-  const CORES = { cursos: '#ff9437', acordes: '#35e0ff', tab: '#ffd84d', ouvido: '#b88cff', afinador: '#4ee08a', bpm: '#ff6bd6', harmonia: '#6fa8ff', improviso: '#ff6a4d' };
+  const NOMES = { cursos: 'Cursos', acordes: 'Acordes', tab: 'Treino de tab', ouvido: 'Ouvido', afinador: 'Afinador', bpm: 'Metrônomo', harmonia: 'Harmonia', improviso: 'Improviso', desafio: 'Desafio 365' };
+  const CORES = { cursos: '#ff9437', acordes: '#35e0ff', tab: '#ffd84d', ouvido: '#b88cff', afinador: '#4ee08a', bpm: '#ff6bd6', harmonia: '#6fa8ff', improviso: '#ff6a4d', desafio: '#c6ff3d' };
   const MIN_DIA = 5 * 60;
 
   const dstr = (d) => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');

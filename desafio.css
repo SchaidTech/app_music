@@ -1,0 +1,50 @@
+/* Desafio 365 dias */
+.ex .back-link{display:inline-block;margin-bottom:6px}
+.ex-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ex-tags span{padding:3px 10px;border-radius:999px;background:#17171c;border:1px solid #2a2a31;font-size:.72rem;color:var(--ink-dim)}
+.ex-tags span.n{border-color:#4a2e10;color:var(--orange)}
+.ex-palco{position:relative;margin-top:14px;border-radius:22px;overflow:hidden;border:1px solid #23262b;background:radial-gradient(120% 90% at 50% 25%,#1c1f24 0%,#0b0d10 72%)}
+.ex-cena{width:100%;height:min(64vh,500px);min-height:340px}
+.ex-hud{position:absolute;top:10px;left:12px;right:12px;display:flex;justify-content:space-between;font:600 .74rem var(--body);letter-spacing:.08em;color:#8fb3bd;pointer-events:none;text-shadow:0 1px 6px #000}
+.ex-tira{display:block;width:100%;height:128px;background:linear-gradient(180deg,rgba(11,13,16,.2),rgba(11,13,16,.94));border-top:1px solid #23262b}
+.ex-contagem{position:absolute;inset:0 0 128px;display:flex;align-items:center;justify-content:center;font:700 6rem var(--display);color:#fff;text-shadow:0 0 40px var(--orange);pointer-events:none}
+.ex-contagem[hidden],.ex-aviso[hidden]{display:none}
+.ex-aviso{position:absolute;left:14px;right:14px;top:40%;padding:12px 14px;border-radius:14px;background:#1a0f0dee;border:1px solid #7a3a30;color:#ffb8a8;font-size:.84rem;text-align:center}
+.ex-ctl{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:16px}
+.ex-b{width:54px;height:54px;border-radius:50%;border:1px solid var(--panel-edge);background:var(--sec-bg);color:var(--ink);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ex-b svg,.ex-play svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.ex-b[aria-pressed="true"]{background:var(--sel-bg);border-color:var(--orange);color:var(--orange)}
+.ex-play{width:84px;height:84px;border-radius:50%;border:0;background:var(--orange);color:#1a0f00;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 0 34px #ff943744}
+.ex-play svg{width:38px;height:38px;fill:currentColor;stroke:none}
+.ex-play.on{background:#1b1b21;color:var(--orange);border:2px solid var(--orange);box-shadow:none}
+.ex-vel{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:16px}
+.ex-vel button{min-height:44px;border-radius:12px;border:1px solid var(--panel-edge);background:transparent;color:var(--ink-dim);font:600 .86rem var(--body);cursor:pointer}
+.ex-vel button.on{background:var(--sel-bg);border-color:var(--orange);color:var(--orange)}
+.ex-opc{margin-top:10px;flex-wrap:wrap}
+.ex-opc button{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--panel-edge);background:transparent;color:var(--ink-dim);font:600 .8rem var(--body);cursor:pointer}
+.ex-opc button[aria-pressed="true"]{background:var(--sel-bg);border-color:var(--orange);color:var(--orange)}
+.ex .pedal{margin-top:14px}
+.ex-txt{margin:0;color:var(--ink);font-size:.92rem;line-height:1.55}
+.ex-lista{margin:10px 0 0;padding-left:18px;color:var(--ink-dim);font-size:.86rem;line-height:1.6}
+/* lista / calendário */
+.dc-topo{display:flex;align-items:center;gap:18px}
+.dc-hoje{margin-top:14px}
+.dc-cal{display:grid;grid-template-columns:repeat(15,1fr);gap:4px;margin-top:6px}
+.dc-d{aspect-ratio:1;border-radius:5px;border:1.5px solid transparent;background:#202027;padding:0;cursor:pointer;color:transparent;font-size:0}
+.dc-d.fut{background:#141418}
+.dc-d.pronto{border-color:#4a2e10}
+.dc-d.feito{background:var(--orange);border-color:var(--orange)}
+.dc-d.hoje{outline:2px solid #fff;outline-offset:1px}
+.dc-leg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:.7rem;color:var(--ink-dim)}
+.dc-leg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.dc-card{display:block;padding:16px;text-decoration:none;color:inherit}
+.dc-card h2{margin:4px 0 6px;font-size:1.25rem}
+
+/* destaque da tela inicial */
+.desafio-hero{display:flex;gap:10px;align-items:stretch;padding:18px 16px 18px 18px;text-decoration:none;color:inherit;background:radial-gradient(120% 120% at 100% 0%,#13232b 0%,var(--panel) 62%);border-color:#1d2a33}
+.desafio-hero .dh-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.desafio-hero h2{margin:2px 0 6px;font-size:1.3rem;line-height:1.2}
+.desafio-hero .ex-tags{margin:0 0 10px}
+.desafio-hero .sub{margin-bottom:14px;font-size:.8rem}
+.desafio-hero .btn-main{margin-top:auto}
+.dh-ilu{flex:none;width:76px;align-self:center;opacity:.95}

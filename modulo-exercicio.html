@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Exercício do dia</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#06090d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Desafio 365">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tema.css">
+<link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="desafio.css">
+<script src="diario.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+<script src="violao.js"></script>
+<script src="dedilhado.js"></script>
+<script src="vendor/GLTFLoader.js"></script>
+<script src="palco3d.js"></script>
+<script src="desafio.js"></script>
+<style>
+@font-face{font-family:'Outfit';font-weight:500;font-display:swap;src:url(fontes/outfit-500.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:700;font-display:swap;src:url(fontes/outfit-700.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-weight:500;font-display:swap;src:url(fontes/jost-500.woff2) format('woff2')}
+@font-face{font-family:'Jost';font-weight:700;font-display:swap;src:url(fontes/jost-700.woff2) format('woff2')}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:500;font-display:swap;src:url(fontes/barlow-semi-condensed-500.woff2) format('woff2')}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:700;font-display:swap;src:url(fontes/barlow-semi-condensed-700.woff2) format('woff2')}
+</style>
+</head>
+<body>
+<div class="stage ex">
+  <a class="back-link" href="modulo-desafio.html">‹ Desafio 365</a>
+  <div class="eyebrow" id="exEyebrow">Dia —</div>
+  <h1 class="h-title" id="exTitulo">Carregando…</h1>
+  <div class="ex-tags" id="exTags"></div>
+
+  <section class="ex-palco" id="palco">
+    <div class="ex-cena" id="cena"></div>
+    <div class="ex-hud"><span id="hudBpm">—</span><span id="hudPos"></span></div>
+    <div class="ex-contagem" id="contagem" hidden></div>
+    <div class="ex-aviso" id="aviso" hidden></div>
+    <canvas class="ex-tira" id="tira" aria-label="Tablatura rolando"></canvas>
+  </section>
+
+  <div class="ex-ctl">
+    <button type="button" class="ex-b" id="reinicia" aria-label="Voltar ao início"><svg viewBox="0 0 24 24"><path d="M5 5v14M19 5L9 12l10 7z"/></svg></button>
+    <button type="button" class="ex-play" id="play" aria-label="Tocar"><svg viewBox="0 0 24 24" id="icoPlay"><path d="M8 5l11 7-11 7z"/></svg></button>
+    <button type="button" class="ex-b" id="loop" aria-pressed="false" aria-label="Repetir em loop"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4"/></svg></button>
+  </div>
+  <div class="ex-vel" id="vel"><button data-v="0.4">40%</button><button data-v="0.6">60%</button><button data-v="0.8">80%</button><button data-v="1">100%</button></div>
+  <div class="es-chips ex-opc"><button type="button" id="optCont" aria-pressed="true">Contagem</button><button type="button" id="optMet" aria-pressed="false">Metrônomo</button><button type="button" id="optMao" aria-pressed="false">Mostrar a mão (sugestão)</button><button type="button" id="optFonte">Números</button><button type="button" id="optCan" aria-pressed="false">Mão invertida</button></div>
+
+  <section class="pedal" id="info">
+    <div class="selector-label">Como praticar</div>
+    <p class="ex-txt" id="exDica"></p>
+    <ul class="ex-lista" id="exPassos"></ul>
+    <p class="mt-dica" style="text-align:left" id="exCred"></p>
+  </section>
+  <button type="button" class="btn-main" id="concluir" style="width:100%;margin-top:14px">Concluir o desafio de hoje</button>
+  <p class="mt-dica" id="exFim" hidden></p>
+</div>
+<script src="exercicio.js"></script>
+<script src="nav.js"></script>
+<script>if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));</script>
+</body>
+</html>

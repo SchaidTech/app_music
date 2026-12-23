@@ -10,7 +10,9 @@ const Violao = {
     const reverb = new Tone.Reverb({ decay: 1.4, wet: 0.16 });
     lp.chain(corpo, brilho, ganho, reverb); reverb.connect(destino || Tone.Destination);
     for (let i = 0; i < N; i++) voices.push(new Tone.PluckSynth({ attackNoise: 1.4, dampening: 3200, resonance: 0.975 }).connect(lp));
+    // ligados (pull-off, hammer-on, slide): sem o ataque da palheta
+    const ligada = new Tone.PluckSynth({ attackNoise: 0.25, dampening: 2600, resonance: 0.95 }).connect(lp);
     let k = 0;
-    return { triggerAttackRelease(note, _dur, time){ voices[k++ % N].triggerAttack(note, time); } };
+    return { suave(note, time){ ligada.triggerAttack(note, time); }, triggerAttackRelease(note, _dur, time){ voices[k++ % N].triggerAttack(note, time); } };
   }
 };
