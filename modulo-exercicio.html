@@ -22,6 +22,7 @@
 <script src="violao.js"></script>
 <script src="dedilhado.js"></script>
 <script src="vendor/GLTFLoader.js"></script>
+<script src="tabpdf.js"></script>
 <script src="palco3d.js"></script>
 <script src="desafio.js"></script>
 <style>
@@ -38,7 +39,6 @@
   <a class="back-link" href="modulo-desafio.html">‹ Desafio 365</a>
   <div class="eyebrow" id="exEyebrow">Dia —</div>
   <h1 class="h-title" id="exTitulo">Carregando…</h1>
-  <div class="ex-tags" id="exTags"></div>
 
   <section class="ex-palco" id="palco">
     <div class="ex-cena" id="cena"></div>
@@ -53,8 +53,11 @@
     <button type="button" class="ex-play" id="play" aria-label="Tocar"><svg viewBox="0 0 24 24" id="icoPlay"><path d="M8 5l11 7-11 7z"/></svg></button>
     <button type="button" class="ex-b" id="loop" aria-pressed="false" aria-label="Repetir em loop"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3M4 11V9a4 4 0 0 1 4-4h12M7 22l-3-3 3-3M20 13v2a4 4 0 0 1-4 4H4"/></svg></button>
   </div>
+  <div class="ex-rotulo">Velocidade</div>
   <div class="ex-vel" id="vel"><button data-v="0.4">40%</button><button data-v="0.6">60%</button><button data-v="0.8">80%</button><button data-v="1">100%</button></div>
-  <div class="es-chips ex-opc"><button type="button" id="optCont" aria-pressed="true">Contagem</button><button type="button" id="optMet" aria-pressed="false">Metrônomo</button><button type="button" id="optMao" aria-pressed="false">Mostrar a mão (sugestão)</button><button type="button" id="optFonte">Números</button><button type="button" id="optCan" aria-pressed="false">Mão invertida</button></div>
+  <div class="ex-rotulo">Ajustes</div>
+  <div class="ex-ajustes"><button type="button" id="optCont" aria-pressed="true"><span>Contagem</span><i></i></button><button type="button" id="optMet" aria-pressed="false"><span>Metrônomo</span><i></i></button><button type="button" id="optMao" aria-pressed="false"><span>Mão na guitarra</span><i></i></button><button type="button" id="optCan" aria-pressed="false"><span>Mão invertida</span><i></i></button><button type="button" id="optFonte" class="larga">Números</button></div>
+  <button type="button" id="baixarPdf" class="ex-pdf"><svg viewBox="0 0 24 24"><path d="M12 4v11m-5-4l5 5 5-5M5 20h14"/></svg>Baixar PDF da tablatura</button>
 
   <section class="pedal" id="info">
     <div class="selector-label">Como praticar</div>

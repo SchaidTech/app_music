@@ -5,15 +5,15 @@
   /* grupos de posição por programação dinâmica: menos trocas de posição, esticada só quando compensa */
   function dedilhar(notas) {
     const out = notas.map((n) => Object.assign({}, n, { dedo: 0, pos: 0 }));
-    const idx = []; out.forEach((n, i) => { if (n.f > 0) idx.push(i); });
-    const N = idx.length; if (!N) return out;
+    const idx = []; out.forEach((n, i) => { if (n.f > 0 && !n.tap) idx.push(i); });
+    const N = idx.length, maxSpan = notas.some((n) => n.tap) ? 5 : MAX_SPAN; if (!N) return out;
     const custo = new Array(N + 1).fill(Infinity), ant = new Array(N + 1).fill(-1), posJ = new Array(N + 1).fill(0);
     custo[0] = 0;
     for (let j = 1; j <= N; j++) {
       let lo = Infinity, hi = -Infinity;
       for (let i = j; i >= 1; i--) {                          // janela = notas fretadas i-1 .. j-1
         const f = out[idx[i - 1]].f; lo = Math.min(lo, f); hi = Math.max(hi, f);
-        if (hi - lo > MAX_SPAN) break;
+        if (hi - lo > maxSpan) break;
         const prev = ant[i - 1] >= 0 || i === 1 ? posJ[i - 1] : 0;
         const c = custo[i - 1] + 1 + (hi - lo === 4 ? 1.5 : 0) + (i > 1 ? 0.08 * Math.abs(lo - prev) : 0) + (i > 1 && out[idx[i - 1]].t % 4 > 1e-6 ? 0.4 : 0);
         if (c < custo[j]) { custo[j] = c; ant[j] = i - 1; posJ[j] = lo; }
@@ -26,7 +26,7 @@
       for (let k = i; k < j; k++) { const n = out[idx[k]], o = n.f - lo; n.pos = lo; n.dedo = span <= 3 ? o + 1 : ([1, 2, 3, 3, 4][o] || 4); }
     }
     // notas soltas herdam a posição da nota fretada mais próxima
-    for (let i = 0; i < out.length; i++) if (out[i].f <= 0) { let k = i + 1; while (k < out.length && out[k].f <= 0) k++; let m = i - 1; while (m >= 0 && out[m].f <= 0) m--; out[i].pos = k < out.length ? out[k].pos : (m >= 0 ? out[m].pos : 0); }
+    for (let i = 0; i < out.length; i++) if (out[i].f <= 0 || out[i].tap) { let k = i + 1; while (k < out.length && (out[k].f <= 0 || out[k].tap)) k++; let m = i - 1; while (m >= 0 && (out[m].f <= 0 || out[m].tap)) m--; out[i].pos = k < out.length ? out[k].pos : (m >= 0 ? out[m].pos : 0); }
     return out;
   }
 

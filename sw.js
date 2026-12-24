@@ -1,4 +1,4 @@
-const CACHE_NAME = 'app-musica-v81';
+const CACHE_NAME = 'app-musica-v86';
 const APP_SHELL = [
   './index.html',
   './modulo-intervalos.html',
@@ -19,6 +19,8 @@ const APP_SHELL = [
   './exercicio.js',
   './desafio.css',
   './palco3d.js',
+  './tabpdf.js',
+  './fontes/pdf-fontes.json',
   './vendor/GLTFLoader.js',
   './mao/mao.glb',
   './fontes/outfit-500.woff2',
@@ -30,6 +32,9 @@ const APP_SHELL = [
   './dedilhado.js',
   './desafio/index.json',
   './desafio/dia-001.json',
+  './desafio/dia-002.json',
+  './desafio/dia-003.json',
+  './desafio/dia-004.json',
   './modulo-diario.html',
   './diario.js',
   './diario-ui.js',

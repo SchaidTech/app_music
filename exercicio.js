@@ -16,7 +16,7 @@
     aviso('Este exercício ainda não foi adicionado ao app. Volte ao desafio e escolha outro dia.'); ['play', 'reinicia', 'loop', 'concluir'].forEach((id) => { $(id).disabled = true; }); return;
   }
   $('exEyebrow').textContent = `Dia ${J.dia} de 365 · nível ${J.nivel}`; $('exTitulo').textContent = J.titulo; document.title = `Dia ${J.dia} · ${J.titulo}`;
-  $('exTags').innerHTML = J.tags.map((t) => `<span>${t}</span>`).join('') + `<span class="n">${J.tempos[0].bpm} BPM</span>`;
+  $('baixarPdf').addEventListener('click', () => TabPDF.baixar(J));
   $('exDica').textContent = J.dica || '';
   $('exPassos').innerHTML = ['Na tablatura, P é pull-off (puxe o dedo sem palhetar) e S é slide (deslize até a casa seguinte sem soltar a corda).', 'Comece em 40% e só suba a velocidade quando conseguir tocar três vezes seguidas sem errar.', 'Cada pessoa encontra a digitação que funciona melhor para a sua mão: teste caminhos diferentes e escolha o mais confortável.', 'Mantenha os dedos curvados e perto das cordas. Use o metrônomo para fixar o ritmo.'].map((t) => `<li>${t}</li>`).join('');
   $('exCred').textContent = 'Laranja: toque agora. Azul: a próxima nota. A mão é opcional e mostra apenas uma forma possível de tocar.';
@@ -61,7 +61,7 @@
     while (iN < notas.length && notas[iN].ts <= t + 0.25) { const n = notas[iN++]; const at = nowA + (n.ts - t); const solta = J.afinacao[6 - n.c], ant = notas[iN - 2];
       if (at >= nowA - 0.02) {
         if (n.lig === 's' && ant) { const passos = Math.abs(n.f - ant.f), dir = Math.sign(n.f - ant.f), dur = (ant.te - ant.ts) * 0.7; for (let k = 1; k <= passos; k++) guit.suave(nomeMidi(solta + ant.f + dir * k), Math.max(at - dur + dur * k / passos, nowA)); }
-        else guit[n.lig ? 'suave' : 'triggerAttackRelease'](nomeMidi(solta + n.f), n.lig ? Math.max(at, nowA) : '8n', Math.max(at, nowA));
+        else guit[n.lig || n.tap ? 'suave' : 'triggerAttackRelease'](nomeMidi(solta + n.f), n.lig || n.tap ? Math.max(at, nowA) : '8n', Math.max(at, nowA));
       } }
     while (iC < clicks.length && clicks[iC].t <= t + 0.25) { const c = clicks[iC++]; if ((c.contagem && O.cont) || (!c.contagem && O.met)) { const at = nowA + (c.t - t); if (at >= nowA - 0.02) clk.triggerAttackRelease(c.forte ? 1400 : 1000, 0.03, Math.max(at, nowA)); } }
   }
@@ -86,7 +86,7 @@
     const dpr = Math.min((window.devicePixelRatio || 1) * ((window.visualViewport && window.visualViewport.scale) || 1), 6), W = cv.clientWidth, H = cv.clientHeight; if (!W) return;
     if (cv.width !== Math.round(W * dpr)) { cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); }
     g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, W, H);
-    const px = Math.round(W * 0.24), pps = 220, top = 26, gap = (H - 40) / 5, yS = (c) => top + (c - 1) * gap, x0 = 32;
+    const px = Math.round(W * 0.24), pps = 280, top = 26, gap = (H - 40) / 5, yS = (c) => top + (c - 1) * gap, x0 = 32;
     g.textAlign = 'center'; g.textBaseline = 'middle';
     g.font = '500 11px ' + FONTE; g.lineWidth = 1;
     for (let c = 1; c <= 6; c++) {
@@ -114,6 +114,8 @@
       g.fillText(txt, x, y + 0.5);
       g.shadowBlur = 0; g.globalAlpha = 1;
     }
+    notas.forEach((n) => { const x = px + (n.ts - t) * pps; if (!n.vib || x < x0 + 8 || x > W - 40) return; g.strokeStyle = '#b9b4a6'; g.beginPath(); for (let k = 0; k <= 28; k += 2) g.lineTo(x + k - 4, yS(n.c) - 13 + (k % 4 ? -3 : 0)); g.stroke(); });
+    g.textAlign = 'center'; notas.forEach((n) => { const x = px + (n.ts - t) * pps; if (!n.tap || x < x0 + 8 || x > W - 8) return; g.font = '700 10px ' + FONTE; g.fillStyle = '#c77dff'; g.fillText('T', x, yS(n.c) - 13); });
     // ligados: arco com P (pull-off), H (hammer-on) ou S (slide, com traço)
     g.font = '700 9px ' + FONTE; g.lineWidth = 1.3;
     for (let i = 1; i < notas.length; i++) {

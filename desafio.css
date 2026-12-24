@@ -48,3 +48,19 @@
 .desafio-hero .sub{margin-bottom:14px;font-size:.8rem}
 .desafio-hero .btn-main{margin-top:auto}
 .dh-ilu{flex:none;width:76px;align-self:center;opacity:.95}
+
+/* v84: título centralizado e controles */
+.ex > .eyebrow,.ex > .h-title{text-align:center}
+.ex-rotulo{margin:18px 2px 8px;font:600 .68rem var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-dim)}
+.ex-vel{margin-top:0;gap:2px;padding:4px;border-radius:16px;background:#141418;border:1px solid var(--panel-edge)}
+.ex-vel button{border:0;border-radius:12px}
+.ex-vel button.on{background:var(--orange);color:#190e02}
+.ex-ajustes{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--panel-edge);border:1px solid var(--panel-edge);border-radius:16px;overflow:hidden}
+.ex-ajustes button{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:54px;padding:0 14px;border:0;background:#141418;color:var(--ink);font:600 .82rem var(--body);text-align:left;cursor:pointer}
+.ex-ajustes .larga{grid-column:1/-1;justify-content:center;color:var(--ink-dim)}
+.ex-ajustes i{flex:none;position:relative;width:34px;height:20px;border-radius:10px;background:#34343c;transition:background .2s}
+.ex-ajustes i::after{content:"";position:absolute;top:2px;left:2px;width:16px;height:16px;border-radius:50%;background:#e9e7e0;transition:transform .2s}
+.ex-ajustes [aria-pressed="true"] i{background:var(--orange)}
+.ex-ajustes [aria-pressed="true"] i::after{transform:translateX(14px)}
+.ex-pdf{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:50px;margin:12px 0 16px;border-radius:16px;border:1px solid var(--orange);background:transparent;color:var(--orange);font:600 .86rem var(--body);cursor:pointer}
+.ex-pdf svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

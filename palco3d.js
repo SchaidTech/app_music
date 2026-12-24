@@ -154,7 +154,7 @@ const Palco3D = (() => {
     const cache = {};
     const marcaTex = (f, atual) => cache[f + '|' + atual] || (cache[f + '|' + atual] = (() => {
       const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
-      g.beginPath(); g.arc(128, 128, 108, 0, 7); g.fillStyle = atual ? '#ffb020' : 'rgba(6,16,22,.86)'; g.fill();
+      g.beginPath(); g.arc(128, 128, 108, 0, 7); g.fillStyle = atual === 2 ? '#c77dff' : atual ? '#ffb020' : 'rgba(6,16,22,.86)'; g.fill();
       g.lineWidth = atual ? 14 : 20; g.strokeStyle = atual ? '#fff' : '#38d6ff'; g.stroke();
       g.fillStyle = atual ? '#1a0f00' : '#38d6ff'; g.font = '700 132px Outfit, Inter, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(f), 128, 138);
       const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; t.anisotropy = 8; return t; })());
@@ -167,7 +167,7 @@ const Palco3D = (() => {
     const base2 = (a, b) => { const x = a.clone().normalize(), y = b.clone().addScaledVector(x, -b.dot(x)).normalize(); return new THREE.Matrix4().makeBasis(x, y, V(0, 0, 0).crossVectors(x, y)); };
     const rot = (a, b, c, d) => new THREE.Quaternion().setFromRotationMatrix(base2(c, d).multiply(base2(a, b).transpose()));
     let M = null;
-    if (THREE.GLTFLoader) new THREE.GLTFLoader().load('mao/mao.glb', (g) => {
+    function carregaMao(mao, pronto) { if (THREE.GLTFLoader) new THREE.GLTFLoader().load('mao/mao.glb', (g) => {
       const h = g.scene; h.updateMatrixWorld(true); let malha; h.traverse((x) => { if (x.isSkinnedMesh) malha = x; });
       const osso = {}; malha.skeleton.bones.forEach((b) => { osso[b.name] = { b, p: b.getWorldPosition(V(0, 0, 0)).multiplyScalar(100), q: b.getWorldQuaternion(new THREE.Quaternion()) }; });
       malha.skeleton.bones.forEach((b) => h.attach(b));                       // ossos soltos: cada um é posicionado direto
@@ -184,8 +184,12 @@ const Palco3D = (() => {
       prof.bind(malha.skeleton, malha.bindMatrix); malha.parent.add(prof); malha.material = mat; prof.renderOrder = 1; malha.renderOrder = 2; prof.frustumCulled = malha.frustumCulled = false;
       mao.add(h); h.updateMatrixWorld(true);
       const inv = new THREE.Matrix4().copy(h.matrix).invert();
-      M = { osso, O, v, u, dorso, geo, pesos, inv, cor: '' };
-    });
+      pronto({ osso, O, v, u, dorso, geo, pesos, inv, cor: '' });
+    }); }
+    carregaMao(mao, (m) => { M = m; });
+    // mão direita (tapping): a mesma malha espelhada, vindo do lado da 6ª corda
+    const maoD = new THREE.Group(); raiz.add(maoD); maoD.visible = false; maoD.scale.set(-hs * 100, 100, 100);
+    let MD = null, pediuD = false; const tq = { x: 0, y: 2.6, z: 30, ok: false };
     function poe(nome, p, q) { const a = M.osso[nome]; a.b.position.copy(p).multiplyScalar(0.01).applyMatrix4(M.inv); a.b.quaternion.copy(q).multiply(a.q); }
     function cadeia(nomes, raizP, alvo, polo, lado) {             // FABRIK: mantém o comprimento real de cada falange
       const O = nomes.map((n) => M.osso[n].p), L = [0, 1, 2].map((i) => O[i].distanceTo(O[i + 1]));
@@ -204,7 +208,7 @@ const Palco3D = (() => {
     const est = { palmaZ: 20, focoZ: 20, dist: 14, pronto: false, notas: [], porDedo: [[], [], [], [], []], lead: 0.09, solta: 0.07 };
     let posAtual = 8;
     const exp = (dt, tau) => 1 - Math.exp(-dt / tau), idxCorda = (c) => 6 - c;
-    function definirNotas(notas) { est.notas = notas; est.porDedo = [[], [], [], [], []]; notas.forEach((n) => { if (n.dedo > 0) est.porDedo[n.dedo].push(n); }); }
+    function definirNotas(notas) { if (!pediuD && notas.some((n) => n.tap)) { pediuD = true; carregaMao(maoD, (m) => { MD = m; }); } est.notas = notas; est.porDedo = [[], [], [], [], []]; notas.forEach((n) => { if (n.dedo > 0) est.porDedo[n.dedo].push(n); }); }
     const alvoNota = (n, y) => { const i = idxCorda(n.c), z = zToque(n.f); return new THREE.Vector3(xc(i, z), y, z); };
 
     /* a câmera acompanha as notas que estão soando e as próximas, para nenhuma ficar fora da tela */
@@ -240,7 +244,7 @@ const Palco3D = (() => {
         if (n) {
           let z = zToque(n.f), casa = n.f; const depois = est.notas[est.notas.indexOf(n) + 1];
           if (depois && depois.lig === 's' && depois.c === n.c) { const q = Math.max(0, Math.min(1, ((t - n.ts) / (n.te - n.ts) - 0.3) / 0.7)); z += (zToque(depois.f) - z) * q; casa = Math.round(n.f + (depois.f - n.f) * q); }
-          a.material.map = marcaTex(casa, true); a.position.set(xc(i, z), ALTURA_CORDA + 0.2, z);
+          a.material.map = marcaTex(casa, n.tap ? 2 : true); a.position.set(xc(i, z), ALTURA_CORDA + 0.2, z);
           a.scale.setScalar(tam * (1 + 0.3 * Math.max(0, 1 - (t - n.ts) / 0.07)));       // "pulso" curto: marca cada ataque, mesmo na mesma casa
         }
         a.visible = !!n; n = prox[i];
@@ -281,6 +285,20 @@ const Palco3D = (() => {
           }
         }
       } else faixa.visible = false;
+      const alvoT = est.notas.find((n) => n.tap && n.te + 0.03 > t) || [...est.notas].reverse().find((n) => n.tap);
+      maoD.visible = !!(mao.visible && MD && alvoT);
+      if (maoD.visible) {
+        const desce = t >= alvoT.ts - 0.025 && t < alvoT.te + 0.03, z = zToque(alvoT.f), x = xc(idxCorda(alvoT.c), z), k = tq.ok ? exp(dt, 0.05) : 1; tq.ok = true;
+        tq.x += (x - tq.x) * k; tq.z += (z - tq.z) * k; tq.y += ((desce ? 0.7 : 2.6) - tq.y) * exp(dt, 0.02);
+        const esq = M; M = MD;                                   // poe() e cadeia() passam a mover a mão direita
+        const T = V(-hs * tq.x, tq.y, tq.z), O2 = V(Math.max(3.5, T.x + 4), 4.4, tq.z + 1), u2 = V(0, 0, -1), v2 = V(-0.93, -0.36, 0);
+        const Q = rot(M.u, M.v, u2, v2), rig = (p) => p.clone().sub(M.O).applyQuaternion(Q).add(O2);
+        Object.keys(M.osso).filter((n) => n === 'wrist' || n.endsWith('metacarpal') || n.startsWith('thumb')).forEach((n) => poe(n, rig(M.osso[n].p), Q));
+        DEDOS.forEach((d, i) => { const nomes = ['-phalanx-proximal', '-phalanx-intermediate', '-phalanx-distal', '-tip'].map((s) => d + s), R = rig(M.osso[nomes[0]].p), alvo = i === 1 ? T : R.clone().add(V(-2.4, -2.4, 0)); cadeia(nomes, R, alvo, Y, V(0, 0, 0).crossVectors(Y, V(-1, 0, 0))); });
+        const chave = desce ? '1' : '0';
+        if (chave !== M.cor) { M.cor = chave; const c = M.geo.attributes.color; for (let i = 0; i < c.count; i++) { const m = desce ? Math.min(1, M.pesos[1][i]) : 0; c.setXYZ(i, 0.22 + 0.6 * m, 0.14 + 0.22 * m, 0.4 + 0.6 * m); } c.needsUpdate = true; }
+        M = esq;
+      }
 
       enquadra(t, dt);
       renderer.render(scene, camera);
